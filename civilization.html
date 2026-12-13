@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emergence · Civilization</title>
+<style>
+*{box-sizing:border-box}
+body{min-height:100vh;background:radial-gradient(ellipse at 75% 0,#211838,transparent 65%),#0c0b16;color:#f6f4ff;font:15px/1.5 system-ui,sans-serif;margin:0}
+main{max-width:1440px;padding:0 4vw 35px;margin:auto}
+header,.row,nav,footer{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header{border-bottom:1px solid #ffffff17;padding:20px 0}
+header b{margin-right:auto;font-size:22px;letter-spacing:-1px}
+header i{display:inline-block;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#995aff,#fa60ae);margin-right:10px;box-shadow:6px -5px 0 -4px #f895c6}
+a{color:#d3baff;text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:clamp(32px,3.7vw,54px);letter-spacing:-.055em;margin:0;line-height:1.2}
+.row{justify-content:space-between;margin:26px 0 20px}
+small,output,label{font:12px ui-monospace,monospace;letter-spacing:.075em;color:#b7aecf;text-transform:uppercase}
+output{display:block;color:white;font-size:20px;letter-spacing:0}
+.stats{display:flex;gap:26px}
+section{display:grid;grid-template-columns:minmax(0,1fr) 295px;gap:22px}
+article,aside{min-width:0}
+.stage{position:relative;isolation:isolate;background:radial-gradient(ellipse,#15112f,#050612);border:1px solid #554676;border-radius:16px;overflow:hidden}
+canvas{display:block;width:100%}
+#field{cursor:crosshair}
+#light{position:absolute;inset:0;filter:blur(5px);opacity:.85;pointer-events:none;z-index:-1}
+button,select{font:inherit;color:inherit;background:#211f33;border:1px solid #38334c;border-radius:10px;padding:10px 13px;cursor:pointer}
+button:hover,select:hover{border-color:#aa80ec}
+#play{background:#ceb2ff;color:#190e2c;font-weight:650;min-width:100px}
+nav{margin:14px 0;gap:8px;font-size:14px}
+#tool{margin-left:auto}
+aside button{width:100%;display:flex;gap:13px;align-items:center;text-align:left;margin:0 0 10px;background:#ffffff04;padding:12px;border-radius:14px;font-weight:600}
+aside button[aria-pressed=true]{background:#382653;border-color:#b98bff}
+aside canvas{width:76px;border-radius:6px;background:#090819}
+aside small{display:block;font-size:11px;margin-top:5px;font-weight:400;text-transform:none}
+h2{font-size:19px;letter-spacing:-.04em;margin:21px 0 6px}
+p,footer{color:#bcb5d2;margin:5px 0;font-size:14px}
+footer{border-top:1px solid #ffffff17;padding-top:16px;margin-top:16px;font-size:13px}
+footer span:before{content:'';display:inline-block;background:var(--c);width:9px;height:9px;margin-right:7px;border-radius:2px}
+footer a{margin-left:auto}
+@media(max-width:960px){section{display:block}#list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}aside button{margin:0}}
+@media(max-width:620px){header{font-size:13px;gap:10px}header b{font-size:17px}aside button{font-size:14px;padding:9px;display:block}aside canvas{width:100%;height:60px;object-fit:contain;margin-bottom:6px}#tool{margin:0}.stats{gap:14px}small{font-size:10px}output{font-size:16px}.row{margin:16px 0;gap:10px}nav>*{flex:auto}footer{gap:10px}}
+</style>
+<main>
+<header><b><i></i> Emergence</b><a href="index.html">Minimal cycles</a><a href="mining.html">Pattern mining</a></header>
+<div class="row"><h1>Civilization</h1><div class="stats"><div><small>Generation</small><output id="gen"></output></div><div><small>Population</small><output id="pop"></output></div></div></div>
+<section>
+<article>
+<div class="stage"><canvas id="light" width="208" height="128"></canvas><canvas id="field" width="1664" height="1024" aria-label="Interactive Game of Life grid"></canvas></div>
+<nav><button id="play"></button><button id="one">Step</button><button id="reset">Restart</button>
+<select id="speed" aria-label="Generations per second"><option>2</option><option>6</option><option selected>15</option><option>30</option><option>60</option></select><label for="speed">gen/s</label>
+<select id="tool" aria-label="Place pattern"><option value="glider">Glider</option><option value="ship">Spaceship</option><option value="pulsar">Pulsar</option><option value="acorn">Acorn</option><option value="source">Glider source</option><option value="erase">Eraser</option></select><button id="turn">Rotate 0°</button></nav>
+<p>Tap the grid to place a pattern. Try an Acorn in a busy lane, then restart to compare.</p>
+</article>
+<aside><div id="list"></div><h2 id="title"></h2><p id="story"></p><p id="boundary"></p></aside>
+</section>
+<footer><span style="--c:#ff96ce">Birth</span><span style="--c:#86fff0">Survivor</span><span style="--c:#c4acff">Long-lived</span><span style="--c:#6847af">Fading trail</span>208 × 128 · Conway B3/S23 <a href="mining.html">Explore single-cell repair →</a></footer>
+<p>Settlements and trade are visual analogies. Only live neighbors determine the next state. Trails are visual history.</p>
+</main>
+<script>
+(function(root){
+const W=208,H=128
+const pieces={
+ glider:['.O.','..O','OOO'],
+ block:['OO','OO'],
+ beacon:['OO..','OO..','..OO','..OO'],
+ toad:['.OOO','OOO.'],
+ hive:['.OO.','O..O','.OO.'],
+ ship:['.O..O','O....','O...O','OOOO.'],
+ acorn:['.O.....','...O...','OO..OOO'],
+ spark:['.OO','OO.','.O.'],
+ bridge:['OO..','O.O.','.O.O','..OO'],
+ pulsar:['..OOO...OOO..','.............','O....O.O....O','O....O.O....O','O....O.O....O','..OOO...OOO..','.............','..OOO...OOO..','O....O.O....O','O....O.O....O','O....O.O....O','.............','..OOO...OOO..'],
+ source:['........................O...........','......................O.O...........','............OO......OO............OO','...........O...O....OO............OO','OO........O.....O...OO..............','OO........O...O.OO....O.O...........','..........O.....O.......O...........','...........O...O....................','............OO......................']
+}
+function shape(id,x,y,r=0){
+ const rows=pieces[id],cells=[]
+ rows.forEach((row,j)=>[...row].forEach((v,i)=>{
+  if(v!== 'O')return
+  let a=i-(rows[0].length-1)/2,b=j-(rows.length-1)/2
+  for(let k=0;k<r;k++) [a,b]=[-b,a]
+  cells.push([Math.round(x+a),Math.round(y+b)])
+ }))
+ return cells
+}
+function empty(){return new Uint8Array(W*H)}
+function stamp(b,id,x,y,r=0,value=1){
+ for(const [a,d] of shape(id,x,y,r))if(a>=0&&a<W&&d>=0&&d<H)b[a+d*W]=value
+}
+function seed(id){
+ const b=empty()
+ const add=(name,x,y,r=0)=>stamp(b,name,103.5+x,63.5+y,r)
+ function reflect(name,x,y){
+  for(const [a,d] of shape(name,x,y))for(const i of [a,W-1-a])for(const j of [d,H-1-d])b[i+W*j]=1
+ }
+ function town(x,y){
+  add('pulsar',x,y)
+  for(const u of [-1,1])for(const v of [-1,1])add('bridge',x+u*10,y+v*10)
+ }
+ if(id===0){
+  reflect('source',25.5,13)
+  reflect('pulsar',27,51)
+  reflect('pulsar',64,16)
+  reflect('bridge',13,38)
+  reflect('toad',14,30)
+  reflect('beacon',27,38)
+  reflect('hive',53,11)
+  reflect('beacon',52,23)
+  reflect('bridge',72,31)
+  reflect('hive',86,17)
+  reflect('block',16,60)
+  reflect('block',39,58)
+  reflect('toad',95,35)
+  reflect('bridge',96,10)
+  reflect('beacon',12,53)
+  reflect('block',83,24)
+  reflect('hive',34,29)
+  reflect('bridge',45,45)
+  reflect('beacon',52,54)
+  town(0,0)
+  add('pulsar',0,-42);add('pulsar',0,42)
+  for(const d of [-1,1]){add('beacon',0,d*23);add('toad',d*16,0)}
+ }else if(id===1){
+  for(let row=-1;row<=1;row++){
+   const y=row*42
+   for(let col=-2;col<=2;col++){
+    const x=col*40
+    town(x,y)
+    add('beacon',x-17,y,1);add('hive',x+16,y-6);add('toad',x+16,y+6)
+   }
+  }
+  for(const y of [-61,-21,21]){
+   for(let k=0;k<8;k++)add('ship',-96+k*26,y,y===-21?2:0)
+  }
+ }else if(id===2){
+  for(const x of [-80,-40,0,40,80])for(const y of [-44,0,44]){
+   if(x||y)town(x,y)
+  }
+  add('acorn',0,0)
+  for(let r=0;r<4;r++)add('spark',Math.round(23*Math.cos(r*Math.PI/2)),Math.round(23*Math.sin(r*Math.PI/2)),r)
+ }else{
+  for(let x=9;x<W-5;x+=10)for(let y=9;y<H-5;y+=10){
+   const tile=(x+y)%40===18?'block':'bridge'
+   stamp(b,tile,x,y)
+  }
+ }
+ return b
+}
+function step(b,wrap=false){
+ const next=empty()
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+  const i=y*W+x
+  let n=0
+  if(x&&x<W-1&&y&&y<H-1){
+   n=b[i-1]+b[i+1]+b[i-W-1]+b[i-W]+b[i-W+1]+b[i+W-1]+b[i+W]+b[i+W+1]
+  }else{
+   for(let a=-1;a<=1;a++)for(let d=-1;d<=1;d++){
+    if(!a&&!d)continue
+    if(wrap)n+=b[(x+a+W)%W+((y+d+H)%H)*W]
+    else n+=b[x+a>=0&&x+a<W?i+a+d*W:-1]||0
+   }
+  }
+  next[i]=+(n===3||n===2&&b[i])
+ }
+ return next
+}
+const api={W,H,pieces,shape,stamp,step,seed,empty}
+if(typeof module==='object')module.exports=api
+else root.Worlds=api
+})(globalThis)
+
+</script>
+<script>
+const {W,H,seed,step,shape,empty}=Worlds
+const scenes=[
+ ['The Citadel','Four glider streams','Crossing paths','Follow the diagonal streams from the four corners. Where the gliders meet, collisions leave new structures between the pulsing districts.'],
+ ['Trade Winds','15 towns · 24 ships','A clockwork economy','Three fleets sail past rows of pulsars. Left untouched, the entire map returns to its starting state every 156 generations. Can a single glider break the cycle?'],
+ ['The Frontier','Five growth seeds','A city under pressure','An Acorn and four R-pentominoes grow in the central valley. Watch which of the 14 towns survive the expanding frontier.'],
+ ['Repair District','240 neighborhoods','Which shapes recover?','An external shock removes one corner per tile in a diagonal wave over 125 generations. The small squares rebuild in one step. Look for permanent changes in the larger tiles.']
+]
+const $=id=>document.getElementById(id),field=$('field'),ctx=field.getContext('2d'),light=$('light').getContext('2d')
+const hues=['#ff96ce','#87fff1','#8cdeff','#bbacff','#d7c0ff']
+let board,age,trail,world,t,rotation=0,hover=null,last=0,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches
+const sky=document.createElement('canvas')
+sky.width=W*8;sky.height=H*8
+const bg=sky.getContext('2d')
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+ bg.fillStyle=(x%8===0&&y%8===0)?'#b39aff52':'#9e97fc21'
+ bg.fillRect(x*8+3,y*8+3,2,2)
+}
+function draw(){
+ ctx.clearRect(0,0,W*8,H*8);ctx.drawImage(sky,0,0);light.clearRect(0,0,W,H)
+ let count=0
+ for(let i=0;i<board.length;i++){
+  if(!board[i]&&!trail[i])continue
+  const x=i%W,y=Math.floor(i/W)
+  if(board[i]){
+   count++
+   light.fillStyle=ctx.fillStyle=hues[age[i]]
+   light.fillRect(x,y,1,1)
+  }else ctx.fillStyle='rgba(137,92,255,'+trail[i]*.074+')'
+  ctx.fillRect(x*8+.5,y*8+.5,7,7)
+ }
+ if(hover)for(const [x,y] of points()){
+  ctx.fillStyle=$('tool').value==='erase'?'#ff524aab':'#fffbc7d9'
+  ctx.fillRect(x*8,y*8,8,8)
+ }
+ $('gen').textContent=t.toLocaleString('en-US')
+ $('pop').textContent=count.toLocaleString('en-US')
+}
+function advance(){
+ const next=step(board,world===1)
+ t++
+ if(world===3&&t<=125){
+  for(let x=9;x<W-5;x+=10)for(let y=9;y<H-5;y+=10){
+   if(1+4*((x+y-18)/10)!==t)continue
+   const d=(x+y)%40===18?0:1
+   next[x-d+(y-d)*W]=0
+  }
+ }
+ for(let i=0;i<board.length;i++){
+  age[i]=next[i]&&board[i]?Math.min(4,age[i]+1):0
+  trail[i]=board[i]&&!next[i]?7:Math.max(0,trail[i]-1)
+ }
+ board=next
+}
+function choose(n){
+ world=n;t=0;board=seed(n);age=empty().fill(4);trail=empty();hover=null
+ Array.from($('list').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===n))
+ $('title').textContent=scenes[n][2]
+ $('story').textContent=scenes[n][3]
+ $('boundary').textContent=n===1?'Edges wrap around.':'Outside the grid, cells stay dead.'
+ draw()
+}
+scenes.forEach(([name,info],n)=>{
+ const btn=document.createElement('button')
+ btn.innerHTML='<canvas width="416" height="256"></canvas><div>'+name+'<small>'+info+'</small></div>'
+ const g=btn.firstChild.getContext('2d')
+ seed(n).forEach((v,i)=>{if(v){g.fillStyle=hues[n];g.fillRect(i%W*2,Math.floor(i/W)*2,4,4)}})
+ btn.onclick=()=>choose(n)
+ $('list').append(btn)
+})
+function points(){
+ const [x,y]=hover,id=$('tool').value
+ if(id==='erase')return Array.from({length:49},(_,k)=>[x+k%7-3,y+Math.floor(k/7)-3])
+ return shape(id,x,y,rotation)
+}
+function locate(e){
+ const box=field.getBoundingClientRect()
+ hover=[Math.floor((e.clientX-box.left)*W/box.width),Math.floor((e.clientY-box.top)*H/box.height)]
+}
+field.onpointermove=e=>{locate(e);draw()}
+field.onpointerleave=()=>{hover=null;draw()}
+field.onpointerdown=e=>{
+ locate(e)
+ for(const [x,y] of points())if(x>=0&&x<W&&y>=0&&y<H){
+  const i=x+y*W
+  board[i]=+($('tool').value!=='erase');age[i]=trail[i]=0
+ }
+ hover=null;draw()
+}
+$('turn').onclick=()=>{rotation=(rotation+1)%4;$('turn').textContent='Rotate '+rotation*90+'°'}
+function run(on){playing=on;$('play').textContent=on?'Ⅱ  Pause':'▶  Play';last=performance.now()}
+$('play').onclick=()=>run(!playing)
+$('one').onclick=()=>{run(false);advance();draw()}
+$('reset').onclick=()=>choose(world)
+function animate(now){
+ const interval=1000/Number($('speed').value)
+ if(playing&&now-last>=interval){
+  const steps=Math.min(4,Math.floor((now-last)/interval))
+  for(let i=0;i<steps;i++)advance()
+  last=now-(now-last)%interval
+  draw()
+ }
+ requestAnimationFrame(animate)
+}
+choose(0);run(playing);requestAnimationFrame(animate)
+</script>
+</html>

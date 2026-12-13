@@ -58,3 +58,9 @@ Run `python3 damage.py`, `node perturb.js`, then `python3 build.py` to regenerat
 For each phase, remove each occupied site separately. Follow unbounded Life through step 32 or the first return to the original orbit or extinction. Exact recovery requires matching the untreated control in position and phase. Each row in results/damage.json encodes zero-based phase, x, y, outcome and stopping generation. JavaScript checks these endpoints independently. The web button reruns the deletion scan on the saved catalogue.
 
 Of 2,005 cases, 362 recovered exactly, all at step one. A filled 2×2 square contained the deleted site in 360 of these cases and in 24 failures. The two other recoveries arose in pattern 068. Of its six sites with three neighbors, all six return after deletion, but four cause a different site to die. The contrast button compares sites (1,2) and (0,1). Counting only closure would overstate restoration. The page proposes testing neighbor connectivity on independent tissue data. This exploratory observation is specific to these Life configurations and has no biological validation.
+
+## [Civilization](https://drjackxiaoyuchen.github.io/emergence-motif-lab/civilization.html)
+
+Explore four composed worlds on a 208 × 128 Conway Life grid. The Citadel sends gliders into collisions. Trade Winds wraps at the edges and repeats after 156 generations. The Frontier puts growing seeds between pulsars. Repair District applies a scripted diagonal wave of single-cell deletions over 125 generations. All worlds except Trade Winds have dead exterior cells. The city metaphor is a way to read the motion. These examples do not model metabolism or establish biological mechanisms.
+
+Pause, place a pattern on the map and advance one generation at a time. Restart restores the original seed. Run `node verify-worlds.js` to check the update rule, boundary handling and periodic patterns. Run `python3 build.py` to rebuild the standalone pages.

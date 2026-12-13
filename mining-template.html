@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emergence · Pattern mining</title>
+<style>/*STYLE*/
+#search{background:#753ad4;color:white}#search:disabled{opacity:.65}
+section{grid-template-columns:1.25fr 1fr}
+#grid{display:grid;aspect-ratio:1;width:min(100%,365px);margin:16px auto;gap:2px}
+#grid button{border:0;border-radius:18%;padding:0;background:#f3effb;min-width:0;min-height:0}
+#grid button.live{background:#7943d9}
+#grid button:hover:enabled{background:#cf4090}
+#grid button.cut{background:#ffd8ec;box-shadow:inset 0 0 0 2px #d63485}
+#grid button.cut.live{background:#7943d9}
+#grid button.extra{background:#d84690}
+#grid button.absent{outline:2px dashed #a83878;outline-offset:-3px}
+#grid button:disabled{cursor:default;opacity:1}
+#grid button:focus-visible{outline:2px solid #23153b}
+#result{font-size:20px;color:#6c2fbd}#story{margin-top:18px}
+#range{width:100%}#case{max-width:100%}#index{width:100%;margin:12px 0}
+#readout{font-size:14px;margin-top:12px}
+#metrics div{background:#f8f4ff;border-radius:12px;padding:12px}
+#metrics b{font-size:21px}
+#metrics{grid-template-columns:1fr 1fr;border:0;padding:0}
+.bar{height:9px;border-radius:8px;background:#eee8fb;margin:6px 0 16px;overflow:hidden}
+.bar div{background:#8649dc;height:100%}
+#status{color:#6532b8}#details{min-height:48px}
+@media(max-width:820px){section{grid-template-columns:1fr}select{max-width:100%}}
+</style>
+<main>
+<header><b><i></i> Emergence</b><a href="index.html">← Minimal cycles</a><a href="https://github.com/Drjackxiaoyuchen/emergence-motif-lab/blob/main/damage.py">Search code ↗</a></header>
+<h1>Which patterns recover after damage?</h1>
+<p>Remove one live cell. Compare the result with an intact copy at the same generation. A recovery requires the entire pattern to match, including timing and position.</p>
+<nav><button id="search">Run deletion scan</button><span id="status" role="status">116 patterns · 2,005 single-cell deletions</span></nav>
+<section><article>
+<div class="row"><h2>Damage lab</h2><small id="phase"></small></div>
+<select id="index" aria-label="Choose a pattern"></select>
+<div class="row"><select id="case" aria-label="Deletion site and initial phase"></select><button id="other">Contrast site</button></div>
+<div id="grid" aria-label="Select a live cell at generation zero"></div>
+<div class="row"><button id="play">▶ Replay</button><button id="reset">Choose cell</button><b id="gen"></b></div>
+<input type="range" id="range" min="0" max="32" value="0" aria-label="Generation after deletion">
+<div id="readout"></div>
+<small>Purple matches the control. Pink marks extra cells. Dashed outlines mark missing cells. The inset pink border tracks the deletion site.</small>
+</article>
+<article><small>SELECTED EXPERIMENT</small>
+<h2 id="result"></h2><p id="details"></p>
+<div class="stats" id="metrics"><div><small>Exact recoveries</small><b id="fraction"></b></div><div><small>Seed classes</small><b id="seeds"></b></div></div>
+<h2>What stood out</h2>
+<p>Of 362 exact recoveries, 360 involved a site in a filled 2×2 square. Both exceptions came from pattern 068. All exact recoveries took one step.</p>
+<small>Site in a square · 360 of 384 recovered</small><div class="bar"><div style="width:93.75%"></div></div>
+<small>Other sites · 2 of 1,621 recovered</small><div class="bar"><div style="width:0.12338%"></div></div>
+<p>A square alone is insufficient. In Beacon’s eight-cell phase, none of the eight single deletions recover within 32 steps.</p>
+<div class="row"><button id="block">Block</button><button id="beacon">Beacon</button><button id="exception">Pattern 068</button></div>
+</article></section>
+<article id="story">
+<small>BIOLOGICAL HYPOTHESIS · UNTESTED</small>
+<h2>Could local geometry help predict repair?</h2>
+<p>Six sites in pattern 068 have exactly three neighbors. All six regrow one step after removal, yet only two restore the whole pattern. For the other four, a neighboring corner loses the support it needs and dies. Counting occupied sites at the wound alone would miss this displaced damage.</p>
+<p>Real epithelial tissues also respond to geometry. <a href="https://www.nature.com/articles/s41556-025-01779-7">Blackstone (2025)</a> discusses how local curvature relates to different mechanisms of gap closure. Conway’s cells have no forces, membranes or signaling chemistry. A grid site switching on does not establish biological regeneration.</p>
+<p><b>Prediction to challenge.</b> In existing time-lapse data, compare gaps of similar size and density. Does including the contact pattern among surrounding cells improve prediction of closure time beyond neighbor count and curvature? Hold out entire tissues, score prediction error against the simpler model, and reject the added predictor if it fails to generalize. Measure restoration of the original contacts separately from closure.</p>
+</article>
+<details><summary>How the mining works and what it misses</summary>
+<p>The Python search scans every nonempty 4×4 seed in unbounded Conway Life. After symmetry reduction, 3,496 of 7,625 seed classes reach a nonempty exact repeat by generation 48. Merging cycle phases, translations, rotations and reflections leaves 71 fixed configurations and 45 oscillating configurations. Some contain multiple independent objects.</p>
+<p>Run deletion scan recomputes every saved phase and site with a separate JavaScript implementation. The scan checks for exact recovery, a phase shift, or extinction through generation 32. Every tested site has equal weight, so larger configurations contribute more observations. Nearby sites and related shapes are correlated. These fractions describe this census only.</p>
+<p>The square association was noticed after the scan. A control for future work is to repeat the comparison outside the 4×4 seed set and separate independent components. No new Life object or biological mechanism is claimed. <a href="https://github.com/Drjackxiaoyuchen/emergence-motif-lab/blob/main/results/damage.json">Downloadable cases ↗</a></p></details>
+</main>
+<script>/*ENGINE*/</script>
+<script>
+const data=/*DATA*/
+const $=id=>document.getElementById(id)
+const names={0:'Pulsar',2:'Blinker',5:'Toad',7:'Beacon',45:'Beehive',46:'Block',67:'Bridge sites'}
+let timer,m,frames,test,trajectory
+const number=i=>String(i+1).padStart(3,'0')
+data.forEach((v,i)=>$('index').add(new Option(number(i)+' · '+(names[i]||v.shape.length+' live cells')+' · '+(v.period===1?'Still life':'Period '+v.period),i)))
+function choose(i){
+ $('index').value=i;m=data[i];frames=cycle(m)
+ $('case').replaceChildren()
+ m.tests.forEach(([p,x,y],j)=>$('case').add(new Option('Phase '+(p+1)+' · ('+x+', '+y+')',j)))
+ $('fraction').textContent=m.tests.filter(t=>t[3]==='exact').length+' / '+m.tests.length
+ $('seeds').textContent=m.seeds
+ $('phase').textContent=m.period===1?'Fixed configuration':'Period '+m.period
+ select(i===67?3:0)
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='▶ Replay'}
+function select(j){
+ stop();$('case').value=j;test=m.tests[j]
+ const {damaged,outcome,time,square}=replay(frames,test)
+ trajectory=damaged
+ while(trajectory.length<33)trajectory.push(advance(trajectory.at(-1)))
+ $('result').textContent=outcome==='exact'?'Recovered in '+time+' step':outcome==='empty'?'Extinct at step '+time:outcome==='shift'?'Returned out of phase':'No exact return by step 32'
+ $('details').textContent=(square?'The site belongs to a filled square. ':'The site sits outside any filled square. ')+(outcome==='exact'?'The undamaged and damaged trajectories merge.':'Replay to compare the missing and extra cells.')
+ if(m===data[67]&&[1,3].includes(j))$('details').textContent=j===3?'Three neighbors bring this site back. All three also survive. Try Contrast site to keep the same neighbor count.':'Three neighbors bring this site back, but the corner at (0, 0) dies. Compare step 1 with the original deletion.'
+ $('range').value=0;draw()
+}
+function draw(){
+ const t=+$('range').value,[p,x,y]=test,site=point(x,y)
+ const control=frames[(p+t)%frames.length],live=trajectory[t]
+ const union=[...new Set([...control,...live,site])]
+ const xs=union.map(k=>k-512*Math.round(k/512)),ys=union.map(k=>Math.round(k/512))
+ const l=Math.min(...xs),top=Math.min(...ys)
+ const n=Math.max(6,Math.max(...xs)-l+3,Math.max(...ys)-top+3)
+ const a=Math.floor((l+Math.max(...xs)-n+1)/2),b=Math.floor((top+Math.max(...ys)-n+1)/2)
+ const grid=$('grid')
+ grid.style.gridTemplateColumns='repeat('+n+',1fr)'
+ const diff=union.filter(k=>control.has(k)!==live.has(k)).length
+ $('gen').textContent='Step '+t
+ $('readout').textContent=diff+' mismatched sites · '+live.size+' live vs '+control.size+' intact'
+ if(n>26){
+  const c=document.createElement('canvas');c.width=c.height=700;c.style.cssText='width:100%;grid-column:1/-1'
+  const g=c.getContext('2d'),s=700/n
+  union.forEach((k,i)=>{const u=(xs[i]-a)*s,v=(ys[i]-b)*s
+   if(live.has(k)){g.fillStyle=control.has(k)?'#7943d9':'#d84690';g.fillRect(u,v,s-1,s-1)}
+   if(!live.has(k)&&control.has(k)||site===k){g.strokeStyle='#a83878';g.setLineDash(site===k?[]:[2,2]);g.strokeRect(u,v,s-1,s-1)}
+  })
+  grid.replaceChildren(c);return
+ }
+ const frag=document.createDocumentFragment()
+ for(let j=b;j<b+n;j++)for(let i=a;i<a+n;i++){
+  const k=point(i,j),btn=document.createElement('button')
+  btn.disabled=t!==0||!control.has(k)
+  btn.className=(live.has(k)?control.has(k)?'live':'extra':control.has(k)?'absent':'')+(site===k?' cut':'')
+  if(!btn.disabled){btn.setAttribute('aria-label','Remove '+i+', '+j);btn.onclick=()=>select(m.tests.findIndex(v=>v[0]===p&&v[1]===i&&v[2]===j))}
+  else btn.setAttribute('aria-hidden','true')
+  frag.append(btn)
+ }
+ grid.replaceChildren(frag)
+}
+$('index').onchange=()=>choose(+$('index').value)
+$('case').onchange=()=>select(+$('case').value)
+$('other').onclick=()=>{
+ const j=m===data[67]?(test[3]==='exact'?1:3):m.tests.findIndex(v=>v[3]!==test[3])
+ select(j<0?(+$('case').value+1)%m.tests.length:j)
+}
+$('play').onclick=()=>{
+ if(timer)return stop()
+ $('range').value=0;draw();$('play').textContent='Pause'
+ timer=setInterval(()=>{$('range').value=+$('range').value+1;draw();if(+$('range').value>=Math.min(32,test[4]+2))stop()},420)
+}
+$('range').oninput=()=>{stop();draw()}
+$('reset').onclick=()=>select(+$('case').value)
+$('block').onclick=()=>choose(46)
+$('beacon').onclick=()=>choose(7)
+$('exception').onclick=()=>choose(67)
+$('search').onclick=async()=>{
+ $('search').disabled=true
+ try{
+  let sum=[0,0,0,0]
+  for(let j=0;j<data.length;j++){
+   const r=check(data[j]);sum=sum.map((v,k)=>v+r[k])
+   if(j%4===0){$('status').textContent='Checking pattern '+(j+1)+' / '+data.length;await new Promise(requestAnimationFrame)}
+  }
+  $('status').textContent=sum.reduce((a,b)=>a+b).toLocaleString('en-US')+' cases verified · '+(sum[0]+sum[2])+' recoveries · '+sum[2]+' outside squares'
+ }catch(e){$('status').textContent='Verification failed. '+e.message}
+ finally{$('search').disabled=false}
+}
+choose(67)
+</script></html>

@@ -1,6 +1,6 @@
 # Emergence · Minimal self-regulating cycles
 
-[Run the interactive experiment](https://drjackxiaoyuchen.github.io/emergence-motif-lab/) · [Full search results](results/cycles.json) · [Offline demo](https://github.com/Drjackxiaoyuchen/emergence-motif-lab/releases/download/v0.2.0/index.html)
+[Pattern mining](https://drjackxiaoyuchen.github.io/emergence-motif-lab/mining.html) · [Run the interactive experiment](https://drjackxiaoyuchen.github.io/emergence-motif-lab/) · [Full search results](results/cycles.json) · [Offline demo](https://github.com/Drjackxiaoyuchen/emergence-motif-lab/releases/download/v0.2.0/index.html)
 
 How many interacting material pools and what local rules can keep a regulated stock near its target while material circulates under persistent demand changes?
 
@@ -49,3 +49,12 @@ python3 build.py
 The first command runs the sweep, tests both winners against controls and analytic predictions, and regenerates the complete result file. The second embeds cycle.js in index.html. Open index.html to replay either topology. The interactive selector changes only inlet gain and scores one demand at a time. The chart displays the full response, while the cursor controls the time shown in the network.
 
 The earlier [v0.1.0 Life census and clock-driven demo](https://github.com/Drjackxiaoyuchen/emergence-motif-lab/tree/v0.1.0) had no feedback from stocks to the gate. Its code and data are retained for provenance. Its results do not establish self-regulation.
+
+
+## Pattern mining · Single-site recovery
+
+Run `python3 damage.py`, `node perturb.js`, then `python3 build.py` to regenerate the second page. The scan uses the same 4×4 seed universe as the original clock study. Of 7,625 classes, 3,496 reach a nonempty fixed or periodic configuration by step 48. We canonicalize over spatial symmetries and all cycle phases. This yields 116 whole-field configurations, including composites. The ID is an index in this frozen catalogue.
+
+For each phase, remove each occupied site separately. Follow unbounded Life through step 32 or the first return to the original orbit or extinction. Exact recovery requires matching the untreated control in position and phase. Each row in results/damage.json encodes zero-based phase, x, y, outcome and stopping generation. JavaScript checks these endpoints independently. The web button reruns the deletion scan on the saved catalogue.
+
+Of 2,005 cases, 362 recovered exactly, all at step one. A filled 2×2 square contained the deleted site in 360 of these cases and in 24 failures. The two other recoveries arose in pattern 068. Of its six sites with three neighbors, all six return after deletion, but four cause a different site to die. The contrast button compares sites (1,2) and (0,1). Counting only closure would overstate restoration. The page proposes testing neighbor connectivity on independent tissue data. This exploratory observation is specific to these Life configurations and has no biological validation.

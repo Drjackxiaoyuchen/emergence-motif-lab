@@ -1,57 +1,51 @@
-# Emergence · Motif Lab
+# Emergence · Minimal self-regulating cycles
 
-An exhaustive search for small seeds that produce clocks in Conway’s Life, plus a minimal experiment coupling one of those clocks to a conserved cargo pool.
+[Run the interactive experiment](https://drjackxiaoyuchen.github.io/emergence-motif-lab/) · [Full search results](results/cycles.json) · [Offline demo](https://github.com/Drjackxiaoyuchen/emergence-motif-lab/releases/download/v0.2.0/index.html)
 
-[Download the standalone demo](https://github.com/Drjackxiaoyuchen/emergence-motif-lab/releases/latest/download/index.html) or save the repository's index.html and open it locally. The controls are in Chinese. Choose the pulse, closed or open gate and press Start (开始). Jump (跳至振荡期) replays both systems to generation 34.
+How many interacting material pools and what local rules can keep a regulated stock near its target while material circulates under persistent demand changes?
 
-![Life driving a compartment model](preview.png)
+![Response to a sustained 25% demand decrease](preview.png)
 
-## Search and reproducibility
+## 2026-12-13 · First benchmark
 
-Run these commands from this directory with Python 3.10+ and Node 18+. No package installation or network access is required.
+Count each material stock as one node. With two pools, exchange can continue while the net current between them is zero. A directed circulation with nonzero net edge currents in a simple graph needs at least three distinct vertices. Our three-pool construction attains this structural bound under the tests below. A pair of physically distinct reaction channels between two pools would change this definition.
+
+| Model | Configurations passing both loads | Selected gains in edge order | Worst late B error | Same network without feedback |
+|---|---:|---|---:|---:|
+| A → B → A | 29 / 37 | 4, 0 | 4.35% | 14.29% |
+| A → B → C → A | 48 / 85 | 8, 0, 0 | 4.76% | 20.00% |
+
+**One extra local feedback term suffices in this family.** B senses its own deviation from 1. Low B increases A → B flux, high B suppresses it. The stock of B stays near its target under both sustained shifts. Other stocks adjust. A nonzero offset remains, so the model achieves approximate homeostasis only.
+
+Sensing, the reference value, actuation and energy for directed transport are implicit. They are excluded from the node count. These choices rule out a universal claim about the smallest cell, the smallest biochemical controller or the emergence of a setpoint. Other passive rate laws may pass. No protein-specific or experimental parameters are used.
+
+## Protocol
+
+1. Initialize every stock at 1. At time 2, permanently change the coefficient on B’s outgoing edge from 1 to either 0.75 or 1.25. Keep all others at 1. The driving input represents demand for conversion, with no loss of material.
+2. For each edge i → j compute flux `clip(rate[i] * x[i] + gain[i] * (1 - x[j]), 0, 3 * x[i])`. Update all stocks simultaneously by forward Euler with step 0.05 times incoming minus outgoing flux. All flows are in normalized units per model time. The cap prevents overdrawing a source. Each transfer cancels in the sum of stocks.
+3. Enumerate every subset of edges carrying destination feedback with shared integer gain 1 through 12, plus zero gain. This gives 37 and 85 distinct parameter settings. Rank passing configurations by number of feedback links, then gain, then enumeration order.
+4. Require absolute B error ≤0.05 and every gross flux ≥0.25 at every sampled time from 12 through 16. Require the largest minus smallest simultaneous flow below 0.001 throughout that window. Require nonnegative stocks and absolute conservation drift below 1e−10 over the full run. Require the matched zero-gain baseline to fail at least one training load for a feedback advantage. The two-pool case is scored as exchange only.
+5. Freeze the selected gains. Recheck under six additional combinations of demand and instantaneous redistribution at t=2. The redistribution adds a signed amount to B and subtracts it from A. See the exact pairs in results/cycles.json. Both selections pass. Halving the step also passes. These are computational stress tests, not external validation. Cutting the last return edge fails in both topologies with zero minimum flow.
+
+## Analytic cross-check
+
+For the selected inlet-only feedback, with n pools, demand d and gain g, all steady fluxes equal dB. Every stock after B and before A is dB, and A equals dB − g(1 − B). Conservation gives
+
+```
+B* = (n + g) / (1 + (n - 1)d + g)
+```
+
+The selected steady states are inside the clipping bounds. The worst of the two demand offsets occurs at d = 0.75. The exact steady error bound of 5% requires g ≥ 3.25 for exchange and g ≥ 7.5 for the ring. The smallest integer inlet gains are therefore 4 and 8. The numerical tests also check finite-time recovery. The analytic formula alone does not prove global convergence. A useful next falsification test is allowing unequal passive rates while matching the pre-disturbance stocks and fluxes.
+
+## Reproduce
+
+Run from the repository root with Node.js 18+ and Python 3.10+. No dependencies or network connection are required.
 
 ```sh
-python3 mine.py
-node verify.js
+node research.js
 python3 build.py
 ```
 
-The search evaluates all 65,535 nonempty masks in a 4×4 box, reducing translations and the eight square symmetries to 7,625 classes. Each class is counted once, without weighting for orbit size. The unbounded B3/S23 simulator compares exact sets of occupied coordinates through generation 48, including the seed at zero. The first repeated state supplies the transient and fundamental period.
+The first command runs the sweep, tests both winners against controls and analytic predictions, and regenerates the complete result file. The second embeds cycle.js in index.html. Open index.html to replay either topology. The interactive selector changes only inlet gain and scores one demand at a time. The chart displays the full response, while the cursor controls the time shown in the network.
 
-| Outcome | Seed classes |
-|---|---:|
-| Empty | 2,374 |
-| Nonempty fixed point | 2,459 |
-| Period 2 | 1,030 |
-| Period 3 | 7 |
-| No exact repeat or extinction by 48 | 1,755 |
-
-A clock here means a whole-field repeat at a fixed location. Multiple independent objects can form a single repeating field. Moving patterns may remain unresolved. Different seeds often converge on the same object. All seven period-3 cases match the known [Pulsar](https://catagolue.hatsya.com/object/xp3_co9nas0san9oczgoldlo0oldlogz1047210127401/b3s23) exactly up to translation at cycle entry. No previously unknown oscillator is claimed.
-
-Python accumulates sparse neighbor counts. JavaScript independently sweeps bounding rectangles and checks all 1,037 clock trajectories, periods and sensor bits. This cross-check covers positive results only. The JSON contains one sensor per nonconstant bit string per seed. The first five ranked seeds are also provided in RLE. Ranking favors longer periods, then longer delays, then smaller seeds.
-
-## A controlled transport experiment
-
-Seed 1 contains nine live cells. It first reaches Pulsar at generation 34. A sensor at (−6, −1) first switches on at 35 and repeats 010 from 34 onward. At tick t the sensor controls import for the transition to t+1. The gate reads Life in one direction. Cargo has no influence on Life.
-
-The three pools start at (90,0,0). Each tick can import 6 available outside units when open, convert 3 internal units to spent material, export 1 spent unit and recycle up to 2 remaining spent units inside. Each flux uses beginning-of-tick stocks. Counts represent abstract conserved units. Exported material is immediately eligible for reimport on the following tick.
-
-| Gate from t=0 through 89 | Outside | Usable | Spent | Cumulative imports |
-|---|---:|---:|---:|---:|
-| Closed | 90 | 0 | 0 | 0 |
-| Seed 1 | 29 | 58 | 3 | 114 |
-| Open | 1 | 86 | 3 | 177 |
-
-The pulse includes a long startup delay. The separate pulse control in verify.js starts periodic gating immediately. Cumulative throughput can exceed the initial pool because units circulate. Rates, pools and sensor placement are illustrative. There is no concentration gradient, membrane potential, energy accounting, spatial diffusion or fitted biological regulation here.
-
-## Biology and provenance
-
-Kinase–substrate predictions can motivate a regulatory edge. They do not determine transport flux, causal sign or time scale. An example with experimental evidence is [Richardson et al., 2008](https://pubmed.ncbi.nlm.nih.gov/18270262/) on NCC regulation. This demo uses no predicted protein data. A calibrated model would need independent evidence for regulation, compartments, stoichiometry and measured time courses.
-
-The 4×4 enumeration is a local benchmark, separate from [Catagolue's C1 census](https://catagolue.hatsya.com/census/b3s23/C1). The latter uses independently generated soups and its own submission client. See [the community guide](https://conwaylife.com/wiki/Tutorials/Contributing%20to%20Catagolue).
-
-## Community submission
-
-[Catagolue receipt, 2026-12-13](https://catagolue.hatsya.com/haul/b3s23/C1/18222a1b26c0434ce8716d4133b95eb6) records one anonymous B3/S23/C1 haul using [apgsearch](https://gitlab.com/apgoucher/apgmera) v5.43-ll2.5.9, seed root `k_Xt7KkB2qzus3`. It reports 10,000,000 soups and 218,452,235 objects across 412 types. The exported count table is in results/catagolue.csv. Count totals were checked against the receipt. Do not resubmit the same seed range.
-
-The haul included one [Mazing](https://catagolue.hatsya.com/object/xp4_ssj3744zw3/b3s23) and six [Figure eights](https://catagolue.hatsya.com/object/xp8_gk2gb3z11/b3s23). Both have existing catalogue entries. A listing establishes submission only. We make no claim of peer verification, a new species of oscillator or a leaderboard record.
+The earlier [v0.1.0 Life census and clock-driven demo](https://github.com/Drjackxiaoyuchen/emergence-motif-lab/tree/v0.1.0) had no feedback from stocks to the gate. Its code and data are retained for provenance. Its results do not establish self-regulation.

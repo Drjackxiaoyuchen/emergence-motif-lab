@@ -49,3 +49,9 @@ The pulse includes a long startup delay. The separate pulse control in verify.js
 Kinase–substrate predictions can motivate a regulatory edge. They do not determine transport flux, causal sign or time scale. An example with experimental evidence is [Richardson et al., 2008](https://pubmed.ncbi.nlm.nih.gov/18270262/) on NCC regulation. This demo uses no predicted protein data. A calibrated model would need independent evidence for regulation, compartments, stoichiometry and measured time courses.
 
 The 4×4 enumeration is a local benchmark, separate from [Catagolue's C1 census](https://catagolue.hatsya.com/census/b3s23/C1). The latter uses independently generated soups and its own submission client. See [the community guide](https://conwaylife.com/wiki/Tutorials/Contributing%20to%20Catagolue).
+
+## Community submission
+
+[Catagolue receipt, 2026-12-13](https://catagolue.hatsya.com/haul/b3s23/C1/18222a1b26c0434ce8716d4133b95eb6) records one anonymous B3/S23/C1 haul using [apgsearch](https://gitlab.com/apgoucher/apgmera) v5.43-ll2.5.9, seed root `k_Xt7KkB2qzus3`. It reports 10,000,000 soups and 218,452,235 objects across 412 types. The exported count table is in results/catagolue.csv. Count totals were checked against the receipt. Do not resubmit the same seed range.
+
+The haul included one [Mazing](https://catagolue.hatsya.com/object/xp4_ssj3744zw3/b3s23) and six [Figure eights](https://catagolue.hatsya.com/object/xp8_gk2gb3z11/b3s23). Both have existing catalogue entries. A listing establishes submission only. We make no claim of peer verification, a new species of oscillator or a leaderboard record.

@@ -1,0 +1,16 @@
+{
+  "horizon": 48,
+  "nonempty_masks": 65535,
+  "outcomes": {
+    "clock": 1037,
+    "extinct": 2374,
+    "fixed": 2459,
+    "unresolved": 1755
+  },
+  "periods": {
+    "2": 1030,
+    "3": 7
+  },
+  "rule": "B3/S23",
+  "symmetry_classes": 7625
+}

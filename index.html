@@ -1,0 +1,114 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emergence · 细胞运输实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:4vw;background:linear-gradient(140deg,#faf8ff,#fff4fa);font:15px/1.55 system-ui,sans-serif;color:#302342;min-height:100vh}main{max-width:1020px;margin:auto}
+h1{font-size:clamp(27px,4vw,42px);letter-spacing:-1px;line-height:1.18;margin:14px 0}
+p{color:#685d7b;margin:8px 0 18px}small{color:#743acc;font-weight:650;letter-spacing:1px}
+section{display:grid;grid-template-columns:1fr 1.25fr;gap:16px}
+article{background:white;border:1px solid #e8ddf7;padding:20px;border-radius:22px;min-width:0}
+canvas{width:100%;display:block;aspect-ratio:1/1;margin:10px 0}
+#cell{aspect-ratio:1.25}
+nav,.stats{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0}
+button,select{font:inherit;border:1px solid #e2d6f2;padding:9px 15px;background:white;border-radius:12px;color:inherit;cursor:pointer}button:hover{border-color:#9b62f2}
+#play{background:linear-gradient(110deg,#6137cf,#d43c9a);color:white;min-width:100px}
+.stats{justify-content:space-between;font-variant-numeric:tabular-nums}
+b{font-size:19px}strong{color:#8c2bbb}details{margin-top:22px}summary{cursor:pointer;color:#6730be}
+@media(max-width:680px){section{grid-template-columns:1fr}article{padding:14px}canvas{max-width:300px;margin:auto}}
+</style>
+<main><small>EMERGENCE　/　01　细胞运输实验</small>
+<h1>一颗种子，控制一扇门</h1>
+<p>观察粉色方框。里面的格子活着时，入口就会打开。切换对照组，看看相同时间内有多少物质进入、转化和循环。</p>
+<nav><button id="play">开始</button><button id="step">走一拍</button><button id="reset">重置</button><button id="jump">跳至振荡期</button>
+<select aria-label="入口控制" id="mode"><option value="pulse">图案控制</option><option value="closed">始终关闭</option><option value="open">始终开启</option></select></nav>
+<section><article><small>01　生命游戏 · B3/S23</small>
+<div class="stats"><b id="gen"></b><strong id="gate"></strong></div>
+<canvas id="life" width="800" height="800" aria-label="九格种子演化为周期三振荡器"></canvas>
+<div id="state"></div>
+</article><article><small>02　有限物质池 · 示意模型</small>
+<div class="stats"><b id="sum"></b><strong id="flow"></strong></div>
+<canvas id="cell" width="1000" height="800" aria-label="细胞膜内外三种状态的物质数量"></canvas>
+<div id="pools"></div>
+<div id="counts"></div>
+</article></section>
+<details open><summary>读懂这次实验</summary>
+<p>紫色格子按康威规则演化。种子在第 34 代进入 Pulsar 周期，读出点是 (−6, −1)。跳转按钮会从第 0 代重新计算两个系统。入口状态决定下一拍的输入，累计流量会重复计算经过多次循环的同一份物质。</p>
+<p>90 份虚拟物质在胞外、胞内可用态和待处理态之间转移。每拍最多输入 6 份、转化 3 份、输出 1 份、回收 2 份。入口由读出点单向控制。参数为演示设定，未采用真实蛋白预测值或实验速率。所有物质仅作为总量记账，画面中的位置不代表扩散轨迹。</p></details>
+</main>
+<script>// Independent Life implementation. Sweep a padded bounding rectangle.
+function life(board) {
+  const points = [...board].map(k => k.split(',').map(Number))
+  const xs = points.map(p=>p[0]), ys = points.map(p=>p[1])
+  const next = new Set()
+  const x1=Math.max(...xs)+1, y1=Math.max(...ys)+1
+  for(let y=Math.min(...ys)-1; y<=y1; y++){
+    for(let x=Math.min(...xs)-1; x<=x1; x++){
+      let n=0
+      for(let j=y-1;j<=y+1;j++)for(let i=x-1;i<=x+1;i++){
+        if((i!==x||j!==y)&&board.has(i+','+j))n++
+      }
+      const k=x+','+y
+      if(n===3||(n===2&&board.has(k)))next.add(k)
+    }
+  }
+  return next
+}
+function initial(){
+  return {outside:90,inside:0,spent:0,imported:0,converted:0,exported:0,recycled:0}
+}
+// Disjoint pools, each transition uses stocks at the beginning of the tick.
+// Counts represent conserved abstract cargo units. No AFK values enter this model.
+function transport(s,open){
+  const a=open?Math.min(s.outside,6):0
+  const b=Math.min(s.inside,3), c=Math.min(s.spent,1), d=Math.min(s.spent-c,2)
+  return {outside:s.outside-a+c,inside:s.inside+a-b+d,spent:s.spent+b-c-d,
+          imported:s.imported+a,converted:s.converted+b,exported:s.exported+c,recycled:s.recycled+d}
+}
+if(typeof module==='object')module.exports={life,initial,transport}
+</script>
+<script>
+const $=id=>document.getElementById(id)
+const clock={"delay": 34, "footprint": 147, "period": 3, "readouts": {"001": [-3, -1], "010": [-6, -1], "011": [-4, -1], "100": [-5, 0], "101": [-5, -2]}, "seed": [[0, 0], [0, 1], [0, 2], [0, 3], [1, 0], [1, 1], [2, 1], [2, 2], [2, 3]]};
+const sensor=clock.readouts['010'].join(',')
+let board,s,t,timer
+function reset(){stop();board=new Set(clock.seed.map(p=>p.join(',')));s=initial();t=0;render()}
+function gate(){return $('mode').value==='open'||($('mode').value==='pulse'&&board.has(sensor))}
+function advance(){s=transport(s,gate());board=life(board);t++}
+function render(){
+ $('gen').textContent='第 '+t+' 代 · '+board.size+' 格'
+ $('gate').textContent=gate()?'入口已开':'入口关闭'
+ $('sum').textContent='总量 '+(s.inside+s.outside+s.spent)+' 份'
+ $('flow').textContent='累计输入 '+s.imported
+ $('pools').textContent='胞外 '+s.outside+'　可用 '+s.inside+'　待处理 '+s.spent
+ $('counts').textContent='累计转化 '+s.converted+'　输出 '+s.exported+'　回收 '+s.recycled
+ $('state').textContent=t<34?'正在生长 · 距稳定振荡还有 '+(34-t)+' 拍':'Pulsar · 每 3 拍重复一次'
+ const c=$('life').getContext('2d')
+ c.clearRect(0,0,800,800)
+ for(let x=-10;x<10;x++)for(let y=-10;y<10;y++){
+  const k=x+','+y,u=(x+10)*40,v=(y+10)*40
+  c.fillStyle=board.has(k)?(k===sensor?'#eb3d91':'#8041d6'):'#f5f1fb'
+  c.beginPath();c.roundRect(u+3,v+3,34,34,8);c.fill()
+  if(k===sensor){c.strokeStyle='#ef4295';c.lineWidth=5;c.strokeRect(u,v,40,40)}
+ }
+ const d=$('cell').getContext('2d')
+ function disk(x,y,r,color){d.beginPath();d.arc(x,y,r,0,Math.PI*2);d.fillStyle=color;d.fill()}
+ d.clearRect(0,0,1000,800)
+ disk(625,400,355,'#f2eaff');d.strokeStyle='#b998ef';d.lineWidth=10;d.stroke()
+ d.fillStyle=gate()?'#e73797':'#7857a9';d.fillRect(253,353,40,94)
+ d.font='bold 31px system-ui';d.fillText(gate()?'→':'×',187,410)
+ d.fillStyle='#684898';d.fillText('胞外',68,90);d.fillText('可用',440,195);d.fillText('待处理',686,195)
+ for(const [n,cx,cy,color,scale] of [[s.outside,95,400,'#318eab',.48],[s.inside,490,405,'#8542d8',1],[s.spent,725,405,'#db398c',1]]){
+  for(let i=0;i<n;i++){
+   const r=15*Math.sqrt(i),a=i*2.4
+   disk(cx+scale*r*Math.cos(a),cy+1.2*r*Math.sin(a),scale<1?7:11,color)
+  }
+ }
+ d.fillStyle='#673f94';d.fillText('转化 →',560,615);d.fillText('← 回收',560,660)
+ d.fillText('← 输出到胞外',130,760)
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='开始'}
+$('play').onclick=()=>{if(timer)return stop();$('play').textContent='暂停';timer=setInterval(()=>{advance();render()},260)}
+$('step').onclick=()=>{stop();advance();render()}
+$('reset').onclick=$('mode').onchange=reset
+$('jump').onclick=()=>{reset();while(t<34)advance();render()}
+reset()
+</script></html>

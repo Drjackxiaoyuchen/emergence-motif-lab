@@ -1,0 +1,94 @@
+{
+  "grid": [
+    {
+      "g": 0,
+      "pass": false,
+      "worstError": 0.3043478858905382,
+      "minFlow": 0.8478258172193901
+    },
+    {
+      "g": 1,
+      "pass": false,
+      "worstError": 0.21212121211402968,
+      "minFlow": 0.7878787833004057
+    },
+    {
+      "g": 2,
+      "pass": false,
+      "worstError": 0.16279069672637636,
+      "minFlow": 0.7558138344640453
+    },
+    {
+      "g": 3,
+      "pass": false,
+      "worstError": 0.13207546907402956,
+      "minFlow": 0.7358488280384665
+    },
+    {
+      "g": 4,
+      "pass": false,
+      "worstError": 0.11111110699912174,
+      "minFlow": 0.7222219244533081
+    },
+    {
+      "g": 5,
+      "pass": false,
+      "worstError": 0.09589040575550589,
+      "minFlow": 0.7123284307533218
+    },
+    {
+      "g": 6,
+      "pass": false,
+      "worstError": 0.0843373434570347,
+      "minFlow": 0.704818921664668
+    },
+    {
+      "g": 7,
+      "pass": false,
+      "worstError": 0.07526881079468017,
+      "minFlow": 0.6989243686471007
+    },
+    {
+      "g": 8,
+      "pass": false,
+      "worstError": 0.06796115836186223,
+      "minFlow": 0.6941743949237212
+    },
+    {
+      "g": 9,
+      "pass": false,
+      "worstError": 0.06194689582577495,
+      "minFlow": 0.690265128915772
+    },
+    {
+      "g": 10,
+      "pass": false,
+      "worstError": 0.05691056222776081,
+      "minFlow": 0.6869915192341242
+    },
+    {
+      "g": 11,
+      "pass": false,
+      "worstError": 0.05263157208524771,
+      "minFlow": 0.684210184215406
+    },
+    {
+      "g": 12,
+      "pass": true,
+      "worstError": 0.04895104214908774,
+      "minFlow": 0.6818178490572591
+    }
+  ],
+  "broken": {
+    "g": 12,
+    "pass": false,
+    "worstError": 0.9999999987415111,
+    "minFlow": 0
+  },
+  "validation": {
+    "g": 12,
+    "pass": true,
+    "worstError": 0.04895104105634562,
+    "minFlow": 0.6818177472383525
+  }
+}

@@ -66,3 +66,5 @@ Explore four composed worlds on a 208 × 128 Conway Life grid. The Citadel sends
 Pause, place a pattern on the map and advance one generation at a time. Restart restores the original seed. Run `node verify-worlds.js` to check the update rule, boundary handling and periodic patterns. Run `python3 build.py` to rebuild the standalone pages.
 
 [2026-12-14 research log · Paired catalysts and sustained loads](results/2026-12-14.md)
+
+[2026-12-15 research log · Joint recovery and feedback location](results/2026-12-15.md)

@@ -68,3 +68,5 @@ Pause, place a pattern on the map and advance one generation at a time. Restart 
 [2026-12-14 research log · Paired catalysts and sustained loads](results/2026-12-14.md)
 
 [2026-12-15 research log · Joint recovery and feedback location](results/2026-12-15.md)
+
+[2026-12-16 research log · Two-site recovery and delayed feedback](results/2026-12-16.md)

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emergence · Minimal cycles</title>
+<style>
+*{box-sizing:border-box}body{background:linear-gradient(125deg,#f9f8ff,#fcfaff 55%,#fff3f8);font:15px/1.55 system-ui,sans-serif;color:#271e40;margin:0;padding:0 4vw 50px;min-height:100vh}main{max-width:1150px;margin:auto}
+header,.row,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding:24px 0;border-bottom:1px solid #e6deef}header b{font-size:22px;letter-spacing:-1px}header i{display:inline-block;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#783cda,#fa60ae);margin-right:10px;box-shadow:6px -5px 0 -4px #f895c6}
+a{color:#6735b7;text-decoration:none}h1{font-size:clamp(31px,4vw,50px);letter-spacing:-.05em;line-height:1.14;margin:28px 0 10px;font-weight:660}
+p{color:#675d7b;margin:6px 0 18px}h2{font-size:21px;margin:0 0 5px;letter-spacing:-.6px}
+small{color:#746987;font-size:12px;font-weight:550}nav{margin:22px 0;justify-content:flex-start}
+button,select{font:inherit;color:#392756;background:#fff;border:1px solid #dacdec;border-radius:10px;padding:10px 15px;cursor:pointer}button:hover{border-color:#8d51e5}
+#play{background:#7336d1;color:white;min-width:110px}
+label{display:flex;align-items:center;gap:9px;font-size:14px;flex-wrap:wrap}input{accent-color:#783ce0;min-width:0}
+section{display:grid;grid-template-columns: .9fr 1.25fr;gap:18px}
+article,details{padding:23px;border:1px solid #e8def5;background:white;border-radius:20px;box-shadow:0 6px 26px #52278207;min-width:0}
+svg{display:block;width:100%;overflow:visible}#network{max-width:375px;margin:0 auto}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:15px;border-top:1px solid #eee7f8;padding-top:15px}.stats b{font-size:clamp(17px,2vw,25px);display:block;font-weight:630}
+b,output,svg{font-variant-numeric:tabular-nums}output{color:#7039ce;font-weight:650}
+#verdict{font-size:13px;padding:6px 10px;border-radius:8px;background:#eee7ff;color:#6532b8}
+#verdict[data-ok=false]{background:#fff0e9;color:#983c1d}
+#timeline{width:100%;margin:12px 0}#plot{margin:18px 0 0}.legend{display:flex;gap:16px;font-size:13px;flex-wrap:wrap}
+.legend span:first-child{color:#7033cf}.legend span:nth-child(2){color:#b43479}
+footer{margin:16px 0 24px}#scrub{flex:1;min-width:130px}
+details{margin:14px 0}summary{cursor:pointer;font-weight:620}details p{margin:12px 0}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}td,th{padding:8px 4px;border-bottom:1px solid #ece7f7;text-align:left}
+@media(max-width:820px){section{grid-template-columns:1fr}article,details{padding:16px}nav{gap:12px}label{width:100%}#network{max-width:315px}#plot{margin-top:24px}table{font-size:12px}body{padding:0 12px 24px}.stats small{font-size:11px}}
+</style>
+<main>
+<header><b><i></i> Emergence</b><a href="index.html">Atlas</a><a href="mining.html">Pattern mining →</a><a href="civilization.html">Civilization →</a><a href="https://github.com/Drjackxiaoyuchen/emergence-motif-lab">Research notebook ↗</a></header>
+<h1>How small can a self-regulating cycle be?</h1>
+<p>Change demand at pool B. Can one local feedback rule hold B within 5% of its target while material keeps moving?</p>
+<nav>
+<select id="size" aria-label="Network"><option value="3">3 pools · directed cycle</option><option value="2">2 pools · exchange</option></select>
+<label>Demand<select id="load"><option value=".75">−25%</option><option value="1.25">+25%</option><option value="1">Unchanged</option></select></label>
+<label>Feedback gain <input id="gain" type="range" min="0" max="12" value="8"><output id="g"></output></label>
+<label><input type="checkbox" id="cut"> Break return path</label>
+</nav>
+<section>
+<article><h2 id="topology"></h2><small>Pool values are stocks. Arrow labels show flow per time unit.</small>
+<svg id="network" viewBox="0 0 380 302" role="img" aria-label="Current stocks and directed flows"></svg>
+<div class="row"><b id="mass"></b><small id="time"></small></div>
+</article>
+<article>
+<div class="row"><h2>Response of pool B</h2><span id="verdict"></span></div>
+<div class="legend"><span>━ Selected model</span><span>┄ No feedback</span><span>Shaded ±5% band</span></div>
+<svg id="plot" role="img" aria-label="Pool B over time compared with feedback disabled"></svg>
+<div class="stats"><div><small>Worst late error</small><b id="err"></b></div><div><small>No feedback</small><b id="base"></b></div><div><small>Min. late flow</small><b id="flux"></b></div></div>
+</article></section>
+<footer><button id="play">▶ Replay</button><input id="scrub" type="range" min="0" max="320" value="320" aria-label="Simulation time"><small>Demand changes at t = 2 · Scored over t = 12–16</small></footer>
+<details open><summary>What did the search find?</summary>
+<p>Both networks regulate B under the two sustained demand shifts. With just two pools, forward and reverse flows cancel on one link at steady state. A three-pool ring can carry a directed current around three distinct links. Three is the structural lower bound for that definition of a cycle in a simple graph.</p>
+<table><tr><th>Topology</th><th>Passed / tested</th><th>Smallest one-link gain</th><th>Worst late error</th></tr><tr><td>Exchange</td><td>29 / 37</td><td>4</td><td>4.35%</td></tr><tr><td>Ring</td><td>48 / 85</td><td>8</td><td>4.76%</td></tr></table>
+<p>The table uses both loads. The chart scores the selected load only. Try gain 7 in the ring at −25%. Then increase it to 8. Break the return path to test whether regulation survives loss of circulation.</p>
+</details>
+<details><summary>Local rule, assumptions and limits</summary>
+<p>Every pool starts at 1. Each directed edge moves its source stock per unit time, except B’s outflow, which scales with demand. The inlet to B adds gain × (1 − B). Every flow is clipped between zero and three times the source stock. Pools update simultaneously every 0.05 time units.</p>
+<p>The search tries each subset of destination feedback edges with a shared integer gain from 1 to 12, plus a zero-gain control. This interactive view isolates the winning inlet rule. A pass requires late error ≤5%, flow ≥0.25 on every edge, flow spread below 0.001, nonnegative stocks and conserved total. The gain-zero control must fail the two-load benchmark to establish a feedback advantage.</p>
+<p>Stocks are conserved. The model assumes external energy to sustain directed transfers. Sensors, setpoint and energy supply are implicit. These normalized units are illustrative. No biochemical rates or protein predictions were fitted.</p></details>
+</main>
+<script>// Conserved, driven ring. State units are normalized stocks, time is dimensionless.
+function run(n, gains, load, kick=0, cut=false, dt=0.05){
+  const x=Array(n).fill(1), frames=[]
+  for(let k=0;k<=Math.round(16/dt);k++){
+    const t=k*dt, active=t>=2
+    if(k===Math.round(2/dt)){x[0]-=kick;x[1]+=kick}
+    const f=x.map((v,i)=>{
+      if(cut && i===n-1)return 0
+      const wanted=v*(active&&i===1?load:1)+gains[i]*(1-x[(i+1)%n])
+      return Math.max(0,Math.min(3*v,wanted))
+    })
+    frames.push({t,x:[...x],f})
+    x.forEach((v,i)=>x[i]=v+dt*(f[(i+n-1)%n]-f[i]))
+  }
+  return frames
+}
+function metrics(rows){
+  const tail=rows.filter(r=>r.t>=12)
+  const error=Math.max(...tail.map(r=>Math.abs(1-r.x[1])))
+  const flow=Math.min(...tail.flatMap(r=>r.f))
+  const spread=Math.max(...tail.map(r=>Math.max(...r.f)-Math.min(...r.f)))
+  const drift=Math.max(...rows.map(r=>Math.abs(r.x.reduce((a,b)=>a+b,0)-r.x.length)))
+  const floor=Math.min(...rows.flatMap(r=>r.x))
+  return {error,flow,spread,drift,floor,pass:error<=.05+1e-10&&flow>=.25&&spread<.001&&drift<1e-10&&floor>=0}
+}
+if(typeof module==='object')module.exports={run,metrics}
+</script>
+<script>
+const $=id=>document.getElementById(id)
+let rows,control,n,frame,playing=false
+const pct=v=>(v*100).toFixed(2)+'%'
+const label=(x,y,v,color='#635978',size=14)=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" text-anchor="middle" fill="'+color+'">'+v+'</text>'
+function update(){
+ stop()
+ n=+$('size').value
+ const gain=+$('gain').value,load=+$('load').value,cut=$('cut').checked
+ $('g').textContent=gain
+ rows=run(n,[gain,0,0],load,0,cut)
+ control=run(n,[0,0,0],load,0,cut)
+ const m=metrics(rows)
+ $('err').textContent=pct(m.error)
+ $('base').textContent=pct(metrics(control).error)
+ $('flux').textContent=m.flow.toFixed(3)
+ $('verdict').dataset.ok=m.pass
+ $('verdict').textContent=m.pass?'Within limits':'Outside limits'
+ $('topology').textContent=n===3?'Directed cycle':'Bidirectional exchange'
+ $('scrub').value=320
+ paint()
+}
+function paint(){
+ const k=+$('scrub').value,r=rows[k],t=r.t
+ $('time').textContent='t = '+t.toFixed(2)
+ $('mass').textContent='Total stock  '+r.x.reduce((a,b)=>a+b,0).toFixed(3)
+ const coords=n===3?[[67,218],[190,63],[313,218]]:[[65,150],[315,150]]
+ let h='<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path fill="#9a79cf" d="M0 0L6 3L0 6Z"/></marker></defs>'
+ coords.forEach(([x,y],i)=>{
+  const [u,v]=coords[(i+1)%n],l=Math.hypot(u-x,v-y),a=(u-x)/l,b=(v-y)/l,o=n===2?22:0
+  const x0=x+a*55-b*o,y0=y+b*55+a*o,x1=u-a*55-b*o,y1=v-b*55+a*o
+  const cut=$('cut').checked&&i===n-1
+  h+='<path d="M'+x0+' '+y0+'L'+x1+' '+y1+'" stroke="#a989de" stroke-width="2.5" '+(cut?'stroke-dasharray="3 7"':'marker-end="url(#tip)"')+'/>'
+  if(r.f[i]>0){
+    const phase=(t*1.25)%1
+    h+='<circle cx="'+(x0+(x1-x0)*phase)+'" cy="'+(y0+(y1-y0)*phase)+'" r="5" fill="#7732d6"/>'
+  }
+  const off=n===2?47:-28
+  h+=label((x+u)/2-b*off,(y+v)/2+a*off+5,cut?'cut':r.f[i].toFixed(2))
+  h+='<circle cx="'+x+'" cy="'+y+'" r="49" fill="'+(i===1?'#f0e6ff':'#f6f4fc')+'" stroke="'+(i===1?'#8545de':'#ded5ee')+'" stroke-width="2"/>'
+  h+=label(x,y-8,'ABC'[i],'#6939ac',16)+label(x,y+18,r.x[i].toFixed(3),'#281745',18)
+ })
+ $('network').innerHTML=h+label(190,292,'B → inlet feedback  × '+$('gain').value,'#7538ce')
+ const w=$('plot').clientWidth||480,H=263,x=t=>43+(w-57)*t/16
+ const values=rows.concat(control).map(a=>a.x[1])
+ const lo=Math.min(.74,...values),hi=Math.max(1.26,...values),y=v=>213-176*(v-lo)/(hi-lo)
+ let plot='<rect x="43" y="'+y(1.05)+'" width="'+(w-57)+'" height="'+(y(.95)-y(1.05))+'" fill="#eee6ff"/>'
+ for(const v of [lo,1,hi]){
+  plot+='<path d="M43 '+y(v)+' H'+(w-14)+'" stroke="#e1d9eb"/>'+label(19,y(v)+4,v.toFixed(2),'#716784',12)
+ }
+ for(const v of [0,4,8,12,16])plot+=label(x(v),233,v,'#716784',12)
+ plot+=label(w/2,258,'Time (model units)','#716784',12)
+ plot+='<path d="M'+x(2)+' 29V213" stroke="#887994" stroke-dasharray="3 4"/>'+label(x(2),18,'Demand','#6f5f81',12)
+ for(const data of [control,rows]){
+  plot+='<polyline points="'+data.map(p=>x(p.t)+','+y(p.x[1])).join(' ')+'" fill="none" stroke-width="2.6" '+(data===rows?'stroke="#7938db"':'stroke="#d34086" stroke-dasharray="5 5"')+'/>'
+ }
+ $('plot').setAttribute('viewBox','0 0 '+w+' '+H)
+ $('plot').innerHTML=plot+'<path d="M'+x(t)+' 30V213" stroke="#413456" opacity=".4"/><circle cx="'+x(t)+'" cy="'+y(r.x[1])+'" r="5" fill="#7333d1"/>'
+}
+function stop(){playing=false;cancelAnimationFrame(frame);$('play').textContent='▶ Replay'}
+$('play').onclick=()=>{
+ if(playing)return stop()
+ playing=true;$('play').textContent='Pause'
+ if(+$('scrub').value===320)$('scrub').value=0
+ const start=performance.now()-25*Number($('scrub').value)
+ function tick(now){
+  $('scrub').value=Math.min(320,Math.floor((now-start)/25));paint()
+  if(+$('scrub').value>=320)stop()
+  else frame=requestAnimationFrame(tick)
+ }
+ frame=requestAnimationFrame(tick)
+}
+$('size').onchange=()=>{$('gain').value=$('size').value==='2'?4:8;update()}
+$('gain').oninput=$('load').onchange=$('cut').onchange=update
+$('scrub').oninput=()=>{stop();paint()}
+window.onresize=paint
+update()
+</script></html>

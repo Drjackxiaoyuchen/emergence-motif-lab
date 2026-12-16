@@ -1,164 +1,319 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Emergence · Minimal cycles</title>
+<title>Emergence · Pattern atlas</title>
 <style>
-*{box-sizing:border-box}body{background:linear-gradient(125deg,#f9f8ff,#fcfaff 55%,#fff3f8);font:15px/1.55 system-ui,sans-serif;color:#271e40;margin:0;padding:0 4vw 50px;min-height:100vh}main{max-width:1150px;margin:auto}
-header,.row,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
-header{padding:24px 0;border-bottom:1px solid #e6deef}header b{font-size:22px;letter-spacing:-1px}header i{display:inline-block;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#783cda,#fa60ae);margin-right:10px;box-shadow:6px -5px 0 -4px #f895c6}
-a{color:#6735b7;text-decoration:none}h1{font-size:clamp(31px,4vw,50px);letter-spacing:-.05em;line-height:1.14;margin:28px 0 10px;font-weight:660}
-p{color:#675d7b;margin:6px 0 18px}h2{font-size:21px;margin:0 0 5px;letter-spacing:-.6px}
-small{color:#746987;font-size:12px;font-weight:550}nav{margin:22px 0;justify-content:flex-start}
-button,select{font:inherit;color:#392756;background:#fff;border:1px solid #dacdec;border-radius:10px;padding:10px 15px;cursor:pointer}button:hover{border-color:#8d51e5}
-#play{background:#7336d1;color:white;min-width:110px}
-label{display:flex;align-items:center;gap:9px;font-size:14px;flex-wrap:wrap}input{accent-color:#783ce0;min-width:0}
-section{display:grid;grid-template-columns: .9fr 1.25fr;gap:18px}
-article,details{padding:23px;border:1px solid #e8def5;background:white;border-radius:20px;box-shadow:0 6px 26px #52278207;min-width:0}
-svg{display:block;width:100%;overflow:visible}#network{max-width:375px;margin:0 auto}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:15px;border-top:1px solid #eee7f8;padding-top:15px}.stats b{font-size:clamp(17px,2vw,25px);display:block;font-weight:630}
-b,output,svg{font-variant-numeric:tabular-nums}output{color:#7039ce;font-weight:650}
-#verdict{font-size:13px;padding:6px 10px;border-radius:8px;background:#eee7ff;color:#6532b8}
-#verdict[data-ok=false]{background:#fff0e9;color:#983c1d}
-#timeline{width:100%;margin:12px 0}#plot{margin:18px 0 0}.legend{display:flex;gap:16px;font-size:13px;flex-wrap:wrap}
-.legend span:first-child{color:#7033cf}.legend span:nth-child(2){color:#b43479}
-footer{margin:16px 0 24px}#scrub{flex:1;min-width:130px}
-details{margin:14px 0}summary{cursor:pointer;font-weight:620}details p{margin:12px 0}
-table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}td,th{padding:8px 4px;border-bottom:1px solid #ece7f7;text-align:left}
-@media(max-width:820px){section{grid-template-columns:1fr}article,details{padding:16px}nav{gap:12px}label{width:100%}#network{max-width:315px}#plot{margin-top:24px}table{font-size:12px}body{padding:0 12px 24px}.stats small{font-size:11px}}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#eff4ff;--dim:#acb6ce;--line:#ffffff21;--accent:#78f4d2}
+body{margin:0;background:radial-gradient(ellipse 80% 580px at 55% 0,#20233f,transparent),#0a0d16;color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1420px;padding:0 5vw 55px;margin:auto}
+header,nav,footer,.rail,.controls,.label,.filters{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,footer,.rail,.label{justify-content:space-between}
+header,footer{padding:23px 0;border-bottom:1px solid var(--line);font-size:14px}
+strong{font-size:23px;letter-spacing:-1px;display:flex;gap:13px;align-items:center}
+i{width:7px;height:7px;background:var(--accent);box-shadow:-9px 9px var(--accent),0 9px var(--accent),9px 9px var(--accent),9px 0 var(--accent),0 -9px var(--accent);margin:0 8px;transform:scale(.9)}
+a{color:var(--dim);text-decoration:none}
+a:hover{color:white;text-decoration:underline}
+section{display:grid;grid-template-columns:30% minmax(0,1fr);gap:4%;align-items:center;margin:38px 0 42px}
+small,output,.label{font:12px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+small{color:var(--accent)}
+h1,h2,h3{letter-spacing:-.05em;line-height:1.04;margin:16px 0}
+h1{font-size:clamp(40px,4.6vw,70px);text-wrap:balance}
+h2{font-size:32px}
+p{color:var(--dim);line-height:1.62;margin:15px 0 25px}
+button,select{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:9px;padding:9px 14px;cursor:pointer}
+button:hover,select:hover{border-color:#ffffff80}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent)}
+nav{font-size:14px;gap:9px}
+aside a{display:inline-block;margin-top:25px;font-size:14px;color:var(--accent)}
+article{border:1px solid #ffffff29;background:#101523;border-radius:20px;overflow:hidden}
+canvas{width:100%;display:block}
+.controls{padding:14px 18px;font-size:14px;gap:9px}
+input{width:100%;display:block;accent-color:var(--accent);margin:0;cursor:ew-resize}
+#play{color:#08101a;background:var(--accent);font-weight:650;min-width:90px}
+output{margin-left:auto;letter-spacing:0}
+.rail{border-top:1px solid var(--line);padding:19px 0}
+.filters{gap:6px}
+.filters button{border-radius:30px;font-size:14px;border-color:transparent;color:var(--dim);padding:7px 13px}
+.filters button:hover{color:white}
+.filters button[aria-pressed=true]{color:white;background:#282f42}
+#gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{padding:0;border-radius:15px;overflow:hidden;text-align:left;background:#111522;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card[aria-current=true]{border-color:var(--accent)}
+.card b{display:block;padding:14px 16px 5px;font-size:18px;letter-spacing:-.035em}
+.label{padding:0 16px 16px;font-size:11px}
+footer{margin-top:32px;border-top:1px solid var(--line);border-bottom:none}
+footer p{max-width:650px;margin:0}
+@media(max-width:990px){#gallery{grid-template-columns:repeat(3,1fr)}section{grid-template-columns:34% minmax(0,1fr)}output{font-size:11px}}
+@media(max-width:820px){section{display:flex;flex-direction:column;align-items:stretch;gap:18px;margin:22px 0}aside a{margin:0}aside nav{float:right}h1{margin:9px 0}p{margin:8px 0 14px}header{gap:14px}header nav{gap:12px}.rail{gap:0}#gallery{grid-template-columns:repeat(2,1fr);gap:10px}.card b{font-size:16px;padding:10px}.label{padding:0 10px 12px}.controls{padding:10px;gap:6px}button,select{padding:7px 9px}.filters button{padding:6px 9px}main{padding:0 4vw 25px}}
+@media(max-width:480px){header nav{font-size:13px}output{width:100%;text-align:center}.card b{min-height:58px;line-height:1.15}.label{font-size:10px;gap:3px}.filters{margin-bottom:12px}}
 </style>
 <main>
-<header><b><i></i> Emergence</b><a href="mining.html">Pattern mining →</a><a href="civilization.html">Civilization →</a><a href="https://github.com/Drjackxiaoyuchen/emergence-motif-lab">Research notebook ↗</a></header>
-<h1>How small can a self-regulating cycle be?</h1>
-<p>Change demand at pool B. Can one local feedback rule hold B within 5% of its target while material keeps moving?</p>
-<nav>
-<select id="size" aria-label="Network"><option value="3">3 pools · directed cycle</option><option value="2">2 pools · exchange</option></select>
-<label>Demand<select id="load"><option value=".75">−25%</option><option value="1.25">+25%</option><option value="1">Unchanged</option></select></label>
-<label>Feedback gain <input id="gain" type="range" min="0" max="12" value="8"><output id="g"></output></label>
-<label><input type="checkbox" id="cut"> Break return path</label>
-</nav>
+<header><strong><i></i>Emergence</strong><nav><a href="mining.html">Pattern mining</a><a href="cycles.html">Minimal cycles</a><a href="civilization.html">Sandbox</a><a href="https://github.com/Drjackxiaoyuchen/emergence-motif-lab">GitHub ↗</a></nav></header>
 <section>
-<article><h2 id="topology"></h2><small>Pool values are stocks. Arrow labels show flow per time unit.</small>
-<svg id="network" viewBox="0 0 380 302" role="img" aria-label="Current stocks and directed flows"></svg>
-<div class="row"><b id="mass"></b><small id="time"></small></div>
-</article>
-<article>
-<div class="row"><h2>Response of pool B</h2><span id="verdict"></span></div>
-<div class="legend"><span>━ Selected model</span><span>┄ No feedback</span><span>Shaded ±5% band</span></div>
-<svg id="plot" role="img" aria-label="Pool B over time compared with feedback disabled"></svg>
-<div class="stats"><div><small>Worst late error</small><b id="err"></b></div><div><small>No feedback</small><b id="base"></b></div><div><small>Min. late flow</small><b id="flux"></b></div></div>
+<aside><small id="chapter"></small><h1 id="name"></h1><p id="story"></p>
+<nav><button id="back" aria-label="Previous case">←</button><button id="next">Next case →</button></nav>
+<a id="more" href="mining.html"></a></aside>
+<article><canvas id="screen" width="1664" height="1024" aria-label="Conway Life replay"></canvas>
+<input type="range" id="time" min="0" value="0" aria-label="Generation">
+<div class="controls"><button id="play"></button><button id="reset">Restart</button><button id="step">Step</button><select id="speed" aria-label="Playback speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select><output id="stats"></output></div>
 </article></section>
-<footer><button id="play">▶ Replay</button><input id="scrub" type="range" min="0" max="320" value="320" aria-label="Simulation time"><small>Demand changes at t = 2 · Scored over t = 12–16</small></footer>
-<details open><summary>What did the search find?</summary>
-<p>Both networks regulate B under the two sustained demand shifts. With just two pools, forward and reverse flows cancel on one link at steady state. A three-pool ring can carry a directed current around three distinct links. Three is the structural lower bound for that definition of a cycle in a simple graph.</p>
-<table><tr><th>Topology</th><th>Passed / tested</th><th>Smallest one-link gain</th><th>Worst late error</th></tr><tr><td>Exchange</td><td>29 / 37</td><td>4</td><td>4.35%</td></tr><tr><td>Ring</td><td>48 / 85</td><td>8</td><td>4.76%</td></tr></table>
-<p>The table uses both loads. The chart scores the selected load only. Try gain 7 in the ring at −25%. Then increase it to 8. Break the return path to test whether regulation survives loss of circulation.</p>
-</details>
-<details><summary>Local rule, assumptions and limits</summary>
-<p>Every pool starts at 1. Each directed edge moves its source stock per unit time, except B’s outflow, which scales with demand. The inlet to B adds gain × (1 − B). Every flow is clipped between zero and three times the source stock. Pools update simultaneously every 0.05 time units.</p>
-<p>The search tries each subset of destination feedback edges with a shared integer gain from 1 to 12, plus a zero-gain control. This interactive view isolates the winning inlet rule. A pass requires late error ≤5%, flow ≥0.25 on every edge, flow spread below 0.001, nonnegative stocks and conserved total. The gain-zero control must fail the two-load benchmark to establish a feedback advantage.</p>
-<p>Stocks are conserved. The model assumes external energy to sustain directed transfers. Sensors, setpoint and energy supply are implicit. These normalized units are illustrative. No biochemical rates or protein predictions were fitted.</p></details>
+<div class="rail"><h2>Pattern atlas</h2><div class="filters" id="filters"></div></div>
+<div id="gallery"></div>
+<footer><p>Conway’s Game of Life · B3/S23. The gallery includes classic patterns, composed scenes and tested perturbations. Trade Winds wraps at the edges. Faint trails show earlier generations. Repair replays show only live cells.</p><a href="https://github.com/Drjackxiaoyuchen/emergence-motif-lab/tree/main/results">Open research log ↗</a></footer>
 </main>
-<script>// Conserved, driven ring. State units are normalized stocks, time is dimensionless.
-function run(n, gains, load, kick=0, cut=false, dt=0.05){
-  const x=Array(n).fill(1), frames=[]
-  for(let k=0;k<=Math.round(16/dt);k++){
-    const t=k*dt, active=t>=2
-    if(k===Math.round(2/dt)){x[0]-=kick;x[1]+=kick}
-    const f=x.map((v,i)=>{
-      if(cut && i===n-1)return 0
-      const wanted=v*(active&&i===1?load:1)+gains[i]*(1-x[(i+1)%n])
-      return Math.max(0,Math.min(3*v,wanted))
-    })
-    frames.push({t,x:[...x],f})
-    x.forEach((v,i)=>x[i]=v+dt*(f[(i+n-1)%n]-f[i]))
+<script>
+(function(root){
+const W=208,H=128
+const pieces={
+ glider:['.O.','..O','OOO'],
+ block:['OO','OO'],
+ beacon:['OO..','OO..','..OO','..OO'],
+ toad:['.OOO','OOO.'],
+ hive:['.OO.','O..O','.OO.'],
+ ship:['.O..O','O....','O...O','OOOO.'],
+ acorn:['.O.....','...O...','OO..OOO'],
+ spark:['.OO','OO.','.O.'],
+ bridge:['OO..','O.O.','.O.O','..OO'],
+ pulsar:['..OOO...OOO..','.............','O....O.O....O','O....O.O....O','O....O.O....O','..OOO...OOO..','.............','..OOO...OOO..','O....O.O....O','O....O.O....O','O....O.O....O','.............','..OOO...OOO..'],
+ source:['........................O...........','......................O.O...........','............OO......OO............OO','...........O...O....OO............OO','OO........O.....O...OO..............','OO........O...O.OO....O.O...........','..........O.....O.......O...........','...........O...O....................','............OO......................']
+}
+function shape(id,x,y,r=0){
+ const rows=pieces[id],cells=[]
+ rows.forEach((row,j)=>[...row].forEach((v,i)=>{
+  if(v!== 'O')return
+  let a=i-(rows[0].length-1)/2,b=j-(rows.length-1)/2
+  for(let k=0;k<r;k++) [a,b]=[-b,a]
+  cells.push([Math.round(x+a),Math.round(y+b)])
+ }))
+ return cells
+}
+function empty(){return new Uint8Array(W*H)}
+function stamp(b,id,x,y,r=0,value=1){
+ for(const [a,d] of shape(id,x,y,r))if(a>=0&&a<W&&d>=0&&d<H)b[a+d*W]=value
+}
+function seed(id){
+ const b=empty()
+ const add=(name,x,y,r=0)=>stamp(b,name,103.5+x,63.5+y,r)
+ function reflect(name,x,y){
+  for(const [a,d] of shape(name,x,y))for(const i of [a,W-1-a])for(const j of [d,H-1-d])b[i+W*j]=1
+ }
+ function town(x,y){
+  add('pulsar',x,y)
+  for(const u of [-1,1])for(const v of [-1,1])add('bridge',x+u*10,y+v*10)
+ }
+ if(id===0){
+  reflect('source',25.5,13)
+  reflect('pulsar',27,51)
+  reflect('pulsar',64,16)
+  reflect('bridge',13,38)
+  reflect('toad',14,30)
+  reflect('beacon',27,38)
+  reflect('hive',53,11)
+  reflect('beacon',52,23)
+  reflect('bridge',72,31)
+  reflect('hive',86,17)
+  reflect('block',16,60)
+  reflect('block',39,58)
+  reflect('toad',95,35)
+  reflect('bridge',96,10)
+  reflect('beacon',12,53)
+  reflect('block',83,24)
+  reflect('hive',34,29)
+  reflect('bridge',45,45)
+  reflect('beacon',52,54)
+  town(0,0)
+  add('pulsar',0,-42);add('pulsar',0,42)
+  for(const d of [-1,1]){add('beacon',0,d*23);add('toad',d*16,0)}
+ }else if(id===1){
+  for(let row=-1;row<=1;row++){
+   const y=row*42
+   for(let col=-2;col<=2;col++){
+    const x=col*40
+    town(x,y)
+    add('beacon',x-17,y,1);add('hive',x+16,y-6);add('toad',x+16,y+6)
+   }
   }
-  return frames
+  for(const y of [-61,-21,21]){
+   for(let k=0;k<8;k++)add('ship',-96+k*26,y,y===-21?2:0)
+  }
+ }else if(id===2){
+  for(const x of [-80,-40,0,40,80])for(const y of [-44,0,44]){
+   if(x||y)town(x,y)
+  }
+  add('acorn',0,0)
+  for(let r=0;r<4;r++)add('spark',Math.round(23*Math.cos(r*Math.PI/2)),Math.round(23*Math.sin(r*Math.PI/2)),r)
+ }else{
+  for(let x=9;x<W-5;x+=10)for(let y=9;y<H-5;y+=10){
+   const tile=(x+y)%40===18?'block':'bridge'
+   stamp(b,tile,x,y)
+  }
+ }
+ return b
 }
-function metrics(rows){
-  const tail=rows.filter(r=>r.t>=12)
-  const error=Math.max(...tail.map(r=>Math.abs(1-r.x[1])))
-  const flow=Math.min(...tail.flatMap(r=>r.f))
-  const spread=Math.max(...tail.map(r=>Math.max(...r.f)-Math.min(...r.f)))
-  const drift=Math.max(...rows.map(r=>Math.abs(r.x.reduce((a,b)=>a+b,0)-r.x.length)))
-  const floor=Math.min(...rows.flatMap(r=>r.x))
-  return {error,flow,spread,drift,floor,pass:error<=.05+1e-10&&flow>=.25&&spread<.001&&drift<1e-10&&floor>=0}
+function step(b,wrap=false){
+ const next=empty()
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+  const i=y*W+x
+  let n=0
+  if(x&&x<W-1&&y&&y<H-1){
+   n=b[i-1]+b[i+1]+b[i-W-1]+b[i-W]+b[i-W+1]+b[i+W-1]+b[i+W]+b[i+W+1]
+  }else{
+   for(let a=-1;a<=1;a++)for(let d=-1;d<=1;d++){
+    if(!a&&!d)continue
+    if(wrap)n+=b[(x+a+W)%W+((y+d+H)%H)*W]
+    else n+=b[x+a>=0&&x+a<W?i+a+d*W:-1]||0
+   }
+  }
+  next[i]=+(n===3||n===2&&b[i])
+ }
+ return next
 }
-if(typeof module==='object')module.exports={run,metrics}
+const api={W,H,pieces,shape,stamp,step,seed,empty}
+if(typeof module==='object')module.exports=api
+else root.Worlds=api
+})(globalThis)
+
 </script>
 <script>
-const $=id=>document.getElementById(id)
-let rows,control,n,frame,playing=false
-const pct=v=>(v*100).toFixed(2)+'%'
-const label=(x,y,v,color='#635978',size=14)=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" text-anchor="middle" fill="'+color+'">'+v+'</text>'
-function update(){
- stop()
- n=+$('size').value
- const gain=+$('gain').value,load=+$('load').value,cut=$('cut').checked
- $('g').textContent=gain
- rows=run(n,[gain,0,0],load,0,cut)
- control=run(n,[0,0,0],load,0,cut)
- const m=metrics(rows)
- $('err').textContent=pct(m.error)
- $('base').textContent=pct(metrics(control).error)
- $('flux').textContent=m.flow.toFixed(3)
- $('verdict').dataset.ok=m.pass
- $('verdict').textContent=m.pass?'Within limits':'Outside limits'
- $('topology').textContent=n===3?'Directed cycle':'Bidirectional exchange'
- $('scrub').value=320
- paint()
-}
-function paint(){
- const k=+$('scrub').value,r=rows[k],t=r.t
- $('time').textContent='t = '+t.toFixed(2)
- $('mass').textContent='Total stock  '+r.x.reduce((a,b)=>a+b,0).toFixed(3)
- const coords=n===3?[[67,218],[190,63],[313,218]]:[[65,150],[315,150]]
- let h='<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path fill="#9a79cf" d="M0 0L6 3L0 6Z"/></marker></defs>'
- coords.forEach(([x,y],i)=>{
-  const [u,v]=coords[(i+1)%n],l=Math.hypot(u-x,v-y),a=(u-x)/l,b=(v-y)/l,o=n===2?22:0
-  const x0=x+a*55-b*o,y0=y+b*55+a*o,x1=u-a*55-b*o,y1=v-b*55+a*o
-  const cut=$('cut').checked&&i===n-1
-  h+='<path d="M'+x0+' '+y0+'L'+x1+' '+y1+'" stroke="#a989de" stroke-width="2.5" '+(cut?'stroke-dasharray="3 7"':'marker-end="url(#tip)"')+'/>'
-  if(r.f[i]>0){
-    const phase=(t*1.25)%1
-    h+='<circle cx="'+(x0+(x1-x0)*phase)+'" cy="'+(y0+(y1-y0)*phase)+'" r="5" fill="#7732d6"/>'
+(function(root){
+const w=typeof module==='object'?require('./worlds'):root.Worlds
+const {W,H,step,shape,seed}=w
+const joint=typeof module==='object'?require('./results/joint.json'):{"counts": {"raw": 45688, "other": 11193, "timeout": 4638, "empty": 1149, "return": 95}, "unique": 17075, "results": [{"a": [[-5, -4], [-4, -4], [-4, -3], [-4, -2], [-3, -1], [-2, -2], [-2, -1]], "b": [[0, 1], [0, 2], [1, 0], [1, 2], [2, 0], [2, 1]], "t": 3, "loss": [true, true], "alone": [["timeout", 128], ["other", 2]]}]}
+const double=typeof module==='object'?require('./results/double.json'):{"raw": 25300, "unique": 6325, "counts": {"timeout": 1922, "other": 3712, "empty": 576, "return": 115}, "hits": [{"a": [[3, 4], [3, 5], [4, 4], [4, 6], [5, 6], [6, 6], [6, 7]], "b": [[0, 1], [0, 2], [1, 0], [1, 2], [2, 0], [2, 1]], "toggle": [[0, 1], [2, 2]], "t": 3, "loss": [true, true], "alone": [["timeout", 128], ["timeout", 128]], "distances": [3, 2, 2], "matched": 87}, {"a": [[3, 4], [3, 5], [4, 4], [4, 6], [5, 6], [6, 6], [6, 7]], "b": [[0, 1], [0, 2], [1, 0], [1, 2], [2, 0], [2, 1]], "toggle": [[2, 0], [3, 1]], "t": 4, "loss": [true, true], "alone": [["return", 1], ["other", 3]], "distances": [4, 3, 1], "matched": 72}]}
+const parse=s=>s.split('/').flatMap((r,y)=>[...r].flatMap((v,x)=>v==='o'?[[x,y]]:[]))
+const pieces=id=>shape(id,0,0)
+const g=parse('.o./..o/ooo')
+const repair=h=>[...h.a,...h.b].filter(([x,y])=>!h.toggle.some(([i,j])=>x===i&&y===j)).concat(h.toggle.filter(([x,y])=>![...h.a,...h.b].some(([i,j])=>x===i&&y===j)))
+const cases=[
+ ['citadel','The Citadel','Systems',360,21,'Four sources send gliders toward the middle. Follow the first pair until they collide.',0],
+ ['trade','Trade Winds','Systems',156,15,'Watch three lanes of spaceships pass fifteen pulsars. Every cell returns to its starting state at step 156.',1],
+ ['frontier','The Frontier','Systems',480,24,'Four R-pentominoes surround an Acorn. See which pulsars survive as the five regions expand.',2],
+ ['pulsar','Pulsar','Rhythm',12,3,'Watch the four quadrants contract and expand together. The whole pattern repeats every three steps.',pieces('pulsar')],
+ ['pentadecathlon','Pentadecathlon','Rhythm',30,6,'Two gaps in a long spine open and close. Count fifteen steps between identical shapes.',parse('..o....o../oo.oooo.oo/..o....o..')],
+ ['toad','Toad','Rhythm',8,2,'Six live cells switch between two staggered rows and an open ring.',pieces('toad')],
+ ['beacon','Beacon','Rhythm',8,2,'Two blocks touch at a corner. Only the two cells closest to each other blink.',pieces('beacon')],
+ ['glider','Glider','Motion',64,8,'After four steps the same five-cell shape appears one square farther along the diagonal.',g],
+ ['lwss','Lightweight spaceship','Motion',80,12,'Follow the leading edge. This ship travels two squares horizontally every four steps.',pieces('ship')],
+ ['source','Gosper glider gun','Motion',180,15,'The central regions return to their original state every thirty steps and release another glider.',pieces('source')],
+ ['collision','Mutual annihilation','Collision',50,8,'Two reflected gliders approach head-on. At step 44 the last live cells disappear.',g.concat(g.map(([x,y])=>[22-x,22-y]))],
+ ['cross','Crossing paths','Collision',72,8,'Change the angle of approach. What remains after two diagonal paths intersect?',g.concat(g.map(([x,y])=>[22-x,y]))],
+ ['acorn','Acorn','Growth',320,18,'Seven cells start a cascade. Scrub backward to see where the first distant cluster came from.',pieces('acorn')],
+ ['diehard','Diehard','Growth',138,10,'A long burst of activity ends with an empty field at generation 130.',parse('......o./oo....../.o...ooo')],
+ ['r','R-pentomino','Growth',180,14,'Five cells unfold into shifting clusters. Look for gliders leaving the active region.',pieces('spark')],
+ ['block','Missing corner','Repair',4,1,'Three neighbors restore the missing corner of a block in a single update.',parse('.o/oo')],
+ ['hive','Broken beehive','Repair',5,1,'Delete one cell from this beehive and every cell disappears in three steps.',parse('.o/..o/o.o/.o')],
+ ['joint','Joint recovery','Repair',6,1,'An extra cell disturbs a ship beside an eater. Both lose cells and recover together at step three.',repair({...joint.results[0],toggle:[[0,0]]})],
+ ['pair-a','Two changes A','Repair',6,1,'One cell moves. At step two this field joins the known recovery sequence, then returns at step three.',repair(double.hits[0])],
+ ['pair-b','Two changes B','Repair',7,1,'A different move reaches the single-site disturbance after one step. The pair is restored at step four.',repair(double.hits[1])]
+]
+function simulate(entry){
+ const [id,,,limit,,,p]=entry
+ const system=typeof p==='number'
+ const initial=system?seed(p):w.empty()
+ if(!system)for(const [x,y] of p)initial[x+98+(y+54)*W]=1
+ const frames=[initial]
+ let x0=W,y0=H,x1=0,y1=0
+ for(let t=0;t<=limit;t++){
+  const b=frames[t]
+  for(let i=0;i<b.length;i++)if(b[i]){
+   const x=i%W,y=Math.floor(i/W)
+   x0=Math.min(x,x0);x1=Math.max(x,x1);y0=Math.min(y,y0);y1=Math.max(y,y1)
   }
-  const off=n===2?47:-28
-  h+=label((x+u)/2-b*off,(y+v)/2+a*off+5,cut?'cut':r.f[i].toFixed(2))
-  h+='<circle cx="'+x+'" cy="'+y+'" r="49" fill="'+(i===1?'#f0e6ff':'#f6f4fc')+'" stroke="'+(i===1?'#8545de':'#ded5ee')+'" stroke-width="2"/>'
-  h+=label(x,y-8,'ABC'[i],'#6939ac',16)+label(x,y+18,r.x[i].toFixed(3),'#281745',18)
- })
- $('network').innerHTML=h+label(190,292,'B → inlet feedback  × '+$('gain').value,'#7538ce')
- const w=$('plot').clientWidth||480,H=263,x=t=>43+(w-57)*t/16
- const values=rows.concat(control).map(a=>a.x[1])
- const lo=Math.min(.74,...values),hi=Math.max(1.26,...values),y=v=>213-176*(v-lo)/(hi-lo)
- let plot='<rect x="43" y="'+y(1.05)+'" width="'+(w-57)+'" height="'+(y(.95)-y(1.05))+'" fill="#eee6ff"/>'
- for(const v of [lo,1,hi]){
-  plot+='<path d="M43 '+y(v)+' H'+(w-14)+'" stroke="#e1d9eb"/>'+label(19,y(v)+4,v.toFixed(2),'#716784',12)
+  if(t<limit)frames.push(step(b,id==='trade'))
  }
- for(const v of [0,4,8,12,16])plot+=label(x(v),233,v,'#716784',12)
- plot+=label(w/2,258,'Time (model units)','#716784',12)
- plot+='<path d="M'+x(2)+' 29V213" stroke="#887994" stroke-dasharray="3 4"/>'+label(x(2),18,'Demand','#6f5f81',12)
- for(const data of [control,rows]){
-  plot+='<polyline points="'+data.map(p=>x(p.t)+','+y(p.x[1])).join(' ')+'" fill="none" stroke-width="2.6" '+(data===rows?'stroke="#7938db"':'stroke="#d34086" stroke-dasharray="5 5"')+'/>'
- }
- $('plot').setAttribute('viewBox','0 0 '+w+' '+H)
- $('plot').innerHTML=plot+'<path d="M'+x(t)+' 30V213" stroke="#413456" opacity=".4"/><circle cx="'+x(t)+'" cy="'+y(r.x[1])+'" r="5" fill="#7333d1"/>'
+ return {frames,box:system?[0,0,W,H]:[x0,y0,x1-x0+1,y1-y0+1]}
 }
-function stop(){playing=false;cancelAnimationFrame(frame);$('play').textContent='▶ Replay'}
-$('play').onclick=()=>{
- if(playing)return stop()
- playing=true;$('play').textContent='Pause'
- if(+$('scrub').value===320)$('scrub').value=0
- const start=performance.now()-25*Number($('scrub').value)
- function tick(now){
-  $('scrub').value=Math.min(320,Math.floor((now-start)/25));paint()
-  if(+$('scrub').value>=320)stop()
-  else frame=requestAnimationFrame(tick)
+const api={cases,simulate}
+if(typeof module==='object')module.exports=api
+else root.Atlas=api
+})(globalThis)
+
+</script>
+<script>
+const {cases,simulate}=Atlas,{W,H}=Worlds,$=id=>document.getElementById(id)
+const colors={Systems:'#81f5d5',Growth:'#ffba78',Motion:'#89c9ff',Rhythm:'#b3a3ff',Repair:'#ff9bb1',Collision:'#fee181'}
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+let playing=!reduced,idx,record,frame=0,last=0,filter='All'
+function paint(canvas,rec,t,accent){
+ const g=canvas.getContext('2d'),w=canvas.width,h=canvas.height,[x,y,bw,bh]=rec.box
+ const a=Math.min(w/(bw+3),h/(bh+3)),left=(w-a*bw)/2,top=(h-a*bh)/2
+ const bg=g.createRadialGradient(w*.55,h*.43,1,w*.55,h*.43,w*.7)
+ bg.addColorStop(0,'#1d2341');bg.addColorStop(1,'#060914');g.fillStyle=bg;g.fillRect(0,0,w,h)
+ const pitch=Math.max(18,a)
+ g.fillStyle='#ffffff1f'
+ for(let i=left%pitch;i<w;i+=pitch)for(let j=top%pitch;j<h;j+=pitch)g.fillRect(i,j,2,2)
+ let count=0
+ for(const lag of (accent===colors.Repair||!rec.frames[t].includes(1)?[0]:[4,2,1,0])){
+  if(t<lag)continue
+  const field=rec.frames[t-lag],prev=rec.frames[t-1]
+  for(let i=0;i<field.length;i++)if(field[i]){
+   if(!lag)count++
+   g.fillStyle=lag?['','#504875','#34315b','','#29284c'][lag]:!prev||prev[i]?accent:'#fff3e1'
+   g.fillRect(left+(i%W-x+.08)*a,top+(Math.floor(i/W)-y+.08)*a,Math.max(1.4,a*.84),Math.max(1.4,a*.84))
+  }
  }
- frame=requestAnimationFrame(tick)
+ g.save();g.globalCompositeOperation='screen';g.globalAlpha=.48;g.filter='blur('+Math.min(14,Math.max(3,a*.56))+'px)';g.drawImage(canvas,0,0);g.restore()
+ return count
 }
-$('size').onchange=()=>{$('gain').value=$('size').value==='2'?4:8;update()}
-$('gain').oninput=$('load').onchange=$('cut').onchange=update
-$('scrub').oninput=()=>{stop();paint()}
-window.onresize=paint
-update()
+function draw(){
+ const pop=paint($('screen'),record,frame,colors[cases[idx][2]])
+ $('stats').textContent='Gen '+frame+' / '+(record.frames.length-1)+'   ·   '+pop+' live'
+ $('time').value=frame
+}
+function setPlay(value){playing=value;last=performance.now();$('play').textContent=value?'Ⅱ Pause':'▶ Play'}
+function choose(n){
+ idx=n;frame=0;record=simulate(cases[n])
+ const [id,name,group,limit,,story]=cases[n]
+ document.documentElement.style.setProperty('--accent',colors[group])
+ $('chapter').textContent='Case '+String(n+1).padStart(2,'0')+' / '+cases.length+'   ·   '+group
+ $('name').textContent=name;$('story').textContent=story;$('time').max=limit
+ const systems=group==='Systems'
+ $('more').href=systems?'civilization.html#'+id:'mining.html'
+ $('more').textContent=systems?'Edit this world ↗':'Explore recovery tests ↗'
+ Array.from($('gallery').children).forEach((card,k)=>card.setAttribute('aria-current',n===k))
+ if(location.hash!=='#'+id)location.hash=id
+ draw();setPlay(playing)
+}
+function route(){const n=Math.max(0,cases.findIndex(c=>c[0]===location.hash.slice(1)));if(n!==idx)choose(n)}
+function move(delta){
+ const ids=cases.map((c,i)=>i).filter(i=>filter==='All'||cases[i][2]===filter)
+ const cur=ids.indexOf(idx)
+ choose(ids[(cur<0?(delta>0?0:ids.length-1):(cur+delta+ids.length)%ids.length)])
+}
+for(const group of ['All',...new Set(cases.map(c=>c[2]))]){
+ const btn=document.createElement('button');btn.textContent=group==='All'?'All '+cases.length:group
+ btn.setAttribute('aria-pressed',group===filter)
+ btn.onclick=()=>{
+  filter=group
+  for(const b of $('filters').children)b.setAttribute('aria-pressed',b===btn)
+  Array.from($('gallery').children).forEach((b,i)=>b.hidden=filter!=='All'&&cases[i][2]!==filter)
+ }
+ $('filters').append(btn)
+}
+cases.forEach((c,i)=>{
+ const card=document.createElement('button');card.className='card'
+ card.innerHTML='<canvas width="624" height="340"></canvas><b>'+c[1]+'</b><span class="label"><span style="color:'+colors[c[2]]+'">'+c[2]+'</span>№ '+String(i+1).padStart(2,'0')+'</span>'
+ card.onclick=()=>{choose(i);window.scrollTo({top:0,behavior:reduced?'instant':'smooth'})}
+ $('gallery').append(card)
+})
+function preview(i){
+ if(i>=cases.length)return
+ const rec=simulate(cases[i]),t=[180,16,220,0,6,1,0,24,40,150,30,28,170,60,120,0,0,1,1,2][i]
+ paint($('gallery').children[i].firstChild,rec,t,colors[cases[i][2]])
+ requestAnimationFrame(()=>preview(i+1))
+}
+$('next').onclick=()=>move(1);$('back').onclick=()=>move(-1)
+$('play').onclick=()=>setPlay(!playing)
+$('reset').onclick=()=>{frame=0;last=performance.now();draw()}
+$('step').onclick=()=>{setPlay(false);frame=(frame+1)%record.frames.length;draw()}
+$('time').oninput=e=>{setPlay(false);frame=+e.target.value;draw()}
+function tick(now){
+ const dt=1000/(cases[idx][4]*+$('speed').value)
+ if(playing&&now-last>=dt){
+  frame=(frame+1)%record.frames.length;last=now-(now-last)%dt;draw()
+ }
+ requestAnimationFrame(tick)
+}
+window.onhashchange=route;route();requestAnimationFrame(tick);requestAnimationFrame(()=>preview(0))
 </script></html>

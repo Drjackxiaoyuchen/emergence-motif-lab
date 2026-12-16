@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emergence · Pattern atlas</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#eff4ff;--dim:#acb6ce;--line:#ffffff21;--accent:#78f4d2}
+body{margin:0;background:radial-gradient(ellipse 80% 580px at 55% 0,#20233f,transparent),#0a0d16;color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1420px;padding:0 5vw 55px;margin:auto}
+header,nav,footer,.rail,.controls,.label,.filters{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,footer,.rail,.label{justify-content:space-between}
+header,footer{padding:23px 0;border-bottom:1px solid var(--line);font-size:14px}
+strong{font-size:23px;letter-spacing:-1px;display:flex;gap:13px;align-items:center}
+i{width:7px;height:7px;background:var(--accent);box-shadow:-9px 9px var(--accent),0 9px var(--accent),9px 9px var(--accent),9px 0 var(--accent),0 -9px var(--accent);margin:0 8px;transform:scale(.9)}
+a{color:var(--dim);text-decoration:none}
+a:hover{color:white;text-decoration:underline}
+section{display:grid;grid-template-columns:30% minmax(0,1fr);gap:4%;align-items:center;margin:38px 0 42px}
+small,output,.label{font:12px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+small{color:var(--accent)}
+h1,h2,h3{letter-spacing:-.05em;line-height:1.04;margin:16px 0}
+h1{font-size:clamp(40px,4.6vw,70px);text-wrap:balance}
+h2{font-size:32px}
+p{color:var(--dim);line-height:1.62;margin:15px 0 25px}
+button,select{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:9px;padding:9px 14px;cursor:pointer}
+button:hover,select:hover{border-color:#ffffff80}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent)}
+nav{font-size:14px;gap:9px}
+aside a{display:inline-block;margin-top:25px;font-size:14px;color:var(--accent)}
+article{border:1px solid #ffffff29;background:#101523;border-radius:20px;overflow:hidden}
+canvas{width:100%;display:block}
+.controls{padding:14px 18px;font-size:14px;gap:9px}
+input{width:100%;display:block;accent-color:var(--accent);margin:0;cursor:ew-resize}
+#play{color:#08101a;background:var(--accent);font-weight:650;min-width:90px}
+output{margin-left:auto;letter-spacing:0}
+.rail{border-top:1px solid var(--line);padding:19px 0}
+.filters{gap:6px}
+.filters button{border-radius:30px;font-size:14px;border-color:transparent;color:var(--dim);padding:7px 13px}
+.filters button:hover{color:white}
+.filters button[aria-pressed=true]{color:white;background:#282f42}
+#gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{padding:0;border-radius:15px;overflow:hidden;text-align:left;background:#111522;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card[aria-current=true]{border-color:var(--accent)}
+.card b{display:block;padding:14px 16px 5px;font-size:18px;letter-spacing:-.035em}
+.label{padding:0 16px 16px;font-size:11px}
+footer{margin-top:32px;border-top:1px solid var(--line);border-bottom:none}
+footer p{max-width:650px;margin:0}
+@media(max-width:990px){#gallery{grid-template-columns:repeat(3,1fr)}section{grid-template-columns:34% minmax(0,1fr)}output{font-size:11px}}
+@media(max-width:820px){section{display:flex;flex-direction:column;align-items:stretch;gap:18px;margin:22px 0}aside a{margin:0}aside nav{float:right}h1{margin:9px 0}p{margin:8px 0 14px}header{gap:14px}header nav{gap:12px}.rail{gap:0}#gallery{grid-template-columns:repeat(2,1fr);gap:10px}.card b{font-size:16px;padding:10px}.label{padding:0 10px 12px}.controls{padding:10px;gap:6px}button,select{padding:7px 9px}.filters button{padding:6px 9px}main{padding:0 4vw 25px}}
+@media(max-width:480px){header nav{font-size:13px}output{width:100%;text-align:center}.card b{min-height:58px;line-height:1.15}.label{font-size:10px;gap:3px}.filters{margin-bottom:12px}}
+</style>
+<main>
+<header><strong><i></i>Emergence</strong><nav><a href="mining.html">Pattern mining</a><a href="cycles.html">Minimal cycles</a><a href="civilization.html">Sandbox</a><a href="https://github.com/Drjackxiaoyuchen/emergence-motif-lab">GitHub ↗</a></nav></header>
+<section>
+<aside><small id="chapter"></small><h1 id="name"></h1><p id="story"></p>
+<nav><button id="back" aria-label="Previous case">←</button><button id="next">Next case →</button></nav>
+<a id="more" href="mining.html"></a></aside>
+<article><canvas id="screen" width="1664" height="1024" aria-label="Conway Life replay"></canvas>
+<input type="range" id="time" min="0" value="0" aria-label="Generation">
+<div class="controls"><button id="play"></button><button id="reset">Restart</button><button id="step">Step</button><select id="speed" aria-label="Playback speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select><output id="stats"></output></div>
+</article></section>
+<div class="rail"><h2>Pattern atlas</h2><div class="filters" id="filters"></div></div>
+<div id="gallery"></div>
+<footer><p>Conway’s Game of Life · B3/S23. The gallery includes classic patterns, composed scenes and tested perturbations. Trade Winds wraps at the edges. Faint trails show earlier generations. Repair replays show only live cells.</p><a href="https://github.com/Drjackxiaoyuchen/emergence-motif-lab/tree/main/results">Open research log ↗</a></footer>
+</main>
+<script>
+/*WORLDS*/
+</script>
+<script>
+/*ATLAS*/
+</script>
+<script>
+const {cases,simulate}=Atlas,{W,H}=Worlds,$=id=>document.getElementById(id)
+const colors={Systems:'#81f5d5',Growth:'#ffba78',Motion:'#89c9ff',Rhythm:'#b3a3ff',Repair:'#ff9bb1',Collision:'#fee181'}
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+let playing=!reduced,idx,record,frame=0,last=0,filter='All'
+function paint(canvas,rec,t,accent){
+ const g=canvas.getContext('2d'),w=canvas.width,h=canvas.height,[x,y,bw,bh]=rec.box
+ const a=Math.min(w/(bw+3),h/(bh+3)),left=(w-a*bw)/2,top=(h-a*bh)/2
+ const bg=g.createRadialGradient(w*.55,h*.43,1,w*.55,h*.43,w*.7)
+ bg.addColorStop(0,'#1d2341');bg.addColorStop(1,'#060914');g.fillStyle=bg;g.fillRect(0,0,w,h)
+ const pitch=Math.max(18,a)
+ g.fillStyle='#ffffff1f'
+ for(let i=left%pitch;i<w;i+=pitch)for(let j=top%pitch;j<h;j+=pitch)g.fillRect(i,j,2,2)
+ let count=0
+ for(const lag of (accent===colors.Repair||!rec.frames[t].includes(1)?[0]:[4,2,1,0])){
+  if(t<lag)continue
+  const field=rec.frames[t-lag],prev=rec.frames[t-1]
+  for(let i=0;i<field.length;i++)if(field[i]){
+   if(!lag)count++
+   g.fillStyle=lag?['','#504875','#34315b','','#29284c'][lag]:!prev||prev[i]?accent:'#fff3e1'
+   g.fillRect(left+(i%W-x+.08)*a,top+(Math.floor(i/W)-y+.08)*a,Math.max(1.4,a*.84),Math.max(1.4,a*.84))
+  }
+ }
+ g.save();g.globalCompositeOperation='screen';g.globalAlpha=.48;g.filter='blur('+Math.min(14,Math.max(3,a*.56))+'px)';g.drawImage(canvas,0,0);g.restore()
+ return count
+}
+function draw(){
+ const pop=paint($('screen'),record,frame,colors[cases[idx][2]])
+ $('stats').textContent='Gen '+frame+' / '+(record.frames.length-1)+'   ·   '+pop+' live'
+ $('time').value=frame
+}
+function setPlay(value){playing=value;last=performance.now();$('play').textContent=value?'Ⅱ Pause':'▶ Play'}
+function choose(n){
+ idx=n;frame=0;record=simulate(cases[n])
+ const [id,name,group,limit,,story]=cases[n]
+ document.documentElement.style.setProperty('--accent',colors[group])
+ $('chapter').textContent='Case '+String(n+1).padStart(2,'0')+' / '+cases.length+'   ·   '+group
+ $('name').textContent=name;$('story').textContent=story;$('time').max=limit
+ const systems=group==='Systems'
+ $('more').href=systems?'civilization.html#'+id:'mining.html'
+ $('more').textContent=systems?'Edit this world ↗':'Explore recovery tests ↗'
+ Array.from($('gallery').children).forEach((card,k)=>card.setAttribute('aria-current',n===k))
+ if(location.hash!=='#'+id)location.hash=id
+ draw();setPlay(playing)
+}
+function route(){const n=Math.max(0,cases.findIndex(c=>c[0]===location.hash.slice(1)));if(n!==idx)choose(n)}
+function move(delta){
+ const ids=cases.map((c,i)=>i).filter(i=>filter==='All'||cases[i][2]===filter)
+ const cur=ids.indexOf(idx)
+ choose(ids[(cur<0?(delta>0?0:ids.length-1):(cur+delta+ids.length)%ids.length)])
+}
+for(const group of ['All',...new Set(cases.map(c=>c[2]))]){
+ const btn=document.createElement('button');btn.textContent=group==='All'?'All '+cases.length:group
+ btn.setAttribute('aria-pressed',group===filter)
+ btn.onclick=()=>{
+  filter=group
+  for(const b of $('filters').children)b.setAttribute('aria-pressed',b===btn)
+  Array.from($('gallery').children).forEach((b,i)=>b.hidden=filter!=='All'&&cases[i][2]!==filter)
+ }
+ $('filters').append(btn)
+}
+cases.forEach((c,i)=>{
+ const card=document.createElement('button');card.className='card'
+ card.innerHTML='<canvas width="624" height="340"></canvas><b>'+c[1]+'</b><span class="label"><span style="color:'+colors[c[2]]+'">'+c[2]+'</span>№ '+String(i+1).padStart(2,'0')+'</span>'
+ card.onclick=()=>{choose(i);window.scrollTo({top:0,behavior:reduced?'instant':'smooth'})}
+ $('gallery').append(card)
+})
+function preview(i){
+ if(i>=cases.length)return
+ const rec=simulate(cases[i]),t=[180,16,220,0,6,1,0,24,40,150,30,28,170,60,120,0,0,1,1,2][i]
+ paint($('gallery').children[i].firstChild,rec,t,colors[cases[i][2]])
+ requestAnimationFrame(()=>preview(i+1))
+}
+$('next').onclick=()=>move(1);$('back').onclick=()=>move(-1)
+$('play').onclick=()=>setPlay(!playing)
+$('reset').onclick=()=>{frame=0;last=performance.now();draw()}
+$('step').onclick=()=>{setPlay(false);frame=(frame+1)%record.frames.length;draw()}
+$('time').oninput=e=>{setPlay(false);frame=+e.target.value;draw()}
+function tick(now){
+ const dt=1000/(cases[idx][4]*+$('speed').value)
+ if(playing&&now-last>=dt){
+  frame=(frame+1)%record.frames.length;last=now-(now-last)%dt;draw()
+ }
+ requestAnimationFrame(tick)
+}
+window.onhashchange=route;route();requestAnimationFrame(tick);requestAnimationFrame(()=>preview(0))
+</script></html>

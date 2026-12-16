@@ -39,7 +39,7 @@ footer a{margin-left:auto}
 @media(max-width:620px){header{font-size:13px;gap:10px}header b{font-size:17px}aside button{font-size:14px;padding:9px;display:block}aside canvas{width:100%;height:60px;object-fit:contain;margin-bottom:6px}#tool{margin:0}.stats{gap:14px}small{font-size:10px}output{font-size:16px}.row{margin:16px 0;gap:10px}nav>*{flex:auto}footer{gap:10px}}
 </style>
 <main>
-<header><b><i></i> Emergence</b><a href="index.html">Minimal cycles</a><a href="mining.html">Pattern mining</a></header>
+<header><b><i></i> Emergence</b><a href="index.html">Atlas</a><a href="cycles.html">Minimal cycles</a><a href="mining.html">Pattern mining</a></header>
 <div class="row"><h1>Civilization</h1><div class="stats"><div><small>Generation</small><output id="gen"></output></div><div><small>Population</small><output id="pop"></output></div></div></div>
 <section>
 <article>
@@ -271,6 +271,6 @@ function animate(now){
  }
  requestAnimationFrame(animate)
 }
-choose(0);run(playing);requestAnimationFrame(animate)
+choose(({trade:1,frontier:2})[location.hash.slice(1)]||0);run(playing);requestAnimationFrame(animate)
 </script>
 </html>

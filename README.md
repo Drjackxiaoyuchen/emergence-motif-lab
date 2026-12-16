@@ -1,72 +1,63 @@
-# Emergence · Minimal self-regulating cycles
+[![Emergence · Open the interactive Game of Life pattern atlas](media/atlas.gif)](https://drjackxiaoyuchen.github.io/emergence-motif-lab/)
 
-[Pattern mining](https://drjackxiaoyuchen.github.io/emergence-motif-lab/mining.html) · [Run the interactive experiment](https://drjackxiaoyuchen.github.io/emergence-motif-lab/) · [Full search results](results/cycles.json) · [Offline demo](https://github.com/Drjackxiaoyuchen/emergence-motif-lab/releases/download/v0.2.0/index.html)
+<p align="center">
+  <a href="https://drjackxiaoyuchen.github.io/emergence-motif-lab/"><b>Explore 20 cases</b></a>　 · 　<a href="https://drjackxiaoyuchen.github.io/emergence-motif-lab/civilization.html">Edit a world</a>　 · 　<a href="https://drjackxiaoyuchen.github.io/emergence-motif-lab/mining.html">Test recovery</a>　 · 　<a href="https://drjackxiaoyuchen.github.io/emergence-motif-lab/cycles.html">Run the feedback model</a>
+</p>
 
-How many interacting material pools and what local rules can keep a regulated stock near its target while material circulates under persistent demand changes?
+## What can a handful of cells do?
 
-![Response to a sustained 25% demand decrease](preview.png)
+A pattern can keep time, carry a signal, or recover after damage. Each cell in Conway’s Game of Life follows the same rule. An empty cell with three live neighbors comes alive. A live cell survives with two or three. All cells update together.
 
-## 2026-12-13 · First benchmark
+**Pick a replay.** Pause, drag the timeline, or advance one generation at a time.
 
-Count each material stock as one node. With two pools, exchange can continue while the net current between them is zero. A directed circulation with nonzero net edge currents in a simple graph needs at least three distinct vertices. Our three-pool construction attains this structural bound under the tests below. A pair of physically distinct reaction channels between two pools would change this definition.
+| [The Citadel](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#citadel) | [Pentadecathlon](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#pentadecathlon) | [Gosper glider gun](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#source) |
+| :--- | :--- | :--- |
+| [![Four inward glider streams](media/citadel.gif)](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#citadel) | [![A fifteen-step oscillator](media/pentadecathlon.gif)](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#pentadecathlon) | [![A repeating glider source](media/source.gif)](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#source) |
+| Follow four streams to their first collision. | Count 15 steps between identical shapes. | A new signal leaves every 30 steps. |
+| **[Mutual annihilation](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#collision)** | **[Diehard](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#diehard)** | **[Joint recovery](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#pair-b)** |
+| [![Two gliders collide](media/collision.gif)](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#collision) | [![Seven cells evolve and vanish](media/diehard.gif)](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#diehard) | [![Two changes heal in four steps](media/pair-b.gif)](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#pair-b) |
+| Two gliders leave an empty field at step 44. | Seven cells trigger a cascade that ends at step 130. | A ship and an eater restore their original shapes together. |
 
-| Model | Configurations passing both loads | Selected gains in edge order | Worst late B error | Same network without feedback |
-|---|---:|---|---:|---:|
-| A → B → A | 29 / 37 | 4, 0 | 4.35% | 14.29% |
-| A → B → C → A | 48 / 85 | 8, 0, 0 | 4.76% | 20.00% |
+<details>
+<summary><b>Browse all 20 cases by behavior</b></summary>
 
-**One extra local feedback term suffices in this family.** B senses its own deviation from 1. Low B increases A → B flux, high B suppresses it. The stock of B stays near its target under both sustained shifts. Other stocks adjust. A nonzero offset remains, so the model achieves approximate homeostasis only.
+| Behavior | Replays |
+|---|---|
+| Systems | [The Citadel](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#citadel) · [Trade Winds](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#trade) · [The Frontier](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#frontier) |
+| Rhythm | [Pulsar](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#pulsar) · [Pentadecathlon](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#pentadecathlon) · [Toad](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#toad) · [Beacon](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#beacon) |
+| Motion | [Glider](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#glider) · [Lightweight spaceship](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#lwss) · [Gosper glider gun](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#source) |
+| Collision | [Mutual annihilation](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#collision) · [Crossing paths](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#cross) |
+| Growth | [Acorn](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#acorn) · [Diehard](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#diehard) · [R-pentomino](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#r) |
+| Repair | [Missing corner](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#block) · [Broken beehive](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#hive) · [Joint recovery](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#joint) · [Two changes A](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#pair-a) · [Two changes B](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#pair-b) |
 
-Sensing, the reference value, actuation and energy for directed transport are implicit. They are excluded from the node count. These choices rule out a universal claim about the smallest cell, the smallest biochemical controller or the emergence of a setpoint. Other passive rate laws may pass. No protein-specific or experimental parameters are used.
+</details>
 
-## Protocol
+## Can a pattern repair itself?
 
-1. Initialize every stock at 1. At time 2, permanently change the coefficient on B’s outgoing edge from 1 to either 0.75 or 1.25. Keep all others at 1. The driving input represents demand for conversion, with no loss of material.
-2. For each edge i → j compute flux `clip(rate[i] * x[i] + gain[i] * (1 - x[j]), 0, 3 * x[i])`. Update all stocks simultaneously by forward Euler with step 0.05 times incoming minus outgoing flux. All flows are in normalized units per model time. The cap prevents overdrawing a source. Each transfer cancels in the sum of stocks.
-3. Enumerate every subset of edges carrying destination feedback with shared integer gain 1 through 12, plus zero gain. This gives 37 and 85 distinct parameter settings. Rank passing configurations by number of feedback links, then gain, then enumeration order.
-4. Require absolute B error ≤0.05 and every gross flux ≥0.25 at every sampled time from 12 through 16. Require the largest minus smallest simultaneous flow below 0.001 throughout that window. Require nonnegative stocks and absolute conservation drift below 1e−10 over the full run. Require the matched zero-gain baseline to fail at least one training load for a feedback advantage. The two-pool case is scored as exchange only.
-5. Freeze the selected gains. Recheck under six additional combinations of demand and instantaneous redistribution at t=2. The redistribution adds a signed amount to B and subtracts it from A. See the exact pairs in results/cycles.json. Both selections pass. Halving the step also passes. These are computational stress tests, not external validation. Cutting the last return edge fails in both topologies with zero minimum flow.
+[Remove one cell from a block](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#block) and it returns immediately. [Try a beehive](https://drjackxiaoyuchen.github.io/emergence-motif-lab/#hive) and the entire pattern disappears. In our [single-site scan](https://drjackxiaoyuchen.github.io/emergence-motif-lab/mining.html), **362 of 2,005 deletions** returned to the same position and phase within 32 steps. Every exact recovery happened on the first step.
 
-## Analytic cross-check
+Two-site disturbances reveal a different story. Two of 6,325 trials restored the original field after several steps. Both rejoined a [known repair reaction](results/2026-12-16.md). The gallery includes classic objects, composed worlds and verified experiments. These counts describe simulations and establish no biological mechanism.
 
-For the selected inlet-only feedback, with n pools, demand d and gain g, all steady fluxes equal dB. Every stock after B and before A is dB, and A equals dB − g(1 − B). Conservation gives
+## Research notebook
 
-```
-B* = (n + g) / (1 + (n - 1)d + g)
-```
+| Experiment | Finding |
+|---|---|
+| [Two-site damage and delay](results/2026-12-16.md) | Different starting states can share a recovery path. |
+| [Joint recovery](results/2026-12-15.md) | Two still lifes recover together after an extra cell appears. |
+| [Paired catalysts](results/2026-12-14.md) | Twelve starts converge on one known pulsar. |
+| [Minimal cycles](RESEARCH.md) | A separate three-stock model tests how feedback sustains circulation under changing demand. |
 
-The selected steady states are inside the clipping bounds. The worst of the two demand offsets occurs at d = 0.75. The exact steady error bound of 5% requires g ≥ 3.25 for exchange and g ≥ 7.5 for the ring. The smallest integer inlet gains are therefore 4 and 8. The numerical tests also check finite-time recovery. The analytic formula alone does not prove global convergence. A useful next falsification test is allowing unequal passive rates while matching the pre-disturbance stocks and fluxes.
+[Methods and assumptions](RESEARCH.md) · [Data, RLE files and animations](results/) · [Search code](double.py)
 
-## Reproduce
+## Run locally
 
-Run from the repository root with Node.js 18+ and Python 3.10+. No dependencies or network connection are required.
+Open [index.html](index.html) from a downloaded copy of the repository. The interactive pages work offline. To rebuild and verify the atlas, run the following from the project root with Python 3 and Node.js.
 
 ```sh
-node research.js
 python3 build.py
+node verify-atlas.js
+node verify-worlds.js
+node perturb.js
 ```
 
-The first command runs the sweep, tests both winners against controls and analytic predictions, and regenerates the complete result file. The second embeds cycle.js in index.html. Open index.html to replay either topology. The interactive selector changes only inlet gain and scores one demand at a time. The chart displays the full response, while the cursor controls the time shown in the network.
-
-The earlier [v0.1.0 Life census and clock-driven demo](https://github.com/Drjackxiaoyuchen/emergence-motif-lab/tree/v0.1.0) had no feedback from stocks to the gate. Its code and data are retained for provenance. Its results do not establish self-regulation.
-
-
-## Pattern mining · Single-site recovery
-
-Run `python3 damage.py`, `node perturb.js`, then `python3 build.py` to regenerate the second page. The scan uses the same 4×4 seed universe as the original clock study. Of 7,625 classes, 3,496 reach a nonempty fixed or periodic configuration by step 48. We canonicalize over spatial symmetries and all cycle phases. This yields 116 whole-field configurations, including composites. The ID is an index in this frozen catalogue.
-
-For each phase, remove each occupied site separately. Follow unbounded Life through step 32 or the first return to the original orbit or extinction. Exact recovery requires matching the untreated control in position and phase. Each row in results/damage.json encodes zero-based phase, x, y, outcome and stopping generation. JavaScript checks these endpoints independently. The web button reruns the deletion scan on the saved catalogue.
-
-Of 2,005 cases, 362 recovered exactly, all at step one. A filled 2×2 square contained the deleted site in 360 of these cases and in 24 failures. The two other recoveries arose in pattern 068. Of its six sites with three neighbors, all six return after deletion, but four cause a different site to die. The contrast button compares sites (1,2) and (0,1). Counting only closure would overstate restoration. The page proposes testing neighbor connectivity on independent tissue data. This exploratory observation is specific to these Life configurations and has no biological validation.
-
-## [Civilization](https://drjackxiaoyuchen.github.io/emergence-motif-lab/civilization.html)
-
-Explore four composed worlds on a 208 × 128 Conway Life grid. The Citadel sends gliders into collisions. Trade Winds wraps at the edges and repeats after 156 generations. The Frontier puts growing seeds between pulsars. Repair District applies a scripted diagonal wave of single-cell deletions over 125 generations. All worlds except Trade Winds have dead exterior cells. The city metaphor is a way to read the motion. These examples do not model metabolism or establish biological mechanisms.
-
-Pause, place a pattern on the map and advance one generation at a time. Restart restores the original seed. Run `node verify-worlds.js` to check the update rule, boundary handling and periodic patterns. Run `python3 build.py` to rebuild the standalone pages.
-
-[2026-12-14 research log · Paired catalysts and sustained loads](results/2026-12-14.md)
-
-[2026-12-15 research log · Joint recovery and feedback location](results/2026-12-15.md)
-
-[2026-12-16 research log · Two-site recovery and delayed feedback](results/2026-12-16.md)
+Edit [atlas.js](atlas.js) for case definitions and [atlas-template.html](atlas-template.html) for the player. The optional [preview renderer](media/render.py) uses Pillow and Avenir Next on macOS.

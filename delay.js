@@ -24,6 +24,8 @@ function score(g,lag,dt,extra=false,cut=false){
  return {g,lag,dt,pass:cases.every(x=>x.pass),error:Math.max(...cases.map(x=>x.error)),
   minFlow:Math.min(...cases.map(x=>x.flow)),spread:Math.max(...cases.map(x=>x.spread))}
 }
+if(module.parent)module.exports={trial,score}
+else {
 const grid=[]
 for(let j=0;j<=8;j++)for(let g=0;g<=12;g++)grid.push(score(g,j/20,.05))
 for(const r of require('./results/outlet.json').grid){
@@ -34,3 +36,4 @@ const validation=grid.filter(v=>v.g===6).flatMap(v=>[.05,.025,.0125,.00625,.0031
 const cut=grid.filter(v=>v.g===6).map(v=>score(6,v.lag,.05,false,true))
 assert(cut.every(x=>!x.pass&&x.minFlow===0))
 console.log(JSON.stringify({grid,validation,cut},null,2))
+}

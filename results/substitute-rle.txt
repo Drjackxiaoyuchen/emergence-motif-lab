@@ -1,0 +1,311 @@
+#C Partner 8, step 3
+x = 8, y = 7, rule = B3/S23
+oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Partner 8, step 3
+x = 8, y = 7, rule = B3/S23
+oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbbo!
+
+#C Partner 8, step 4
+x = 8, y = 7, rule = B3/S23
+oo$bo$bobo$bboobbo$bbbbbbo$bbbbbobo$bbbbboo!
+
+#C Partner 24, step 3
+x = 9, y = 8, rule = B3/S23
+oo$obo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Partner 24, step 3
+x = 9, y = 8, rule = B3/S23
+oo$obo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbbo!
+
+#C Partner 24, step 4
+x = 9, y = 8, rule = B3/S23
+oo$obo$bbo$bbobo$bbboobbo$bbbbbbbo$bbbbbbobo$bbbbbboo!
+
+#C Partner 35, step 3
+x = 10, y = 8, rule = B3/S23
+obo$oobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 35, step 3
+x = 10, y = 8, rule = B3/S23
+obo$oobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbbo!
+
+#C Partner 35, step 4
+x = 10, y = 8, rule = B3/S23
+obo$oobo$bbbo$bbbobo$bbbboobbo$bbbbbbbbo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 36, step 3
+x = 10, y = 9, rule = B3/S23
+bo$obo$bobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 36, step 3
+x = 10, y = 9, rule = B3/S23
+bo$obo$bobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbbo!
+
+#C Partner 36, step 4
+x = 10, y = 9, rule = B3/S23
+bo$obo$bobo$bbbo$bbbobo$bbbboobbo$bbbbbbbbo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 57, step 3
+x = 10, y = 7, rule = B3/S23
+bboo$bobo$obbobo$oobboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 57, step 3
+x = 10, y = 7, rule = B3/S23
+bboo$bobo$obbobo$oobboo$bbbbbbbooo$bbbbbbbobo$bbbbbbbo!
+
+#C Partner 57, step 4
+x = 10, y = 7, rule = B3/S23
+bboo$bobo$obbobo$oobboobbo$bbbbbbbbo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 60, step 3
+x = 10, y = 8, rule = B3/S23
+bbo$bobo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 60, step 3
+x = 10, y = 8, rule = B3/S23
+bbo$bobo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbbo!
+
+#C Partner 60, step 4
+x = 10, y = 8, rule = B3/S23
+bbo$bobo$bobo$oobobo$bbbboobbo$bbbbbbbbo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 64, step 3
+x = 10, y = 9, rule = B3/S23
+oo$obo$bobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 64, step 3
+x = 10, y = 9, rule = B3/S23
+oo$obo$bobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbbo!
+
+#C Partner 64, step 4
+x = 10, y = 9, rule = B3/S23
+oo$obo$bobo$bbbo$bbbobo$bbbboobbo$bbbbbbbbo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 65, step 3
+x = 10, y = 9, rule = B3/S23
+oo$o$booo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 65, step 3
+x = 10, y = 9, rule = B3/S23
+oo$o$booo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbbo!
+
+#C Partner 65, step 4
+x = 10, y = 9, rule = B3/S23
+oo$o$booo$bbbo$bbbobo$bbbboobbo$bbbbbbbbo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 66, step 3
+x = 10, y = 9, rule = B3/S23
+bo$obo$oobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 66, step 3
+x = 10, y = 9, rule = B3/S23
+bo$obo$oobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbbo!
+
+#C Partner 66, step 4
+x = 10, y = 9, rule = B3/S23
+bo$obo$oobo$bbbo$bbbobo$bbbboobbo$bbbbbbbbo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 72, step 3
+x = 11, y = 8, rule = B3/S23
+bbbo$obobo$oobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 72, step 3
+x = 11, y = 8, rule = B3/S23
+bbbo$obobo$oobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbbo!
+
+#C Partner 72, step 4
+x = 11, y = 8, rule = B3/S23
+bbbo$obobo$oobbo$bbbbobo$bbbbboobbo$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 76, step 3
+x = 8, y = 10, rule = B3/S23
+oo$bo$o$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Partner 76, step 3
+x = 8, y = 10, rule = B3/S23
+oo$bo$o$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbbo!
+
+#C Partner 76, step 4
+x = 8, y = 10, rule = B3/S23
+oo$bo$o$oo$bo$bobo$bboobbo$bbbbbbo$bbbbbobo$bbbbboo!
+
+#C Partner 101, step 3
+x = 11, y = 8, rule = B3/S23
+bbbo$bbobo$bobbo$obbbobo$oobbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 101, step 3
+x = 11, y = 8, rule = B3/S23
+bbbo$bbobo$bobbo$obbbobo$oobbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbbo!
+
+#C Partner 101, step 4
+x = 11, y = 8, rule = B3/S23
+bbbo$bbobo$bobbo$obbbobo$oobbboobbo$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 102, step 3
+x = 8, y = 10, rule = B3/S23
+bbbo$booo$o$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Partner 102, step 3
+x = 8, y = 10, rule = B3/S23
+bbbo$booo$o$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbbo!
+
+#C Partner 102, step 4
+x = 8, y = 10, rule = B3/S23
+bbbo$booo$o$oo$bo$bobo$bboobbo$bbbbbbo$bbbbbobo$bbbbboo!
+
+#C Partner 109, step 3
+x = 10, y = 8, rule = B3/S23
+boo$obbo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 109, step 3
+x = 10, y = 8, rule = B3/S23
+boo$obbo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbbo!
+
+#C Partner 109, step 4
+x = 10, y = 8, rule = B3/S23
+boo$obbo$bobo$oobobo$bbbboobbo$bbbbbbbbo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 125, step 3
+x = 11, y = 9, rule = B3/S23
+bbo$bobo$obobo$bobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 125, step 3
+x = 11, y = 9, rule = B3/S23
+bbo$bobo$obobo$bobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbbo!
+
+#C Partner 125, step 4
+x = 11, y = 9, rule = B3/S23
+bbo$bobo$obobo$bobbo$bbbbobo$bbbbboobbo$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 126, step 3
+x = 11, y = 10, rule = B3/S23
+bo$obo$bo$bbooo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 126, step 3
+x = 11, y = 10, rule = B3/S23
+bo$obo$bo$bbooo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbbo!
+
+#C Partner 126, step 4
+x = 11, y = 10, rule = B3/S23
+bo$obo$bo$bbooo$bbbbo$bbbbobo$bbbbboobbo$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 127, step 3
+x = 11, y = 9, rule = B3/S23
+boo$obbo$boobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 127, step 3
+x = 11, y = 9, rule = B3/S23
+boo$obbo$boobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbbo!
+
+#C Partner 127, step 4
+x = 11, y = 9, rule = B3/S23
+boo$obbo$boobo$bbbbo$bbbbobo$bbbbboobbo$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 128, step 3
+x = 11, y = 9, rule = B3/S23
+oo$obbo$boobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 128, step 3
+x = 11, y = 9, rule = B3/S23
+oo$obbo$boobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbbo!
+
+#C Partner 128, step 4
+x = 11, y = 9, rule = B3/S23
+oo$obbo$boobo$bbbbo$bbbbobo$bbbbboobbo$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 129, step 3
+x = 11, y = 10, rule = B3/S23
+bo$obo$bobo$bbobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 129, step 3
+x = 11, y = 10, rule = B3/S23
+bo$obo$bobo$bbobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbbo!
+
+#C Partner 129, step 4
+x = 11, y = 10, rule = B3/S23
+bo$obo$bobo$bbobo$bbbbo$bbbbobo$bbbbboobbo$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 130, step 3
+x = 11, y = 10, rule = B3/S23
+oo$bo$bobo$bbobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 130, step 3
+x = 11, y = 10, rule = B3/S23
+oo$bo$bobo$bbobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbbo!
+
+#C Partner 130, step 4
+x = 11, y = 10, rule = B3/S23
+oo$bo$bobo$bbobo$bbbbo$bbbbobo$bbbbboobbo$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Partner 132, step 3
+x = 9, y = 10, rule = B3/S23
+bboo$bobo$o$boo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Partner 132, step 3
+x = 9, y = 10, rule = B3/S23
+bboo$bobo$o$boo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbbo!
+
+#C Partner 132, step 4
+x = 9, y = 10, rule = B3/S23
+bboo$bobo$o$boo$bbo$bbobo$bbboobbo$bbbbbbbo$bbbbbbobo$bbbbbboo!
+
+#C Partner 134, step 3
+x = 10, y = 10, rule = B3/S23
+oo$obo$bbo$bboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 134, step 3
+x = 10, y = 10, rule = B3/S23
+oo$obo$bbo$bboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbbo!
+
+#C Partner 134, step 4
+x = 10, y = 10, rule = B3/S23
+oo$obo$bbo$bboo$bbbo$bbbobo$bbbboobbo$bbbbbbbbo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 135, step 3
+x = 10, y = 10, rule = B3/S23
+oo$bo$o$booo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 135, step 3
+x = 10, y = 10, rule = B3/S23
+oo$bo$o$booo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbbo!
+
+#C Partner 135, step 4
+x = 10, y = 10, rule = B3/S23
+oo$bo$o$booo$bbbo$bbbobo$bbbboobbo$bbbbbbbbo$bbbbbbbobo$bbbbbbboo!
+
+#C Partner 146, step 3
+x = 12, y = 8, rule = B3/S23
+bbbbo$bbbobo$obobbo$oobbbobo$bbbbbboo$bbbbbbbbbooo$bbbbbbbbbobo$bbbbbbbbboo!
+
+#C Partner 146, step 3
+x = 12, y = 8, rule = B3/S23
+bbbbo$bbbobo$obobbo$oobbbobo$bbbbbboo$bbbbbbbbbooo$bbbbbbbbbobo$bbbbbbbbbo!
+
+#C Partner 146, step 4
+x = 12, y = 8, rule = B3/S23
+bbbbo$bbbobo$obobbo$oobbbobo$bbbbbboobbo$bbbbbbbbbbo$bbbbbbbbbobo$bbbbbbbbboo!
+
+#C Partner 148, step 3
+x = 8, y = 11, rule = B3/S23
+boo$bbo$bo$o$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Partner 148, step 3
+x = 8, y = 11, rule = B3/S23
+boo$bbo$bo$o$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbbo!
+
+#C Partner 148, step 4
+x = 8, y = 11, rule = B3/S23
+boo$bbo$bo$o$oo$bo$bobo$bboobbo$bbbbbbo$bbbbbobo$bbbbboo!
+
+#C Partner 173, step 3
+x = 8, y = 10, rule = B3/S23
+bbbo$bbobo$bboo$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Partner 173, step 3
+x = 8, y = 10, rule = B3/S23
+bbbo$bbobo$bboo$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbbo!
+
+#C Partner 173, step 4
+x = 8, y = 10, rule = B3/S23
+bbbo$bbobo$bboo$oo$bo$bobo$bboobbo$bbbbbbo$bbbbbobo$bbbbboo!

@@ -42,6 +42,7 @@ Two-site disturbances reveal a different story. Two of 6,325 trials restored the
 
 | Experiment | Finding |
 |---|---|
+| [Testing larger partners](results/2026-12-18.md) | Only 6 of 24 placements with the six shared sites recovered. |
 | [Interchangeable repair partners](results/2026-12-17.md) | 26 still lifes reproduce the same three recovery sequences. |
 | [Two-site damage and delay](results/2026-12-16.md) | Different starting states can share a recovery path. |
 | [Joint recovery](results/2026-12-15.md) | Two still lifes recover together after an extra cell appears. |

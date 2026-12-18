@@ -1,0 +1,95 @@
+#C Case 1, origin offset 7,6
+x = 10, y = 9, rule = B3/S23
+bo$obo$obbo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Case 2, origin offset 6,5
+x = 9, y = 8, rule = B3/S23
+oo$obo$bbo$boobo$obboo$oobbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Case 3, origin offset 5,6
+x = 8, y = 9, rule = B3/S23
+bboboo$bboobo$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Case 4, origin offset 7,5
+x = 10, y = 8, rule = B3/S23
+boo$obbo$oobo$bobobo$bobboo$oobbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Case 5, origin offset 7,4
+x = 10, y = 7, rule = B3/S23
+bboo$bbbo$bobobo$oboboo$obobbbbooo$boobbbbobo$bbbbbbboo!
+
+#C Case 6, origin offset 7,4
+x = 10, y = 7, rule = B3/S23
+bboo$obbo$oobobo$bboboo$bbobbbbooo$boobbbbobo$bbbbbbboo!
+
+#C Case 7, origin offset 6,6
+x = 9, y = 9, rule = B3/S23
+oobbo$obbobo$boobo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Case 8, origin offset 6,6
+x = 9, y = 9, rule = B3/S23
+oobboo$obbobo$boobo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Case 9, origin offset 6,6
+x = 9, y = 9, rule = B3/S23
+oo$obboo$boobo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Case 10, origin offset 5,6
+x = 8, y = 9, rule = B3/S23
+bbbboo$bbbbo$oobbbo$bobboo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Case 11, origin offset 5,6
+x = 8, y = 9, rule = B3/S23
+bbo$bbooo$oobbbo$bobboo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Case 12, origin offset 7,6
+x = 10, y = 9, rule = B3/S23
+boo$obo$obboo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Case 13, origin offset 7,4
+x = 10, y = 7, rule = B3/S23
+bbboo$bbbo$bobobo$oboboo$obobbbbooo$boobbbbobo$bbbbbbboo!
+
+#C Case 14, origin offset 7,4
+x = 10, y = 7, rule = B3/S23
+bbboo$bbbo$oobobo$oboboo$bbobbbbooo$boobbbbobo$bbbbbbboo!
+
+#C Case 15, origin offset 6,6
+x = 9, y = 9, rule = B3/S23
+bbboo$oobbo$oboo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Case 16, origin offset 6,5
+x = 9, y = 8, rule = B3/S23
+bbboo$bbobo$bbo$boobo$obboo$oobbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Case 17, origin offset 7,6
+x = 10, y = 9, rule = B3/S23
+bbboo$bbobbo$boboo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Case 18, origin offset 7,6
+x = 10, y = 9, rule = B3/S23
+bbboo$obobbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Case 19, origin offset 7,6
+x = 10, y = 9, rule = B3/S23
+bbbboo$bbobbo$boboo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Case 20, origin offset 7,6
+x = 10, y = 9, rule = B3/S23
+bbbboo$obobbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Case 21, origin offset 7,6
+x = 10, y = 9, rule = B3/S23
+bbbboo$boobbo$obboo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Case 22, origin offset 7,6
+x = 10, y = 9, rule = B3/S23
+bobboo$obobbo$boboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Case 23, origin offset 7,6
+x = 10, y = 9, rule = B3/S23
+bobboo$obobbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Case 24, origin offset 7,6
+x = 10, y = 9, rule = B3/S23
+oobboo$obobbo$boboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!

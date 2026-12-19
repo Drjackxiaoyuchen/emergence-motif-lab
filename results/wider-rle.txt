@@ -1,0 +1,711 @@
+#C Index 0, added site 8,7
+x = 11, y = 10, rule = B3/S23
+o$ooo$bbbo$bbobo$bobbo$obbbobo$oobbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 1, added site 8,7
+x = 11, y = 10, rule = B3/S23
+o$ooo$bbbo$bbobo$bbobo$boobobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 2, added site 8,7
+x = 11, y = 10, rule = B3/S23
+o$ooo$bbbo$ooobo$obbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 3, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bo$obo$obo$boboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 4, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bo$obo$obbo$boobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 5, added site 7,6
+x = 10, y = 9, rule = B3/S23
+bo$obo$bobo$bbbo$bboobo$bobboo$boobbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 6, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bo$obo$bobboo$bboobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 7, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bo$obobbo$bobbobo$bboobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 8, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bo$obobboo$bobobbo$bboboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 9, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bo$obobboo$bobbobo$bboobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 10, added site 5,7
+x = 8, y = 10, rule = B3/S23
+oo$o$bo$oobboo$bobobo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 11, added site 5,7
+x = 8, y = 10, rule = B3/S23
+oo$o$bo$oobbobo$boboboo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 12, added site 5,7
+x = 8, y = 10, rule = B3/S23
+oo$o$bobbbo$oobbobo$bobobo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 13, added site 8,6
+x = 11, y = 9, rule = B3/S23
+oo$bo$boboo$bbobo$obobobo$oobbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 14, added site 8,7
+x = 11, y = 10, rule = B3/S23
+oo$obo$bo$bbooo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 15, added site 7,7
+x = 10, y = 10, rule = B3/S23
+oo$obo$bbo$boboo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 16, added site 8,7
+x = 11, y = 10, rule = B3/S23
+oo$obo$bbo$boboo$bobbo$oobbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 17, added site 7,6
+x = 10, y = 9, rule = B3/S23
+oo$obo$bobo$bbbo$bboobo$bobboo$boobbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 18, added site 8,7
+x = 11, y = 10, rule = B3/S23
+oo$obo$bobo$bbobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 19, added site 7,7
+x = 10, y = 10, rule = B3/S23
+oo$obo$bobboo$bboobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 20, added site 8,6
+x = 11, y = 9, rule = B3/S23
+oo$obbo$boobo$bbobo$bobbobo$boobboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 21, added site 8,5
+x = 11, y = 8, rule = B3/S23
+oo$obboo$boobo$bbobobo$bbobboo$boobbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 22, added site 7,7
+x = 10, y = 10, rule = B3/S23
+oo$obobbo$bobbobo$bboobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 23, added site 8,7
+x = 11, y = 10, rule = B3/S23
+oo$bobboo$bobobbo$bboboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 24, added site 8,7
+x = 11, y = 10, rule = B3/S23
+oo$bobbboo$bobobbo$bboboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 25, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbo$bobo$obbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 26, added site 7,5
+x = 10, y = 8, rule = B3/S23
+bbo$bobo$obbo$oobobo$bboboo$bbobbbbooo$boobbbbobo$bbbbbbboo!
+
+#C Index 27, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbo$bobo$obbo$oboboo$bobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 28, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbo$bobo$obbo$booboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 29, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbo$bobo$bobo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 30, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbo$bobo$bobo$ooboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 31, added site 7,5
+x = 10, y = 8, rule = B3/S23
+bbo$bobo$bobo$oobobo$bboboo$bbobbbbooo$boobbbbobo$bbbbbbboo!
+
+#C Index 32, added site 8,6
+x = 11, y = 9, rule = B3/S23
+bbo$bobo$bobbo$bbobo$obobobo$oobbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 33, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbo$bobo$bobbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 34, added site 8,6
+x = 11, y = 9, rule = B3/S23
+bbo$bobo$obobo$obbbo$bobbobo$oobbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 35, added site 8,6
+x = 11, y = 9, rule = B3/S23
+bbo$bobo$obobo$oobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 36, added site 8,6
+x = 11, y = 9, rule = B3/S23
+bbo$bobo$obobo$obobo$boobobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 37, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bbo$boboboo$obboobo$boo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 38, added site 5,7
+x = 8, y = 10, rule = B3/S23
+bbo$boboboo$boboobo$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 39, added site 8,7
+x = 11, y = 10, rule = B3/S23
+obo$oobo$bbbo$bbboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 40, added site 7,7
+x = 10, y = 10, rule = B3/S23
+boo$bbo$oboboo$oobobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 41, added site 8,7
+x = 11, y = 10, rule = B3/S23
+boo$obo$bo$bbooo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 42, added site 7,7
+x = 10, y = 10, rule = B3/S23
+boo$obo$oboboo$bobobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 43, added site 8,7
+x = 11, y = 10, rule = B3/S23
+boo$obbo$obbo$booboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 44, added site 7,7
+x = 10, y = 10, rule = B3/S23
+boo$obbo$bobo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 45, added site 8,7
+x = 11, y = 10, rule = B3/S23
+boo$obbo$bobo$ooboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 46, added site 7,5
+x = 10, y = 8, rule = B3/S23
+boo$obbo$bobo$oobobo$bboboo$bbobbbbooo$boobbbbobo$bbbbbbboo!
+
+#C Index 47, added site 8,7
+x = 11, y = 10, rule = B3/S23
+boo$obbo$bobo$bboboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 48, added site 7,7
+x = 10, y = 10, rule = B3/S23
+boo$obbo$bobbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 49, added site 8,6
+x = 11, y = 9, rule = B3/S23
+boo$obbo$obobo$bobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 50, added site 8,6
+x = 11, y = 9, rule = B3/S23
+boo$obbo$boobo$bbobo$bobbobo$boobboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 51, added site 7,5
+x = 10, y = 8, rule = B3/S23
+boo$bobo$bbbo$bobobo$oboboo$obobbbbooo$boobbbbobo$bbbbbbboo!
+
+#C Index 52, added site 7,5
+x = 10, y = 8, rule = B3/S23
+boo$bobo$bbbo$bboobo$bobboo$obobbbbooo$bobbbbbobo$bbbbbbboo!
+
+#C Index 53, added site 7,5
+x = 10, y = 8, rule = B3/S23
+boo$bobo$bbbo$bboobo$bobboo$obobbbbooo$oobbbbbobo$bbbbbbboo!
+
+#C Index 54, added site 5,7
+x = 8, y = 10, rule = B3/S23
+boo$bbobboo$bbobobo$oobo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 55, added site 6,5
+x = 9, y = 8, rule = B3/S23
+boo$bbobboo$bbobobo$boobo$obboo$oobbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 56, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbo$booo$o$booo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 57, added site 8,6
+x = 11, y = 9, rule = B3/S23
+bbbo$booo$obbboo$obobo$boobobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 58, added site 8,5
+x = 11, y = 8, rule = B3/S23
+bbbo$bbobo$bobbo$boobobo$bbobboo$obobbbbbooo$oobbbbbbobo$bbbbbbbboo!
+
+#C Index 59, added site 5,7
+x = 8, y = 10, rule = B3/S23
+bbbo$bbobo$bbobo$oobo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 60, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbbo$bbobo$bbobo$oboboo$oobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 61, added site 8,5
+x = 11, y = 8, rule = B3/S23
+bbbo$bbobo$bbobo$obobobo$oobbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 62, added site 8,5
+x = 11, y = 8, rule = B3/S23
+bbbo$bbobo$bbobo$boobobo$bbobboo$obobbbbbooo$oobbbbbbobo$bbbbbbbboo!
+
+#C Index 63, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbbo$bbobo$bbobbo$oboboo$oobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 64, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bobo$oboo$o$booo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 65, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bboo$bbo$obo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 66, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bboo$bbo$bbbo$ooobo$obbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 67, added site 7,4
+x = 10, y = 7, rule = B3/S23
+bboo$bbbo$bbbobo$booboo$bbobbbbooo$obobbbbobo$oobbbbboo!
+
+#C Index 68, added site 7,4
+x = 10, y = 7, rule = B3/S23
+bboo$bbbo$bbbobo$booboo$obobbbbooo$obobbbbobo$bobbbbboo!
+
+#C Index 69, added site 7,4
+x = 10, y = 7, rule = B3/S23
+bboo$obbo$oobobo$bboboo$bbobbbbooo$obobbbbobo$oobbbbboo!
+
+#C Index 70, added site 7,4
+x = 10, y = 7, rule = B3/S23
+bboo$bobo$obbobo$booboo$bbobbbbooo$obobbbbobo$oobbbbboo!
+
+#C Index 71, added site 7,4
+x = 10, y = 7, rule = B3/S23
+bboo$bobo$bobobo$oobboo$bobbbbbooo$obbbbbbobo$oobbbbboo!
+
+#C Index 72, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bboo$bobbo$obbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 73, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bboo$bobbo$bobo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 74, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bboo$bobbo$bobo$ooboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 75, added site 8,5
+x = 11, y = 8, rule = B3/S23
+bboo$bobbo$bbobo$obobobo$oobbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 76, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bboo$bobbo$obobo$booboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 77, added site 8,5
+x = 11, y = 8, rule = B3/S23
+bboo$bobbo$obobo$obobobo$bobbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 78, added site 8,5
+x = 11, y = 8, rule = B3/S23
+bboo$bobbo$obobo$boobobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 79, added site 8,5
+x = 11, y = 8, rule = B3/S23
+bboo$bobbo$boobo$bbobobo$bobbboo$obbbbbbbooo$oobbbbbbobo$bbbbbbbboo!
+
+#C Index 80, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bboo$bobbo$obboo$boo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 81, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bboo$bobbo$obboo$oobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 82, added site 5,7
+x = 8, y = 10, rule = B3/S23
+bboo$bobbo$boboo$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 83, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bboo$bobbo$boboo$oobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 84, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bboo$bobbo$obobbo$boboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 85, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bboo$bobbo$obobbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 86, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bboo$bobbo$obobbo$booboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 87, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bboo$bobbo$obbobo$boobo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 88, added site 5,7
+x = 8, y = 10, rule = B3/S23
+bboo$bobbo$bobobo$oobbo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 89, added site 8,5
+x = 11, y = 8, rule = B3/S23
+bboo$bbobo$oobbo$obbbobo$bobbboo$oobbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 90, added site 8,5
+x = 11, y = 8, rule = B3/S23
+bboo$bbobo$oobbo$obbbobo$bobbboo$bbobbbbbooo$boobbbbbobo$bbbbbbbboo!
+
+#C Index 91, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bboo$bbobo$obobbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 92, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bboo$bbobbo$oboboo$oobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 93, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bbbbo$bbbobo$oobbo$oboo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 94, added site 6,6
+x = 9, y = 9, rule = B3/S23
+bbbbo$bbbobo$bbobo$bbo$boobo$obboo$oobbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 95, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbo$bbbobo$bbobbo$boboo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 96, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbo$bbbobo$obobbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 97, added site 8,7
+x = 11, y = 10, rule = B3/S23
+boobo$obboo$bo$bbooo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 98, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbboo$bbbo$bobo$oboboo$bobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 99, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbboo$bbbo$bobo$oboboo$oobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 100, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbboo$bbbo$oobo$oboboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 101, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbboo$bbbo$oobo$oboboo$bobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 102, added site 5,7
+x = 8, y = 10, rule = B3/S23
+bbboo$bbbo$bbbbo$oobbbo$bobboo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 103, added site 7,4
+x = 10, y = 7, rule = B3/S23
+bbboo$bbbo$oobobo$oboboo$bbobbbbooo$obobbbbobo$oobbbbboo!
+
+#C Index 104, added site 5,7
+x = 8, y = 10, rule = B3/S23
+bbboo$bbbo$bbbbooo$oobbbbo$bobboo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 105, added site 8,4
+x = 11, y = 7, rule = B3/S23
+bbboo$bbbbo$bbbbobo$bbooboo$bobobbbbooo$obbobbbbobo$boobbbbboo!
+
+#C Index 106, added site 8,4
+x = 11, y = 7, rule = B3/S23
+bbboo$bbbbo$bbbbobo$obooboo$oobobbbbooo$bbbobbbbobo$bbboobbboo!
+
+#C Index 107, added site 5,7
+x = 8, y = 10, rule = B3/S23
+bbboo$bbobo$bboo$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 108, added site 8,4
+x = 11, y = 7, rule = B3/S23
+bbboo$bbobo$bbobobo$oobbboo$obbbbbbbooo$bobbbbbbobo$oobbbbbboo!
+
+#C Index 109, added site 8,4
+x = 11, y = 7, rule = B3/S23
+bbboo$bbobo$bbobobo$oobbboo$obbbbbbbooo$booobbbbobo$bbbobbbboo!
+
+#C Index 110, added site 8,4
+x = 11, y = 7, rule = B3/S23
+bbboo$bbobo$bbobobo$ooboboo$obbobbbbooo$bboobbbbobo$bbbbbbbboo!
+
+#C Index 111, added site 5,7
+x = 8, y = 10, rule = B3/S23
+bbboo$bbobbo$bbobo$oobo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 112, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bbboo$bbbobo$oobobo$obobo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 113, added site 5,6
+x = 8, y = 9, rule = B3/S23
+bbboo$bbbobo$oobobo$boboboo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 114, added site 5,6
+x = 8, y = 9, rule = B3/S23
+bbboo$bbbobo$oobobbo$boboboo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 115, added site 8,7
+x = 11, y = 10, rule = B3/S23
+ooboo$bobo$bobo$bboboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 116, added site 8,4
+x = 11, y = 7, rule = B3/S23
+ooboo$obbbo$boobobo$bbboboo$bbbobbbbooo$bboobbbbobo$bbbbbbbboo!
+
+#C Index 117, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbbo$bbbooo$bbo$bobo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 118, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbbo$bbbooo$obo$oobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 119, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbbo$bbbbobo$bbobbo$boboo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 120, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbbo$bbbbobo$obobbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 121, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbbo$bbbbobo$bbbboo$bboo$bobo$obbobo$oobboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 122, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbbbbo$bbbbobo$bbbobbo$oboboo$oobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 123, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbbo$bobbobo$obobbo$boboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 124, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbbo$bobbobo$obobbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 125, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbbo$oobbobo$obobbo$boboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 126, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bbbbbo$oobbobo$obbobo$boobo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 127, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbbo$oobbobo$obbboo$booo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 128, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bbbboo$bbbbo$oobbbo$obobbbo$bbobboo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 129, added site 8,4
+x = 11, y = 7, rule = B3/S23
+bbbboo$bbbbo$boobobo$obboboo$bobobbbbooo$bboobbbbobo$bbbbbbbboo!
+
+#C Index 130, added site 8,4
+x = 11, y = 7, rule = B3/S23
+bbbboo$bobbo$obobobo$obboboo$bobobbbbooo$bboobbbbobo$bbbbbbbboo!
+
+#C Index 131, added site 8,4
+x = 11, y = 7, rule = B3/S23
+bbbboo$bobbo$obobobo$boboboo$bbbobbbbooo$bboobbbbobo$bbbbbbbboo!
+
+#C Index 132, added site 8,4
+x = 11, y = 7, rule = B3/S23
+bbbboo$oobbo$obobobo$boboboo$bbbobbbbooo$bboobbbbobo$bbbbbbbboo!
+
+#C Index 133, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bbbboo$boobbo$obboo$boo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 134, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbboo$boobbo$obboo$oobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 135, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbboo$bbbobo$bbo$boboo$bobo$oobobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 136, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbbboo$bbbobo$bbo$boboo$bobbo$oobbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 137, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbboo$bbbobo$obo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 138, added site 7,5
+x = 10, y = 8, rule = B3/S23
+bbbboo$bbbobo$bbbo$bobobo$oboboo$obobbbbooo$boobbbbobo$bbbbbbboo!
+
+#C Index 139, added site 7,5
+x = 10, y = 8, rule = B3/S23
+bbbboo$bbbobo$bbbo$oobobo$oboboo$bbobbbbooo$boobbbbobo$bbbbbbboo!
+
+#C Index 140, added site 7,5
+x = 10, y = 8, rule = B3/S23
+bbbboo$bbbobo$bbbo$bboobo$bobboo$obobbbbooo$bobbbbbobo$bbbbbbboo!
+
+#C Index 141, added site 7,5
+x = 10, y = 8, rule = B3/S23
+bbbboo$bbbobo$bbbo$bboobo$bobboo$obobbbbooo$oobbbbbobo$bbbbbbboo!
+
+#C Index 142, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bbbboo$bbbobo$oobbo$oboo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 143, added site 6,6
+x = 9, y = 9, rule = B3/S23
+bbbboo$bbbobo$bbobo$bbo$boobo$obboo$oobbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 144, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbboo$bbbobbo$obobbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 145, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbboo$bbbobbo$oobboo$oboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 146, added site 8,6
+x = 11, y = 9, rule = B3/S23
+bbbboo$bbbobbo$bboboo$bobbo$obbbobo$oobbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 147, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbboo$bbbobbo$oboboo$oobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 148, added site 8,6
+x = 11, y = 9, rule = B3/S23
+bbbboo$bbbobbo$oboboo$oobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 149, added site 5,5
+x = 8, y = 8, rule = B3/S23
+bbbboo$oobobbo$boboboo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 150, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bobboo$obobbo$obboo$boo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 151, added site 6,7
+x = 9, y = 10, rule = B3/S23
+oobboo$obobbo$bbboo$boo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 152, added site 8,7
+x = 11, y = 10, rule = B3/S23
+oobboo$obbobo$bobo$bbobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 153, added site 8,6
+x = 11, y = 9, rule = B3/S23
+oobboo$obbobbo$booboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 154, added site 5,6
+x = 8, y = 9, rule = B3/S23
+bboboo$bboobbo$oobbboo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 155, added site 5,7
+x = 8, y = 10, rule = B3/S23
+booboo$bbobo$bbobo$oobo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 156, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbbbbbo$bbbbooo$bbbo$bbobo$bobbo$obbbobo$oobbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 157, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbbbbbo$bbbbooo$bbbo$obobo$oobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 158, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbbbbbo$oobbooo$obbo$boobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 159, added site 8,7
+x = 11, y = 10, rule = B3/S23
+oobbbbo$bobbooo$bobo$bbobo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 160, added site 5,7
+x = 8, y = 10, rule = B3/S23
+bbboobo$bbobboo$bboo$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 161, added site 5,7
+x = 8, y = 10, rule = B3/S23
+bbboobo$boooboo$o$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 162, added site 5,4
+x = 8, y = 7, rule = B3/S23
+ooboobo$boboboo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 163, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bbbbboo$oobbbo$obbobo$boobo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 164, added site 6,6
+x = 9, y = 9, rule = B3/S23
+bbbbboo$oobbbo$obobbbo$bbobboo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 165, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bbbbboo$boobbo$obbobo$boobo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!
+
+#C Index 166, added site 8,6
+x = 11, y = 9, rule = B3/S23
+bbbbboo$bbbobbo$bboboo$bobbo$obbbobo$oobbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 167, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbboo$bbbobbo$oboboo$oobo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 168, added site 8,6
+x = 11, y = 9, rule = B3/S23
+bbbbboo$bbbobbo$oboboo$oobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 169, added site 8,7
+x = 11, y = 10, rule = B3/S23
+bbbbboo$bbbbobo$bbbo$oboboo$oobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 170, added site 5,7
+x = 8, y = 10, rule = B3/S23
+bbbbboo$bbbbobo$bbbbo$oobbbo$bobboo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 171, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbboo$bbbbobo$obobbo$ooboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 172, added site 7,7
+x = 10, y = 10, rule = B3/S23
+bbbbboo$bobbobo$obobbo$boboo$bbbo$bbbobo$bbbboo$bbbbbbbooo$bbbbbbbobo$bbbbbbboo!
+
+#C Index 173, added site 5,7
+x = 8, y = 10, rule = B3/S23
+bbbbboo$bbobobo$bboo$oo$bo$bobo$bboo$bbbbbooo$bbbbbobo$bbbbboo!
+
+#C Index 174, added site 8,6
+x = 11, y = 9, rule = B3/S23
+oobbboo$obbobbo$booboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 175, added site 8,6
+x = 11, y = 9, rule = B3/S23
+bbobboo$bobobbo$oboboo$bobbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 176, added site 8,6
+x = 11, y = 9, rule = B3/S23
+boobboo$obbobbo$booboo$bbbbo$bbbbobo$bbbbboo$bbbbbbbbooo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Index 177, added site 6,7
+x = 9, y = 10, rule = B3/S23
+bbboboo$boooobo$o$boo$bbo$bbobo$bbboo$bbbbbbooo$bbbbbbobo$bbbbbboo!

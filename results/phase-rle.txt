@@ -1,0 +1,91 @@
+#C Trial 1460, zero based. Alternate phase: return 4
+x = 11, y = 10, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbbooo!
+
+#C Trial 1473, zero based. Alternate phase: return 4
+x = 11, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$$bbbbbbbbooo!
+
+#C Trial 1491, zero based. Alternate phase: return 4
+x = 11, y = 8, rule = B3/S23
+bo$bbo$ooo$$bbboobbbooo$bbbo$bbbbooo$bbbbbbo!
+
+#C Trial 1504, zero based. Alternate phase: return 4
+x = 8, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$$bbbooo!
+
+#C Trial 1510, zero based. Alternate phase: return 4
+x = 10, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$$bbbbbbbooo!
+
+#C Trial 1522, zero based. Alternate phase: return 4
+x = 12, y = 9, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbbooo!
+
+#C Trial 1541, zero based. Alternate phase: return 4
+x = 10, y = 8, rule = B3/S23
+bo$bbo$ooo$bbbbbbbooo$bbboo$bbbo$bbbbooo$bbbbbbo!
+
+#C Trial 1554, zero based. Alternate phase: return 4
+x = 8, y = 9, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbooo!
+
+#C Trial 1559, zero based. Alternate phase: return 4
+x = 9, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$$bbbbbbooo!
+
+#C Trial 1571, zero based. Alternate phase: return 4
+x = 12, y = 8, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbooo!
+
+#C Trial 1604, zero based. Alternate phase: limit 64
+x = 8, y = 8, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$booo!
+
+#C Trial 1608, zero based. Alternate phase: return 4
+x = 8, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$$bbbbbooo!
+
+#C Trial 1620, zero based. Alternate phase: return 4
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboobooo!
+
+#C Trial 1657, zero based. Alternate phase: return 4
+x = 7, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$$bbbbooo!
+
+#C Trial 1669, zero based. Alternate phase: return 4
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbobbooo$bbbbbboo!
+
+#C Trial 1680, zero based. Alternate phase: return 4
+x = 7, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$$bbbooo!
+
+#C Trial 1692, zero based. Alternate phase: return 4
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobobbooo$bbbbbbo$bbbbbboo!
+
+#C Trial 1836, zero based. Alternate phase: return 4
+x = 11, y = 7, rule = B3/S23
+bbo$obo$boobbbbbooo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 1837, zero based. Alternate phase: return 4
+x = 7, y = 10, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$booo!
+
+#C Trial 1838, zero based. Alternate phase: return 4
+x = 10, y = 7, rule = B3/S23
+bbo$obobbbbooo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 1839, zero based. Alternate phase: return 4
+x = 7, y = 9, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$ooo!
+
+#C Trial 1840, zero based. Alternate phase: return 4
+x = 9, y = 7, rule = B3/S23
+bbobbbooo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 1841, zero based. Alternate phase: return 4
+x = 8, y = 8, rule = B3/S23
+bbo$bbbo$booo$$bbbboo$bbbbo$bbbbbooo$ooobbbbo!

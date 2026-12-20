@@ -42,6 +42,7 @@ Two-site disturbances reveal a different story. Two of 6,325 trials restored the
 
 | Experiment | Finding |
 |---|---|
+| [One glider, two phases](results/2026-12-21.md) | Changing a blinker’s phase switches one collision from four-step recovery to 32 cells of stable debris. |
 | [Can two still lifes absorb a glider together?](results/2026-12-20.md) | All 166 clean returns reproduced the isolated eater reaction. |
 | [Four local updates](results/2026-12-19.md) | A compatibility check separated 82 returns from 96 failures in wider patterns. |
 | [Testing larger partners](results/2026-12-18.md) | Only 6 of 24 placements with the six shared sites recovered. |

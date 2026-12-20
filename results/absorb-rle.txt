@@ -1,0 +1,663 @@
+#C Trial 236, zero based
+x = 10, y = 8, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbboooboo$bbbbbboboo!
+
+#C Trial 251, zero based
+x = 7, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbo$bbbbobo$bbbbboo!
+
+#C Trial 320, zero based
+x = 7, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbboo$bbboo!
+
+#C Trial 584, zero based
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbboo$bbbbobobbobo$bbbbbbobbboo$bbbbbboo!
+
+#C Trial 637, zero based
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbboo$bbbbobobbobo$bbbbbbobbbo$bbbbbboo!
+
+#C Trial 685, zero based
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbboo$bbbbobobbobo$bbbbbbobbbbo$bbbbbboobbboo!
+
+#C Trial 734, zero based
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbboo$bbbbobobbo$bbbbbbobbbooo$bbbbbboobbbbo!
+
+#C Trial 746, zero based
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbbo$bbbbobobbooo$bbbbbbobbbbbo$bbbbbboobbboo!
+
+#C Trial 774, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbo$bbbbooo$bbbbbbbo$bbbbbboo!
+
+#C Trial 1071, zero based
+x = 7, y = 13, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbo$bbbobo$bbbobo$bbbbo!
+
+#C Trial 1134, zero based
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbbboo$bbbbobobbobbo$bbbbbbobbbobo$bbbbbboobbbo!
+
+#C Trial 1198, zero based
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbbbo$bbbbobobbobo$bbbbbbobbboo$bbbbbboo!
+
+#C Trial 1272, zero based
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbbbo$bbbbobobbobo$bbbbbbobbbo$bbbbbboo!
+
+#C Trial 1311, zero based
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbbbboo$bbbbobobbbobo$bbbbbbobbbo$bbbbbbooboo!
+
+#C Trial 1343, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbboo$bbbbbbbo$bbbbooo$bbbbo!
+
+#C Trial 1400, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbboo$bbbbbbo$bbbbobo$bbbboo!
+
+#C Trial 1470, zero based
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbbbbo$bbbbobobbbobo$bbbbbbobbobbo$bbbbbboobboo!
+
+#C Trial 1492, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbboo$bbbbbobo$bbbbbo$bbbboo!
+
+#C Trial 1747, zero based
+x = 9, y = 7, rule = B3/S23
+bbobbbboo$obobbbboo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 1843, zero based
+x = 10, y = 7, rule = B3/S23
+bbo$obobbbbboo$boobbbbboo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 2441, zero based
+x = 10, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbboo$bbbbbbbboo!
+
+#C Trial 2632, zero based
+x = 8, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbo$bbbbbobo$bbbbbboo!
+
+#C Trial 2716, zero based
+x = 9, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbboo$bbbbbbobo$bbbbbbboo!
+
+#C Trial 2868, zero based
+x = 13, y = 8, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobobboo$bbbbbbobbbo$bbbbbboobbobo$bbbbbbbbbbboo!
+
+#C Trial 3016, zero based
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boobbbbbbboo$bbbboobbbobo$bbbbobobboo$bbbbbbo$bbbbbboo!
+
+#C Trial 3186, zero based
+x = 7, y = 13, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbo$bbbbobo$bbbbobo$bbbbbo!
+
+#C Trial 3248, zero based
+x = 13, y = 8, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobobbboo$bbbbbbobbobbo$bbbbbboobbobo$bbbbbbbbbbbo!
+
+#C Trial 3340, zero based
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobobbbo$bbbbbbobbobo$bbbbbboobbo!
+
+#C Trial 3386, zero based
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boobbbbbbbboo$bbbboobbbbobo$bbbbobobbbo$bbbbbbobboo$bbbbbboo!
+
+#C Trial 3478, zero based
+x = 13, y = 8, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobobbbbo$bbbbbbobbbobo$bbbbbboobobbo$bbbbbbbbbboo!
+
+#C Trial 3570, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbboo$bbobo$bboo!
+
+#C Trial 3662, zero based
+x = 10, y = 8, rule = B3/S23
+bbbbbbbboo$bbobbbbobo$obobbbboo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 3756, zero based
+x = 11, y = 7, rule = B3/S23
+bbobbbbbboo$obobbbbbobo$boobbbbboo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 4328, zero based
+x = 12, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbboo$bbbbbbbbbobo$bbbbbbbbbboo!
+
+#C Trial 4337, zero based
+x = 9, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbo$bbbbbbobo$bbbbbbboo!
+
+#C Trial 5382, zero based
+x = 10, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbbo$bbbbbbbobo$bbbbbbbboo!
+
+#C Trial 5469, zero based
+x = 11, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbbboo!
+
+#C Trial 5518, zero based
+x = 13, y = 9, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbobboo$bbbbbboobbo$bbbbbbbbbbobo$bbbbbbbbbbboo!
+
+#C Trial 5581, zero based
+x = 12, y = 8, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbobbboo$bbbbbboobobo$bbbbbbbbbbo!
+
+#C Trial 5620, zero based
+x = 8, y = 13, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbo$bbbbbobo$bbbbbobo$bbbbbbo!
+
+#C Trial 5681, zero based
+x = 13, y = 9, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbobbboo$bbbbbboobobbo$bbbbbbbbbbobo$bbbbbbbbbbbo!
+
+#C Trial 5727, zero based
+x = 12, y = 8, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbobbbo$bbbbbboobobo$bbbbbbbbbbo!
+
+#C Trial 5773, zero based
+x = 13, y = 7, rule = B3/S23
+bbo$obobbbbbbbboo$boobbbbbbbobo$bbbboobbbbo$bbbbobobboo$bbbbbbo$bbbbbboo!
+
+#C Trial 5819, zero based
+x = 13, y = 9, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbobbbbo$bbbbbboobbobo$bbbbbbbbbobbo$bbbbbbbbbboo!
+
+#C Trial 5833, zero based
+x = 13, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbbooboo$bbbbbbbbbbo$bbbbbbbbbbobo$bbbbbbbbbbboo!
+
+#C Trial 5896, zero based
+x = 12, y = 9, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboobboo$bbbbbbbbbobo$bbbbbbbbbbo!
+
+#C Trial 5937, zero based
+x = 9, y = 13, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbo$bbbbbbobo$bbbbbbobo$bbbbbbbo!
+
+#C Trial 5997, zero based
+x = 13, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboobboo$bbbbbbbbbobbo$bbbbbbbbbbobo$bbbbbbbbbbbo!
+
+#C Trial 6043, zero based
+x = 12, y = 9, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboobbo$bbbbbbbbbobo$bbbbbbbbbbo!
+
+#C Trial 6078, zero based
+x = 10, y = 13, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbboo$bbbbbbbbbo$bbbbbbooo$bbbbbbo!
+
+#C Trial 6129, zero based
+x = 13, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboobbboo$bbbbbbbbbbbbo$bbbbbbbbbooo$bbbbbbbbbo!
+
+#C Trial 6135, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbo$bbooo$bo$boo!
+
+#C Trial 6181, zero based
+x = 13, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboobbbo$bbbbbbbbbbobo$bbbbbbbbbobbo$bbbbbbbbbboo!
+
+#C Trial 6227, zero based
+x = 13, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboobbbbo$bbbbbbbbbbooo$bbbbbbbbbo$bbbbbbbbboo!
+
+#C Trial 6264, zero based
+x = 11, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbboo$bbbbbbbbbbo$bbbbbbbooo$bbbbbbbo!
+
+#C Trial 6286, zero based
+x = 13, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbboo$bbbbbbbbbbo$bbbbbbbbbbobo$bbbbbbbbbbboo!
+
+#C Trial 6357, zero based
+x = 12, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbboo$bbbbbbbbbobo$bbbbbbbbboo!
+
+#C Trial 6384, zero based
+x = 12, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbboo$bbbbbbbbbobo$bbbbbbbbbo$bbbbbbbboo!
+
+#C Trial 6403, zero based
+x = 12, y = 8, rule = B3/S23
+bbbbbbbbbboo$bbobbbbbbobo$obobbbbbbo$boobbbbboo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 6441, zero based
+x = 12, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbboo$bbbbbbbbbobo$bbbbbbbbbbo!
+
+#C Trial 6495, zero based
+x = 13, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbboo$bbbbbbbbbobbo$bbbbbbbbbobo$bbbbbbbbbbo!
+
+#C Trial 6530, zero based
+x = 10, y = 13, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbbo$bbbbbbbobo$bbbbbbbobo$bbbbbbbbo!
+
+#C Trial 6588, zero based
+x = 13, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbboo$bbbbbbbbbobbo$bbbbbbbbbbobo$bbbbbbbbbbbo!
+
+#C Trial 6634, zero based
+x = 12, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbbo$bbbbbbbbbobo$bbbbbbbbobbo$bbbbbbbbboo!
+
+#C Trial 6669, zero based
+x = 10, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbboo$bbbbbbbobo$bbbbbbbbo!
+
+#C Trial 6716, zero based
+x = 12, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbbo$bbbbbbbbbobo$bbbbbbbbbobo$bbbbbbbbbbo!
+
+#C Trial 6770, zero based
+x = 13, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbbo$bbbbbbbbbobo$bbbbbbbbbobbo$bbbbbbbbbboo!
+
+#C Trial 6816, zero based
+x = 12, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbbo$bbbbbbbbbobo$bbbbbbbbbbo!
+
+#C Trial 6862, zero based
+x = 12, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbbbo$bbbbbbbbbooo$bbbbbbbbo$bbbbbbbboo!
+
+#C Trial 6908, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbboo$bbbbbobo$bbbbboo!
+
+#C Trial 6941, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbboo$bbbbbobo$bbbbbbo!
+
+#C Trial 7002, zero based
+x = 9, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbboo$bbbbbobbo$bbbbbobo$bbbbbbo!
+
+#C Trial 7040, zero based
+x = 11, y = 9, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbobbbbbo$bbbbooobobo$bbbbbbobobo$bbbbbbbbbo!
+
+#C Trial 7092, zero based
+x = 9, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbboo$bbbbbobbo$bbbbbbobo$bbbbbbbo!
+
+#C Trial 7137, zero based
+x = 9, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbboo$bbbbbbobo$bbbbbbbo!
+
+#C Trial 7185, zero based
+x = 10, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbboo$bbbbbbobo$bbbbbbbbo$bbbbbbbboo!
+
+#C Trial 7238, zero based
+x = 12, y = 10, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbboooboo$bbbbbbobobo$bbbbbbbbbbo$bbbbbbbbbboo!
+
+#C Trial 7245, zero based
+x = 10, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbboo$bbbbbbbo$bbbbbbbobo$bbbbbbbboo!
+
+#C Trial 7320, zero based
+x = 11, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbboo$bbbbbbbbobo$bbbbbbbboo!
+
+#C Trial 7345, zero based
+x = 11, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbboo$bbbbbbbbobo$bbbbbbbbo$bbbbbbboo!
+
+#C Trial 7366, zero based
+x = 11, y = 9, rule = B3/S23
+bbbbbbbbboo$bbbbbbbbobo$bbobbbbbo$obobbbboo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 7402, zero based
+x = 11, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbboo$bbbbbbbbobo$bbbbbbbbbo!
+
+#C Trial 7458, zero based
+x = 12, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbboo$bbbbbbbbobbo$bbbbbbbbobo$bbbbbbbbbo!
+
+#C Trial 7493, zero based
+x = 11, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbbobo$bbbbbbbbbo!
+
+#C Trial 7548, zero based
+x = 12, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbboo$bbbbbbbbobbo$bbbbbbbbbobo$bbbbbbbbbbo!
+
+#C Trial 7596, zero based
+x = 12, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbboo$bbbbbbbbbobo$bbbbbbbbbbo!
+
+#C Trial 7644, zero based
+x = 13, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbboo$bbbbbbbbbobo$bbbbbbbbbbbo$bbbbbbbbbbboo!
+
+#C Trial 7683, zero based
+x = 12, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbobbboo$bbbbbbbbbbbo$bbbbbbbbooo$bbbbbbbbo!
+
+#C Trial 7690, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbboo$bbbo$bobo$boo!
+
+#C Trial 7737, zero based
+x = 12, y = 13, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbboo$bbbbbbbbobo$bbbbbbbbbbo$bbbbbbbbbboo!
+
+#C Trial 7774, zero based
+x = 11, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbboo$bbbbbbbbbbo$bbbbbbbooo$bbbbbbbo!
+
+#C Trial 7796, zero based
+x = 13, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbboo$bbbbbbbbbbo$bbbbbbbbbbobo$bbbbbbbbbbboo!
+
+#C Trial 7872, zero based
+x = 10, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbbo$bbbbbbbooo$bbbbbbo$bbbbbboo!
+
+#C Trial 7918, zero based
+x = 11, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbobbo$bbbbbbbboo!
+
+#C Trial 7955, zero based
+x = 11, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$bbbbbbbbboo$bbbbbbbbobo$bbbbbbbbbo!
+
+#C Trial 8000, zero based
+x = 11, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbbobo$bbbbbbbbbo!
+
+#C Trial 8057, zero based
+x = 12, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbbobbo$bbbbbbbbboo!
+
+#C Trial 8103, zero based
+x = 11, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbbbo!
+
+#C Trial 8114, zero based
+x = 12, y = 13, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbboo$bbbbbbbbbo$bbbbbbbbbobo$bbbbbbbbbboo!
+
+#C Trial 8539, zero based
+x = 7, y = 13, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbboo$bbbbo$booo$bo!
+
+#C Trial 8635, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbboo$bbbbo$booo$bo!
+
+#C Trial 8747, zero based
+x = 11, y = 9, rule = B3/S23
+bbbbbbbbbbo$bbbbbbbbooo$bbobbbbo$obobbbboo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 8836, zero based
+x = 12, y = 8, rule = B3/S23
+bbbbbbbbbboo$bbobbbbbbbo$obobbbbbobo$boobbbbboo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 9309, zero based
+x = 12, y = 8, rule = B3/S23
+bbbbbbbbbbbo$bbobbbbbbooo$obobbbbbo$boobbbbboo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 9742, zero based
+x = 11, y = 9, rule = B3/S23
+bbbbbbbbboo$bbbbbbbbbo$bbobbbbobo$obobbbboo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 10030, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbboo$bbobo$bbo$boo!
+
+#C Trial 10181, zero based
+x = 13, y = 7, rule = B3/S23
+bbo$obobbbbbbbbbo$boobbbbbbbooo$bbbboobbbo$bbbbobobboo$bbbbbbo$bbbbbboo!
+
+#C Trial 10987, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbboo$bbbobo$bbbboo!
+
+#C Trial 11089, zero based
+x = 11, y = 8, rule = B3/S23
+bo$bbo$ooo$bbbbbbbboo$bbboobbbobo$bbbobbbbbo$bbbbooo$bbbbbbo!
+
+#C Trial 11227, zero based
+x = 9, y = 8, rule = B3/S23
+bbbbbboo$bbobbbobo$obobbbboo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 11353, zero based
+x = 11, y = 7, rule = B3/S23
+bbo$obobbbbboo$boobbbbbobo$bbbboobbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 11635, zero based
+x = 8, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bboo$bbobo$bbboo!
+
+#C Trial 11919, zero based
+x = 10, y = 7, rule = B3/S23
+bbobbbboo$obobbbbobo$boobbbbboo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 12517, zero based
+x = 10, y = 8, rule = B3/S23
+bo$bbo$ooobbbboo$bbbbbbbobo$bbboobbbo$bbbo$bbbbooo$bbbbbbo!
+
+#C Trial 13057, zero based
+x = 10, y = 8, rule = B3/S23
+bo$bbo$ooobbbbbo$bbbbbbbobo$bbboobbboo$bbbo$bbbbooo$bbbbbbo!
+
+#C Trial 13855, zero based
+x = 11, y = 8, rule = B3/S23
+bo$bbo$ooo$bbbbbbbbbo$bbboobbbobo$bbbobbbbboo$bbbbooo$bbbbbbo!
+
+#C Trial 14554, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbo$bbbobo$bbbobbo$bbbboo!
+
+#C Trial 14629, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbo$bbbobo$bbbobo$bbbbo!
+
+#C Trial 14692, zero based
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boobbbbbbboo$bbbboobbbobbo$bbbbobobbobo$bbbbbbobbbo$bbbbbboo!
+
+#C Trial 14820, zero based
+x = 9, y = 9, rule = B3/S23
+bbbbbboo$bbbbbobbo$bbobbbobo$obobbbbo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 14910, zero based
+x = 12, y = 7, rule = B3/S23
+bbo$obobbbbbboo$boobbbbbobbo$bbbboobbbobo$bbbbobobbbo$bbbbbbo$bbbbbboo!
+
+#C Trial 15100, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbo$bbobo$bbobbo$bbboo!
+
+#C Trial 15326, zero based
+x = 10, y = 8, rule = B3/S23
+bbbbbbboo$bbobbbobbo$obobbbbobo$boobbbbbo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 15372, zero based
+x = 11, y = 7, rule = B3/S23
+bbobbbbboo$obobbbbobbo$boobbbbbobo$bbbboobbbo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 15822, zero based
+x = 7, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$bbo$bobo$bobo$bbo!
+
+#C Trial 16035, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbo$bbobo$bbobo$bbbo!
+
+#C Trial 16266, zero based
+x = 7, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bobbbbo$obo$obo$bo!
+
+#C Trial 16823, zero based
+x = 8, y = 10, rule = B3/S23
+bbo$bbbo$booo$$bbbboo$bbbbo$bobbbooo$obobbbbo$obo$bo!
+
+#C Trial 17331, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbboo$bbobbo$bbobo$bbbo!
+
+#C Trial 17379, zero based
+x = 10, y = 9, rule = B3/S23
+bbbbbbbbo$bbbbbbbobo$bbobbbobbo$obobbbboo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 17425, zero based
+x = 12, y = 7, rule = B3/S23
+bbobbbbbboo$obobbbbbobbo$boobbbbbobo$bbbboobbbo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 17609, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bboo$bobbo$bobo$bbo!
+
+#C Trial 17727, zero based
+x = 11, y = 8, rule = B3/S23
+bbbbbbbbbo$bbobbbbbobo$obobbbbobbo$boobbbbboo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 17773, zero based
+x = 11, y = 8, rule = B3/S23
+bbbbbbbboo$bbobbbbobbo$obobbbbobo$boobbbbbo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 17937, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbo$bbobo$bobbo$bboo!
+
+#C Trial 18101, zero based
+x = 12, y = 7, rule = B3/S23
+bbobbbbbbbo$obobbbbbbobo$boobbbbbobbo$bbbboobbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 18253, zero based
+x = 10, y = 9, rule = B3/S23
+bbbbbbboo$bbbbbbobbo$bbobbbobo$obobbbbo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 18395, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbo$bbbobo$bbobbo$bbboo!
+
+#C Trial 18489, zero based
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boobbbbbbbbo$bbbboobbbbobo$bbbbobobbobbo$bbbbbbobbboo$bbbbbboo!
+
+#C Trial 18611, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbboo$bbbobo$bbbbbo$bbbbboo!
+
+#C Trial 18664, zero based
+x = 12, y = 8, rule = B3/S23
+bo$bbo$ooo$bbbbbbbboo$bbboobbbobo$bbbobbbbbbo$bbbbooobbboo$bbbbbbo!
+
+#C Trial 18677, zero based
+x = 12, y = 8, rule = B3/S23
+bo$bbo$ooo$bbbbbbbbo$bbboobbbooo$bbbobbbbbbbo$bbbbooobbboo$bbbbbbo!
+
+#C Trial 18743, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbo$bbbobo$bbbbo!
+
+#C Trial 18760, zero based
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boobbbbboo$bbbboobbbo$bbbbobobbobo$bbbbbbobbboo$bbbbbboo!
+
+#C Trial 18809, zero based
+x = 7, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbboo$bbobo$bbbo!
+
+#C Trial 18873, zero based
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boobbbbbbbo$bbbboobbbobo$bbbbobobbobbo$bbbbbbobbboo$bbbbbboo!
+
+#C Trial 18906, zero based
+x = 9, y = 9, rule = B3/S23
+bbbbboo$bbbbbbo$bbobbbobo$obobbbboo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 19001, zero based
+x = 9, y = 8, rule = B3/S23
+bbbbbbbo$bbobbbobo$obobbbbo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 19199, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbboo$bbobo$bbbo!
+
+#C Trial 19258, zero based
+x = 10, y = 8, rule = B3/S23
+bbbbbbbbo$bbobbbbobo$obobbbboo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 19306, zero based
+x = 11, y = 7, rule = B3/S23
+bbobbbbbbo$obobbbbbobo$boobbbbboo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 19469, zero based
+x = 11, y = 7, rule = B3/S23
+bbo$obobbbbbbo$boobbbbbobo$bbbboobbbo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 19605, zero based
+x = 8, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbo$bbobo$bbbo!
+
+#C Trial 19679, zero based
+x = 10, y = 7, rule = B3/S23
+bbobbbbbo$obobbbbobo$boobbbbbo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 20123, zero based
+x = 8, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bobbbboo$booo$bbbbo$bbboo!
+
+#C Trial 20169, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bboo$bbobo$bbbbo$bbbboo!
+
+#C Trial 20215, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bboo$bobbo$bbobo$bbbo!
+
+#C Trial 20261, zero based
+x = 8, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbo$bbooo$bbbbbo$bbbboo!
+
+#C Trial 20307, zero based
+x = 8, y = 12, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbboo$bbobbo$bbbobo$bbbbo!
+
+#C Trial 20355, zero based
+x = 10, y = 8, rule = B3/S23
+bbbbbboo$bbobbbo$obobbbbooo$boobbbbbbo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 20390, zero based
+x = 11, y = 7, rule = B3/S23
+bbobbbboo$obobbbbbo$boobbbbbobo$bbbboobbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 20435, zero based
+x = 12, y = 7, rule = B3/S23
+bbobbbbbbo$obobbbbbobo$boobbbbbobbo$bbbboobbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 20465, zero based
+x = 11, y = 7, rule = B3/S23
+bbobbbboo$obobbbbo$boobbbbbooo$bbbboobbbbo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 20499, zero based
+x = 10, y = 8, rule = B3/S23
+bbbbbboo$bbobbbbo$obobbbbobo$boobbbbboo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 20544, zero based
+x = 11, y = 8, rule = B3/S23
+bbbbbbbbo$bbobbbbobo$obobbbbobbo$boobbbbboo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!
+
+#C Trial 20592, zero based
+x = 10, y = 9, rule = B3/S23
+bbbbbbbo$bbbbbbobo$bbobbbobbo$obobbbboo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo!

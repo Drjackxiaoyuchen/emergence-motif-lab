@@ -1,0 +1,237 @@
+#C Contact 1965
+x = 9, y = 7, rule = B3/S23
+bbo$obobbbo$boobbobbo$bbbbbobbo$bbobbbbo$bobo$boo!
+#C Contact 2606
+x = 11, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$bbbbbbbbbo$bbbbbbbbboo$bbbbbbbbboo$bbbbbbbbbbo!
+#C Contact 2619
+x = 12, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$bbbbbbbbboo$bbbbbbbbo$bbbbbbbbbbbo$bbbbbbbbboo!
+#C Contact 2637
+x = 11, y = 8, rule = B3/S23
+bo$bbo$ooo$bbbbbbbbbo$bbboobbbboo$bbbobbbbboo$bbbbooobbbo$bbbbbbo!
+#C Contact 2650
+x = 12, y = 8, rule = B3/S23
+bo$bbo$ooo$bbbbbbbbboo$bbboobbbo$bbbobbbbbbbo$bbbbooobboo$bbbbbbo!
+#C Contact 2656
+x = 13, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbbooo$bbbbbbbbbbooo!
+#C Contact 2669
+x = 13, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbbo$bbbbbbbbbobbo$bbbbbbbbbobbo$bbbbbbbbbbbo!
+#C Contact 2690
+x = 10, y = 8, rule = B3/S23
+bo$bbobbbbbo$ooobbbbboo$bbbbbbbboo$bbboobbbbo$bbbo$bbbbooo$bbbbbbo!
+#C Contact 2703
+x = 11, y = 8, rule = B3/S23
+bo$bbobbbbboo$ooobbbbo$bbbbbbbbbbo$bbboobbboo$bbbo$bbbbooo$bbbbbbo!
+#C Contact 2742
+x = 8, y = 9, rule = B3/S23
+bbbbbbo$bobbbboo$bbobbboo$ooobbbbo$$bbboo$bbbo$bbbbooo$bbbbbbo!
+#C Contact 2919
+x = 12, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbbo$bbbbbbbbbboo$bbbbbbbbbboo$bbbbbbbbbbbo!
+#C Contact 2932
+x = 13, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbboo$bbbbbbbbbo$bbbbbbbbbbbbo$bbbbbbbbbboo!
+#C Contact 2946
+x = 12, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboobbo$bbbbbbbbbboo$bbbbbbbbbboo$bbbbbbbbbbbo!
+#C Contact 2959
+x = 13, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboobboo$bbbbbbbbbo$bbbbbbbbbbbbo$bbbbbbbbbboo!
+#C Contact 2973
+x = 12, y = 9, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbobbbo$bbbbbboobboo$bbbbbbbbbboo$bbbbbbbbbbbo!
+#C Contact 2986
+x = 13, y = 9, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbobbboo$bbbbbboobo$bbbbbbbbbbbbo$bbbbbbbbbboo!
+#C Contact 3000
+x = 12, y = 8, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobobbbo$bbbbbbobbboo$bbbbbboobboo$bbbbbbbbbbbo!
+#C Contact 3013
+x = 13, y = 8, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobobbboo$bbbbbbobbo$bbbbbboobbbbo$bbbbbbbbbboo!
+#C Contact 3027
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbbbo$bbbbobobbboo$bbbbbbobbboo$bbbbbboobbbo!
+#C Contact 3040
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbbboo$bbbbobobbo$bbbbbbobbbbbo$bbbbbboobboo!
+#C Contact 3047
+x = 12, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbbooo$bbbbbbbbbooo!
+#C Contact 3060
+x = 12, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$bbbbbbbbbo$bbbbbbbbobbo$bbbbbbbbobbo$bbbbbbbbbbo!
+#C Contact 3080
+x = 11, y = 7, rule = B3/S23
+bbo$obobbbbbbo$boobbbbbboo$bbbboobbboo$bbbbobobbbo$bbbbbbo$bbbbbboo!
+#C Contact 3093
+x = 12, y = 7, rule = B3/S23
+bbo$obobbbbbboo$boobbbbbo$bbbboobbbbbo$bbbbobobboo$bbbbbbo$bbbbbboo!
+#C Contact 8418
+x = 12, y = 8, rule = B3/S23
+bo$bbo$ooo$bbbbbbbbooo$bbboobbbbooo$bbbo$bbbbooo$bbbbbbo!
+#C Contact 8419
+x = 12, y = 8, rule = B3/S23
+bo$bbo$ooobbbbbbo$bbbbbbbbobbo$bbboobbbobbo$bbbobbbbbbo$bbbbooo$bbbbbbo!
+#C Contact 8424
+x = 10, y = 8, rule = B3/S23
+bo$bbobbbooo$ooobbbbooo$$bbboo$bbbo$bbbbooo$bbbbbbo!
+#C Contact 8446
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbbooo$bbbbobobbbooo$bbbbbbo$bbbbbboo!
+#C Contact 8447
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boobbbbbbbo$bbbboobbbobbo$bbbbobobbobbo$bbbbbbobbbbo$bbbbbboo!
+#C Contact 11455
+x = 11, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbobbbo$bbbbbbbbboo$bbbbbbbbboo$bbbbbbbbbo!
+#C Contact 11468
+x = 12, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbobboo$bbbbbbbbbbbo$bbbbbbbbo$bbbbbbbbboo!
+#C Contact 11486
+x = 11, y = 8, rule = B3/S23
+bo$bbo$ooobbbbbbbo$bbbbbbbbboo$bbboobbbboo$bbbobbbbbo$bbbbooo$bbbbbbo!
+#C Contact 11499
+x = 12, y = 8, rule = B3/S23
+bo$bbo$ooobbbbbboo$bbbbbbbbbbbo$bbboobbbo$bbbobbbbboo$bbbbooo$bbbbbbo!
+#C Contact 11504
+x = 13, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$$bbbbbbbbbbooo$bbbbbbbbbooo!
+#C Contact 11517
+x = 13, y = 11, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboo$bbbbbbbbbbbo$bbbbbbbbbobbo$bbbbbbbbbobbo$bbbbbbbbbbo!
+#C Contact 11538
+x = 10, y = 8, rule = B3/S23
+bo$bbobbbbbbo$ooobbbbboo$bbbbbbbboo$bbboobbbo$bbbo$bbbbooo$bbbbbbo!
+#C Contact 11551
+x = 11, y = 8, rule = B3/S23
+bo$bbobbbbboo$ooobbbbbbbo$bbbbbbbo$bbboobbboo$bbbo$bbbbooo$bbbbbbo!
+#C Contact 11564
+x = 9, y = 8, rule = B3/S23
+bobbbbbbo$bbobbbboo$ooobbbboo$bbbbbbbo$bbboo$bbbo$bbbbooo$bbbbbbo!
+#C Contact 11768
+x = 12, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboobbbo$bbbbbbbbbboo$bbbbbbbbbboo$bbbbbbbbbbo!
+#C Contact 11781
+x = 13, y = 10, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbo$bbbbbboobboo$bbbbbbbbbbbbo$bbbbbbbbbo$bbbbbbbbbboo!
+#C Contact 11795
+x = 12, y = 9, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbobbbbo$bbbbbboobboo$bbbbbbbbbboo$bbbbbbbbbbo!
+#C Contact 11808
+x = 13, y = 9, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobo$bbbbbbobbboo$bbbbbboobbbbo$bbbbbbbbbo$bbbbbbbbbboo!
+#C Contact 11822
+x = 12, y = 8, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobobbbbo$bbbbbbobbboo$bbbbbboobboo$bbbbbbbbbbo!
+#C Contact 11835
+x = 13, y = 8, rule = B3/S23
+bbo$obo$boo$bbbboo$bbbbobobbboo$bbbbbbobbbbbo$bbbbbboobo$bbbbbbbbbboo!
+#C Contact 11849
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbbbbo$bbbbobobbboo$bbbbbbobbboo$bbbbbboobbo!
+#C Contact 11862
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbbboo$bbbbobobbbbbo$bbbbbbobbo$bbbbbboobboo!
+#C Contact 11876
+x = 12, y = 7, rule = B3/S23
+bbo$obo$boobbbbbbbbo$bbbboobbbboo$bbbbobobbboo$bbbbbbobbbo$bbbbbboo!
+#C Contact 11889
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boobbbbbbboo$bbbboobbbbbbo$bbbbobobbo$bbbbbbobbboo$bbbbbboo!
+#C Contact 11895
+x = 12, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbbbooo$bbbbbbbbooo!
+#C Contact 11908
+x = 12, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$bbbbbbbbbbo$bbbbbbbbobbo$bbbbbbbbobbo$bbbbbbbbbo!
+#C Contact 11922
+x = 11, y = 11, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$$bbbbbbbbooo$bbbbbbbooo!
+#C Contact 11935
+x = 11, y = 12, rule = B3/S23
+bo$bbo$ooo$$bbboo$bbbo$bbbbooo$bbbbbbo$bbbbbbbbbo$bbbbbbbobbo$bbbbbbbobbo$bbbbbbbbo!
+#C Contact 17266
+x = 12, y = 8, rule = B3/S23
+bo$bbo$ooo$bbbbbbbbbooo$bbboobbbooo$bbbo$bbbbooo$bbbbbbo!
+#C Contact 17267
+x = 12, y = 8, rule = B3/S23
+bo$bbo$ooobbbbbbbo$bbbbbbbbobbo$bbboobbbobbo$bbbobbbbbo$bbbbooo$bbbbbbo!
+#C Contact 17270
+x = 11, y = 8, rule = B3/S23
+bo$bbo$ooobbbbbooo$bbbbbbbooo$bbboo$bbbo$bbbbooo$bbbbbbo!
+#C Contact 17271
+x = 11, y = 8, rule = B3/S23
+bo$bbobbbbbbo$ooobbbbobbo$bbbbbbbobbo$bbboobbbo$bbbo$bbbbooo$bbbbbbo!
+#C Contact 17298
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boo$bbbboobbbbooo$bbbbobobbooo$bbbbbbo$bbbbbboo!
+#C Contact 17299
+x = 13, y = 7, rule = B3/S23
+bbo$obo$boobbbbbbbbo$bbbboobbbobbo$bbbbobobbobbo$bbbbbbobbbo$bbbbbboo!
+#C Eight gliders, spacing 12
+x = 37, y = 36, rule = B3/S23
+bo$bbo$ooo$bbbbo$bbbbbo$bbbooo$bbbbbbbo$bbbbbbbbo$bbbbbbooo$bbbbbbbbbbo$bbbbbbbbbbbo$bbbbbbbbbooo$bbbbbbbbbbbbbo$bbbbbbbbbbbbbbo$bbbbbbbbbbbbooo$bbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbooo$bbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbooo$bbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 13
+x = 39, y = 37, rule = B3/S23
+obo$boo$bo$bbbbbo$bbbobo$bbbboo$bbbbbbbo$bbbbbbbboo$bbbbbbboo$bbbbbbbbbbbo$bbbbbbbbbbbbo$bbbbbbbbbbooo$$bbbbbbbbbbbbbobo$bbbbbbbbbbbbbboo$bbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 14
+x = 41, y = 39, rule = B3/S23
+bbo$obo$boo$bbbbbo$bbbbbbo$bbbbooo$$bbbbbbbbbo$bbbbbbbobo$bbbbbbbboo$bbbbbbbbbbbbo$bbbbbbbbbbbbbo$bbbbbbbbbbbooo$$bbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbooo$$bbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 15
+x = 42, y = 41, rule = B3/S23
+o$boo$oo$$bbbbbo$bbbobo$bbbboo$$bbbbbbbobo$bbbbbbbboo$bbbbbbbbo$bbbbbbbbbbbbo$bbbbbbbbbbbbbo$bbbbbbbbbbbooo$$bbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbboo$$bbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbboo$$bbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 16
+x = 44, y = 43, rule = B3/S23
+bo$bbo$ooo$$bbbbbo$bbbbbbo$bbbbooo$$bbbbbbbbbo$bbbbbbbbbbo$bbbbbbbbooo$$bbbbbbbbbbbbbo$bbbbbbbbbbbbbbo$bbbbbbbbbbbbooo$$bbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbooo$$bbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbooo$$bbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbooo$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 17
+x = 46, y = 44, rule = B3/S23
+obo$boo$bo$$bbbbbbo$bbbbobo$bbbbboo$$bbbbbbbbbo$bbbbbbbbbboo$bbbbbbbbboo$$bbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbo$bbbbbbbbbbbbbooo$$$bbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbo$$bbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbboo$$bbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbboo$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 18
+x = 48, y = 46, rule = B3/S23
+bbo$obo$boo$$bbbbbbo$bbbbbbbo$bbbbbooo$$$bbbbbbbbbbbo$bbbbbbbbbobo$bbbbbbbbbboo$$bbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbooo$$$bbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbboo$$bbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbooo$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 19
+x = 49, y = 48, rule = B3/S23
+o$boo$oo$$$bbbbbbo$bbbbobo$bbbbboo$$$bbbbbbbbbobo$bbbbbbbbbboo$bbbbbbbbbbo$$bbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbooo$$$bbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbboo$$$bbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbboo$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 20
+x = 51, y = 50, rule = B3/S23
+bo$bbo$ooo$$$bbbbbbo$bbbbbbbo$bbbbbooo$$$bbbbbbbbbbbo$bbbbbbbbbbbbo$bbbbbbbbbbooo$$$bbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbooo$$$bbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbooo$$$bbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbooo$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 21
+x = 53, y = 51, rule = B3/S23
+obo$boo$bo$$$bbbbbbbo$bbbbbobo$bbbbbboo$$$bbbbbbbbbbbo$bbbbbbbbbbbboo$bbbbbbbbbbboo$$$bbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbooo$$$$bbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbo$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 22
+x = 55, y = 53, rule = B3/S23
+bbo$obo$boo$$$bbbbbbbo$bbbbbbbbo$bbbbbbooo$$$$bbbbbbbbbbbbbo$bbbbbbbbbbbobo$bbbbbbbbbbbboo$$$bbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbooo$$$$bbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbboo$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 23
+x = 56, y = 55, rule = B3/S23
+o$boo$oo$$$$bbbbbbbo$bbbbbobo$bbbbbboo$$$$bbbbbbbbbbbobo$bbbbbbbbbbbboo$bbbbbbbbbbbbo$$$bbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbooo$$$$bbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbboo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 24
+x = 58, y = 57, rule = B3/S23
+bo$bbo$ooo$$$$bbbbbbbo$bbbbbbbbo$bbbbbbooo$$$$bbbbbbbbbbbbbo$bbbbbbbbbbbbbbo$bbbbbbbbbbbbooo$$$$bbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbooo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbooo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 25
+x = 60, y = 58, rule = B3/S23
+obo$boo$bo$$$$bbbbbbbbo$bbbbbbobo$bbbbbbboo$$$$bbbbbbbbbbbbbo$bbbbbbbbbbbbbboo$bbbbbbbbbbbbboo$$$$bbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbooo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbbo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 26
+x = 62, y = 60, rule = B3/S23
+bbo$obo$boo$$$$bbbbbbbbo$bbbbbbbbbo$bbbbbbbooo$$$$$bbbbbbbbbbbbbbbo$bbbbbbbbbbbbbobo$bbbbbbbbbbbbbboo$$$$bbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbooo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 27
+x = 63, y = 62, rule = B3/S23
+o$boo$oo$$$$$bbbbbbbbo$bbbbbbobo$bbbbbbboo$$$$$bbbbbbbbbbbbbobo$bbbbbbbbbbbbbboo$bbbbbbbbbbbbbbo$$$$bbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbooo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 28
+x = 65, y = 64, rule = B3/S23
+bo$bbo$ooo$$$$$bbbbbbbbo$bbbbbbbbbo$bbbbbbbooo$$$$$bbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbooo$$$$$bbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbooo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 29
+x = 67, y = 65, rule = B3/S23
+obo$boo$bo$$$$$bbbbbbbbbo$bbbbbbbobo$bbbbbbbboo$$$$$bbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbboo$$$$$bbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbooo$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 30
+x = 69, y = 67, rule = B3/S23
+bbo$obo$boo$$$$$bbbbbbbbbo$bbbbbbbbbbo$bbbbbbbbooo$$$$$$bbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbboo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 31
+x = 70, y = 69, rule = B3/S23
+o$boo$oo$$$$$$bbbbbbbbbo$bbbbbbbobo$bbbbbbbboo$$$$$$bbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!
+#C Eight gliders, spacing 32
+x = 72, y = 71, rule = B3/S23
+bo$bbo$ooo$$$$$$bbbbbbbbbo$bbbbbbbbbbo$bbbbbbbbooo$$$$$$bbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbooo$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbooo$$$$$$$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobbbbo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbboo!

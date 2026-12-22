@@ -1,0 +1,9 @@
+#C Static trial 1 repeat
+x = 8, y = 7, rule = B3/S23
+bbo$obo$boobbbo$bbbbbobo$bbobbbo$bobo$boo!
+#C Static trial 3 empty
+x = 8, y = 7, rule = B3/S23
+bbo$obo$boo$$bbobbbo$bobobobo$boobbbo!
+#C Static trial 0 limit
+x = 7, y = 7, rule = B3/S23
+bbo$obo$boobboo$bbbbboo$bbo$bobo$boo!

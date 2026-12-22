@@ -1,0 +1,3 @@
+#C xp2_7e row 6 same trace True
+x = 9, y = 7, rule = B3/S23
+bbo$obobbbo$boobbobbo$bbbbbobbo$bbobbbbo$bobo$boo!

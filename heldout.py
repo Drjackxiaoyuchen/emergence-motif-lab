@@ -8,7 +8,7 @@ from joint import step,near
 from mine import key
 from double import gap
 
-def shapes(n=6):
+def shapes(n=6,minimum=13):
     @lru_cache(None)
     def valid(a,b,c):
         for x in range(-1,n+1):
@@ -24,7 +24,7 @@ def shapes(n=6):
         a,b=rows[-2:]
         size=sum(r.bit_count() for r in rows)
         if size>16:return
-        if size>=13 and valid(a,b,0) and valid(b,0,0) and any(r&1 for r in rows):
+        if size>=minimum and valid(a,b,0) and valid(b,0,0) and any(r&1 for r in rows):
             cells=frozenset((x,y) for y,r in enumerate(rows[2:]) for x in range(n) if r>>x&1)
             assert step(cells)==cells
             reached={min(cells)}

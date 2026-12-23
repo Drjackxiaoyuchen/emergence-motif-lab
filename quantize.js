@@ -17,6 +17,8 @@ function simulate(d,k,levels,dt,cut){
  }
  return metrics(rows)
 }
+if(module.parent)module.exports={simulate}
+else {
 const tests=[]
 for(const dt of [1/640,1/1280]){
  for(const levels of [0,1,2,4,8,16,32,64,128,256,512,null])for(const cut of [false,true]){
@@ -32,3 +34,4 @@ for(const dt of [1/640,1/1280]){
  }
 }
 console.log(JSON.stringify(tests,null,2))
+}

@@ -1,0 +1,27 @@
+#C Trial 748 with two gliders, spacing 40
+x = 20, y = 18, rule = B3/S23
+o$boo$oo$$$$$$$$bbbbbbbbbbo$bbbbbbbbbbboo$bbbbbbbbbboobboo$bbbbbbbbbbbbbbobo$bbbbbbbbbbbbbbbobo$bbbbbbbbbbbbobbbbo$bbbbbbbbbbbobobbbobo$bbbbbbbbbbboobbbbboo!
+#C Trial 1975 with two gliders, spacing 40
+x = 20, y = 18, rule = B3/S23
+o$boo$oo$$$$$$$bbbbbbbbbbbbbbbboo$bbbbbbbbbbobbbbbo$bbbbbbbbbbboobbbbooo$bbbbbbbbbboobbooobbo$bbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbboo$bbbbbbbbbbbbo$bbbbbbbbbbbobo$bbbbbbbbbbboo!
+#C Trial 2307 with two gliders, spacing 40
+x = 20, y = 18, rule = B3/S23
+o$boo$oo$$$$$$$bbbbbbbbbbbbbbbboo$bbbbbbbbbbobbbbbobbo$bbbbbbbbbbboobbbbooo$bbbbbbbbbboobbooo$bbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbboo$bbbbbbbbbbbbo$bbbbbbbbbbbobo$bbbbbbbbbbboo!
+#C Trial 2605 with two gliders, spacing 40
+x = 20, y = 18, rule = B3/S23
+o$boo$oo$$$$$$$$bbbbbbbbbbo$bbbbbbbbbbboo$bbbbbbbbbboobboobbo$bbbbbbbbbbbbbbobbobo$bbbbbbbbbbbbbbbooobo$bbbbbbbbbbbbobbbbbo$bbbbbbbbbbbobobbbo$bbbbbbbbbbboobbbboo!
+#C Trial 2980 with two gliders, spacing 40
+x = 20, y = 18, rule = B3/S23
+o$boo$oo$$$$$$$bbbbbbbbbbbbbbbbboo$bbbbbbbbbbobbbbbobbo$bbbbbbbbbbboobbbbobo$bbbbbbbbbboobbooobo$bbbbbbbbbbbbbbobbo$bbbbbbbbbbbbbbboo$bbbbbbbbbbbbo$bbbbbbbbbbbobo$bbbbbbbbbbboo!
+#C Trial 3407 with two gliders, spacing 40
+x = 20, y = 18, rule = B3/S23
+o$boo$oo$$$$$$$$bbbbbbbbbbobbbbboobo$bbbbbbbbbbboobbboboo$bbbbbbbbbboobboo$bbbbbbbbbbbbbbo$bbbbbbbbbbbbbbbooo$bbbbbbbbbbbbobbbbo$bbbbbbbbbbbobo$bbbbbbbbbbboo!
+#C Trial 4038 with two gliders, spacing 40
+x = 20, y = 18, rule = B3/S23
+o$boo$oo$$$$$$$$bbbbbbbbbbo$bbbbbbbbbbboo$bbbbbbbbbboobboobboo$bbbbbbbbbbbbbbobobbo$bbbbbbbbbbbbbbboboo$bbbbbbbbbbbbobbbbo$bbbbbbbbbbbobobbbobo$bbbbbbbbbbboobbbbboo!
+#C Trial 4075 with two gliders, spacing 40
+x = 20, y = 18, rule = B3/S23
+o$boo$oo$$$$$$$$bbbbbbbbbbo$bbbbbbbbbbboo$bbbbbbbbbboobboobboo$bbbbbbbbbbbbbbobbobo$bbbbbbbbbbbbbbboo$bbbbbbbbbbbbobbbboo$bbbbbbbbbbbobobbbobo$bbbbbbbbbbboobbbbboo!
+#C Trial 4180 with two gliders, spacing 40
+x = 20, y = 18, rule = B3/S23
+o$boo$oo$$$$$$$$bbbbbbbbbbobbbbboboo$bbbbbbbbbbboobbboobo$bbbbbbbbbboobboo$bbbbbbbbbbbbbbobboo$bbbbbbbbbbbbbbboobo$bbbbbbbbbbbbo$bbbbbbbbbbbobo$bbbbbbbbbbboo!

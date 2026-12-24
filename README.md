@@ -42,6 +42,7 @@ Two-site disturbances reveal a different story. Two of 6,325 trials restored the
 
 | Experiment | Finding |
 |---|---|
+| [A boat survives one hit](results/2026-12-25.md) | Nine supports disappear while the boat recovers. A second glider tests what was lost. |
 | [Moving the support closer](results/2026-12-24.md) | None of 814 glider impacts restored the boat. All 170 cycling outcomes resolved into familiar oscillators. |
 | [Why timing matters](results/2026-12-23.md) | Two neighboring sites explain why a fixed boundary cannot reproduce the four-step boat repair. |
 | [When a toad helps a boat](results/2026-12-22.md) | One phase absorbs eight gliders in a row. Switching phase erases the pair on the first hit. |

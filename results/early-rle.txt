@@ -1,0 +1,12 @@
+#C Trial 0 cycle, 23 steps before contact
+x = 14, y = 15, rule = B3/S23
+bo$bbo$ooo$$$$$bbbbbbbbbbo$bbbbbbbbbbooo$bbbbbbbbbbbbbo$bbbbbbbbbbbbo$bbbbbbbbbbbboo$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbboo!
+#C Trial 1 fixed, 27 steps before contact
+x = 15, y = 15, rule = B3/S23
+bo$bbo$ooo$$$$$bbbbbbbbbbbo$bbbbbbbbbbbooo$bbbbbbbbbbbbbbo$bbbbbbbbbbbbbo$bbbbbbbbbbbbboo$bbbbbbbbbo$bbbbbbbbobo$bbbbbbbboo!
+#C Trial 3 empty, 27 steps before contact
+x = 15, y = 15, rule = B3/S23
+bo$bbo$ooo$$$$$$$bbbbbbbbbbbo$bbbbbbbbbbbooo$bbbbbbbbbbbbbbo$bbbbbbbbbobbbo$bbbbbbbbobobboo$bbbbbbbboo!
+#C Trial 4 limit, 23 steps before contact
+x = 15, y = 15, rule = B3/S23
+bo$bbo$ooo$$$$$bbbbbbbbbbo$bbbbbbbbbbooo$bbbbbbbbbbbbbo$bbbbbbbbbbbbo$bbbbbbbbbbbbobo$bbbbbbbbbobbboo$bbbbbbbbobo$bbbbbbbboo!
